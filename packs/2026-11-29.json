@@ -1,0 +1,623 @@
+{
+  "date": "2026-11-29",
+  "bank": [
+    {
+      "id": "r20261129-001",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "The monkey ___ the tree quickly.",
+      "opts": [
+        "climbs",
+        "climb",
+        "climbing"
+      ],
+      "a": 0,
+      "why": "Present tense, subjek tunggal: climbs (memanjat)."
+    },
+    {
+      "id": "r20261129-002",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "A ___ cuts people's hair.",
+      "opts": [
+        "dentist",
+        "barber",
+        "tailor"
+      ],
+      "a": 1,
+      "why": "Tukang cukur = barber."
+    },
+    {
+      "id": "r20261129-003",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "My birthday party is ___ Saturday.",
+      "opts": [
+        "in",
+        "at",
+        "on"
+      ],
+      "a": 2,
+      "why": "Hari memakai on: on Saturday."
+    },
+    {
+      "id": "r20261129-004",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "The opposite of 'happy' is ___.",
+      "opts": [
+        "sad",
+        "glad",
+        "angry"
+      ],
+      "a": 0,
+      "why": "Lawan kata senang (happy) adalah sedih (sad)."
+    },
+    {
+      "id": "r20261129-005",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "She ___ her little brother to school.",
+      "opts": [
+        "take",
+        "taking",
+        "takes"
+      ],
+      "a": 2,
+      "why": "Present tense, she + takes (mengantar)."
+    },
+    {
+      "id": "r20261129-006",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "There are a hundred centimeters in a ___.",
+      "opts": [
+        "meter",
+        "kilometer",
+        "minute"
+      ],
+      "a": 0,
+      "why": "Seratus sentimeter sama dengan satu meter."
+    },
+    {
+      "id": "r20261129-007",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "___ are you sad? - Because I lost my toy.",
+      "opts": [
+        "What",
+        "Why",
+        "How"
+      ],
+      "a": 1,
+      "why": "Jawaban dengan because berarti tanyanya Why."
+    },
+    {
+      "id": "r20261129-008",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "The mouse hides ___ the box.",
+      "opts": [
+        "between",
+        "among",
+        "behind"
+      ],
+      "a": 2,
+      "why": "Tikus bersembunyi di belakang (behind) kotak."
+    },
+    {
+      "id": "r20261129-009",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "A ___ jumps very high and carries its baby in a pocket.",
+      "opts": [
+        "rabbit",
+        "kangaroo",
+        "horse"
+      ],
+      "a": 1,
+      "why": "Kanguru melompat dan membawa anaknya di kantong."
+    },
+    {
+      "id": "r20261129-010",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "I ___ my face with soap every morning.",
+      "opts": [
+        "washes",
+        "washing",
+        "wash"
+      ],
+      "a": 2,
+      "why": "Subjek I memakai kata kerja dasar: wash."
+    },
+    {
+      "id": "r20261129-011",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "They ___ their old car and bought a new one.",
+      "opts": [
+        "sold",
+        "sell",
+        "selled"
+      ],
+      "a": 0,
+      "why": "Simple past dari sell adalah sold."
+    },
+    {
+      "id": "r20261129-012",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "Wait five minutes ___ the soup cools down.",
+      "opts": [
+        "while",
+        "until",
+        "during"
+      ],
+      "a": 1,
+      "why": "Until = sampai (menunggu sampai sup dingin)."
+    },
+    {
+      "id": "r20261129-013",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "I ___ my wallet at home, so I couldn't pay for lunch.",
+      "opts": [
+        "left",
+        "leave",
+        "leaving"
+      ],
+      "a": 0,
+      "why": "Simple past dari leave (tertinggal) adalah left."
+    },
+    {
+      "id": "r20261129-014",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "This dress costs ___ than that one.",
+      "opts": [
+        "fewer",
+        "less",
+        "little"
+      ],
+      "a": 1,
+      "why": "Perbandingan untuk harga/jumlah tak terhitung: less than."
+    },
+    {
+      "id": "r20261129-015",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "___ often do you exercise?",
+      "opts": [
+        "What",
+        "Why",
+        "How"
+      ],
+      "a": 2,
+      "why": "Menanyakan frekuensi: How often."
+    },
+    {
+      "id": "r20261129-016",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "He runs the ___ in his class.",
+      "opts": [
+        "fastest",
+        "faster",
+        "fast"
+      ],
+      "a": 0,
+      "why": "Superlatif dari fast adalah fastest."
+    },
+    {
+      "id": "r20261129-017",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "You ___ to see the dentist twice a year.",
+      "opts": [
+        "must",
+        "would",
+        "ought"
+      ],
+      "a": 2,
+      "why": "Ought to = sebaiknya (sama seperti should)."
+    },
+    {
+      "id": "r20261129-018",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "We don't have ___ time left; hurry up!",
+      "opts": [
+        "much",
+        "many",
+        "a lot"
+      ],
+      "a": 0,
+      "why": "Time tak terhitung, kalimat negatif memakai much."
+    },
+    {
+      "id": "r20261129-019",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "She ___ the bus to work every day.",
+      "opts": [
+        "catch",
+        "catches",
+        "catching"
+      ],
+      "a": 1,
+      "why": "Present tense, she + catches (catch the bus = naik bus)."
+    },
+    {
+      "id": "r20261129-020",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "He ___ me not to touch the hot pan.",
+      "opts": [
+        "warns",
+        "warning",
+        "warned"
+      ],
+      "a": 2,
+      "why": "Warn someone not to do = memperingatkan; simple past: warned."
+    },
+    {
+      "id": "r20261129-021",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "The thief ___ while he was climbing the fence.",
+      "opts": [
+        "caught",
+        "was caught",
+        "is caught"
+      ],
+      "a": 1,
+      "why": "Pasif simple past: was caught (tertangkap)."
+    },
+    {
+      "id": "r20261129-022",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "If the weather ___ better, we would go hiking.",
+      "opts": [
+        "is",
+        "will be",
+        "were"
+      ],
+      "a": 2,
+      "why": "Second conditional: if + past (were)."
+    },
+    {
+      "id": "r20261129-023",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "The reason ___ he left early remains a mystery.",
+      "opts": [
+        "why",
+        "which",
+        "whose"
+      ],
+      "a": 0,
+      "why": "The reason why = alasan mengapa."
+    },
+    {
+      "id": "r20261129-024",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "She asked me if I ___ free that evening.",
+      "opts": [
+        "am",
+        "was",
+        "will be"
+      ],
+      "a": 1,
+      "why": "Reported speech: am mundur menjadi was."
+    },
+    {
+      "id": "r20261129-025",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "You ___ have watered the plants; they're completely dry.",
+      "opts": [
+        "should",
+        "must",
+        "would"
+      ],
+      "a": 0,
+      "why": "Should have + V3 = seharusnya (tidak dilakukan)."
+    },
+    {
+      "id": "r20261129-026",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "The students are excited ___ the school trip next week.",
+      "opts": [
+        "for",
+        "about",
+        "of"
+      ],
+      "a": 1,
+      "why": "Ungkapan tetap: excited about."
+    },
+    {
+      "id": "r20261129-027",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "He'd rather work from home ___ commute every day.",
+      "opts": [
+        "to",
+        "from",
+        "than"
+      ],
+      "a": 2,
+      "why": "Would rather A than B."
+    },
+    {
+      "id": "r20261129-028",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "The match has been brought ___ to Saturday afternoon.",
+      "opts": [
+        "forward",
+        "up",
+        "back"
+      ],
+      "a": 0,
+      "why": "Phrasal verb bring forward = memajukan jadwal."
+    },
+    {
+      "id": "r20261129-029",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "Neither of the two answers ___ correct.",
+      "opts": [
+        "are",
+        "were",
+        "is"
+      ],
+      "a": 2,
+      "why": "Neither of + kata kerja tunggal: is."
+    },
+    {
+      "id": "r20261129-030",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "She speaks English as if she ___ a native speaker.",
+      "opts": [
+        "were",
+        "is",
+        "was being"
+      ],
+      "a": 0,
+      "why": "As if + past untuk situasi tak nyata: were."
+    },
+    {
+      "id": "r20261129-031",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "Such ___ his anger that nobody dared to speak.",
+      "opts": [
+        "is",
+        "was",
+        "were"
+      ],
+      "a": 1,
+      "why": "Inversi dengan such: Such was his anger."
+    },
+    {
+      "id": "r20261129-032",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "The talks broke ___ without any agreement.",
+      "opts": [
+        "up",
+        "out",
+        "off"
+      ],
+      "a": 2,
+      "why": "Phrasal verb break off = menghentikan (pembicaraan)."
+    },
+    {
+      "id": "r20261129-033",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "The witness's story didn't ring ___.",
+      "opts": [
+        "right",
+        "true",
+        "real"
+      ],
+      "a": 1,
+      "why": "Idiom ring true = terdengar meyakinkan."
+    },
+    {
+      "id": "r20261129-034",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "She stood ___ for her friend when others stayed silent.",
+      "opts": [
+        "out",
+        "by",
+        "up"
+      ],
+      "a": 2,
+      "why": "Phrasal verb stand up for = membela."
+    },
+    {
+      "id": "r20261129-035",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "The company took ___ five new engineers this year.",
+      "opts": [
+        "on",
+        "in",
+        "up"
+      ],
+      "a": 0,
+      "why": "Phrasal verb take on = merekrut."
+    },
+    {
+      "id": "r20261129-036",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "He's bitten ___ more than he can chew with this project.",
+      "opts": [
+        "out",
+        "off",
+        "up"
+      ],
+      "a": 1,
+      "why": "Idiom bite off more than you can chew = mengambil lebih dari kemampuan."
+    },
+    {
+      "id": "r20261129-037",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "The truth finally came ___ after the investigation.",
+      "opts": [
+        "out",
+        "up",
+        "off"
+      ],
+      "a": 0,
+      "why": "Phrasal verb come out = terungkap."
+    },
+    {
+      "id": "r20261129-038",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "___ all accounts, the event was a great success.",
+      "opts": [
+        "From",
+        "By",
+        "With"
+      ],
+      "a": 1,
+      "why": "Idiom by all accounts = menurut semua laporan."
+    },
+    {
+      "id": "r20261129-039",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "The army was called ___ to help after the earthquake.",
+      "opts": [
+        "up",
+        "out",
+        "in"
+      ],
+      "a": 2,
+      "why": "Phrasal verb call in = memanggil untuk membantu."
+    },
+    {
+      "id": "r20261129-040",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "She's always blowing hot and ___ about the plan.",
+      "opts": [
+        "cold",
+        "cool",
+        "warm"
+      ],
+      "a": 0,
+      "why": "Idiom blow hot and cold = plin-plan."
+    }
+  ],
+  "articles": [
+    {
+      "id": "r20261129-a01",
+      "level": "Dasar",
+      "title": "Nina and Her Little Garden",
+      "body": [
+        "Nina lives in an apartment with her parents. She cannot have a big garden, so she keeps her plants in small pots on the balcony. She has five pots: three with flowers and two with chili plants.",
+        "Every morning before school, Nina gives her plants water. She also checks the soil with her finger. If the soil is dry, she gives them more water. Her father says she is a good little gardener.",
+        "Last week, Nina saw her first yellow flower. She was so happy that she took a photo and showed it to her class. Now her friends want to grow plants too."
+      ],
+      "gloss": {
+        "apartment": "apartemen",
+        "balcony": "balkon",
+        "pot": "pot",
+        "soil": "tanah",
+        "chili": "cabai",
+        "gardener": "tukang kebun",
+        "grow": "menanam"
+      },
+      "qs": [
+        {
+          "q": "Where does Nina keep her plants?",
+          "opts": [
+            "In the bedroom",
+            "On the roof",
+            "On the balcony"
+          ],
+          "a": 2
+        },
+        {
+          "q": "What does Nina give her plants every morning?",
+          "opts": [
+            "Water",
+            "Milk",
+            "Tea"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What color is her first flower?",
+          "opts": [
+            "Red",
+            "Yellow",
+            "White"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "r20261129-a02",
+      "level": "Menengah",
+      "title": "Andi and the Kite in the Tree",
+      "body": [
+        "Last Saturday afternoon, Andi flew his new kite in the field behind his house. The wind was strong, and the kite went higher and higher. Suddenly, the string broke, and the kite flew away and got stuck in a tall tree.",
+        "Andi was sad. The tree was too tall for him to climb. Then a boy he had never met before came and said, 'I can help you.' The boy climbed the tree carefully, took the kite, and gave it back to Andi.",
+        "Andi thanked the boy, whose name was Bagas. After that, the two boys flew the kite together until the sun went down. Andi went home with his kite and a new friend."
+      ],
+      "gloss": {
+        "kite": "layang-layang",
+        "field": "lapangan",
+        "string": "benang",
+        "stuck": "tersangkut",
+        "climb": "memanjat",
+        "branch": "dahan",
+        "stranger": "orang asing"
+      },
+      "qs": [
+        {
+          "q": "Where did the kite get stuck?",
+          "opts": [
+            "On a roof",
+            "In the river",
+            "In a tall tree"
+          ],
+          "a": 2
+        },
+        {
+          "q": "How did Bagas help Andi?",
+          "opts": [
+            "He bought a new kite",
+            "He climbed the tree",
+            "He fixed the string"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What did the two boys do after that?",
+          "opts": [
+            "They went fishing",
+            "They went home angry",
+            "They flew the kite together"
+          ],
+          "a": 2
+        }
+      ]
+    }
+  ]
+}
