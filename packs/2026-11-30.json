@@ -1,0 +1,624 @@
+{
+  "date": "2026-11-30",
+  "bank": [
+    {
+      "id": "r20261130-001",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "The rabbit ___ fast.",
+      "opts": [
+        "runs",
+        "run",
+        "running"
+      ],
+      "a": 0,
+      "why": "Present tense, subjek tunggal: runs."
+    },
+    {
+      "id": "r20261130-002",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "A ___ flies at night and sleeps during the day.",
+      "opts": [
+        "sparrow",
+        "bat",
+        "bee"
+      ],
+      "a": 1,
+      "why": "Kelelawar (bat) terbang di malam hari."
+    },
+    {
+      "id": "r20261130-003",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "The library is ___ to my school.",
+      "opts": [
+        "far",
+        "between",
+        "close"
+      ],
+      "a": 2,
+      "why": "Close to = dekat dengan."
+    },
+    {
+      "id": "r20261130-004",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "The opposite of 'tall' is ___.",
+      "opts": [
+        "short",
+        "big",
+        "thin"
+      ],
+      "a": 0,
+      "why": "Lawan kata tinggi (tall) adalah pendek (short)."
+    },
+    {
+      "id": "r20261130-005",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "She ___ a picture of her family.",
+      "opts": [
+        "draw",
+        "drawing",
+        "draws"
+      ],
+      "a": 2,
+      "why": "Present tense, she + draws (menggambar)."
+    },
+    {
+      "id": "r20261130-006",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "There are a thousand grams in a ___.",
+      "opts": [
+        "kilogram",
+        "meter",
+        "liter"
+      ],
+      "a": 0,
+      "why": "Seribu gram sama dengan satu kilogram."
+    },
+    {
+      "id": "r20261130-007",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "___ many brothers do you have?",
+      "opts": [
+        "What",
+        "How",
+        "Which"
+      ],
+      "a": 1,
+      "why": "Menanyakan jumlah: How many."
+    },
+    {
+      "id": "r20261130-008",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "The frog lives ___ the pond.",
+      "opts": [
+        "between",
+        "among",
+        "near"
+      ],
+      "a": 2,
+      "why": "Katak hidup di dekat (near) kolam."
+    },
+    {
+      "id": "r20261130-009",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "Fifteen minus six is ___.",
+      "opts": [
+        "eight",
+        "nine",
+        "ten"
+      ],
+      "a": 1,
+      "why": "Lima belas kurang enam sama dengan sembilan."
+    },
+    {
+      "id": "r20261130-010",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "A ___ has black and white stripes.",
+      "opts": [
+        "tiger",
+        "panda",
+        "zebra"
+      ],
+      "a": 2,
+      "why": "Zebra punya belang hitam putih."
+    },
+    {
+      "id": "r20261130-011",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "She ___ a beautiful dress to the party last night.",
+      "opts": [
+        "wore",
+        "wear",
+        "worn"
+      ],
+      "a": 0,
+      "why": "Simple past dari wear adalah wore."
+    },
+    {
+      "id": "r20261130-012",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "The more you read, the ___ you know.",
+      "opts": [
+        "most",
+        "more",
+        "much"
+      ],
+      "a": 1,
+      "why": "Pola the + comparative, the + comparative."
+    },
+    {
+      "id": "r20261130-013",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "I ___ my keys twice this week!",
+      "opts": [
+        "have lost",
+        "lose",
+        "am losing"
+      ],
+      "a": 0,
+      "why": "Present perfect untuk kejadian minggu ini: have lost."
+    },
+    {
+      "id": "r20261130-014",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "He can't come out; he ___ his homework.",
+      "opts": [
+        "does",
+        "is doing",
+        "did"
+      ],
+      "a": 1,
+      "why": "Sedang mengerjakan sekarang: present continuous."
+    },
+    {
+      "id": "r20261130-015",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "___ did the party start? - At eight.",
+      "opts": [
+        "Where",
+        "Why",
+        "When"
+      ],
+      "a": 2,
+      "why": "Jawaban berupa waktu, jadi tanyanya When."
+    },
+    {
+      "id": "r20261130-016",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "The hotel we stayed in was ___ than we expected.",
+      "opts": [
+        "cheaper",
+        "cheap",
+        "cheapest"
+      ],
+      "a": 0,
+      "why": "Perbandingan dari cheap adalah cheaper."
+    },
+    {
+      "id": "r20261130-017",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "I ___ to visit Japan someday.",
+      "opts": [
+        "wants",
+        "am hoping",
+        "hope"
+      ],
+      "a": 2,
+      "why": "Hope to + verb = berharap untuk; subjek I: hope."
+    },
+    {
+      "id": "r20261130-018",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "You ___ try the gudeg when you visit Jogja.",
+      "opts": [
+        "must",
+        "might",
+        "would"
+      ],
+      "a": 0,
+      "why": "Must juga bisa berarti sangat disarankan."
+    },
+    {
+      "id": "r20261130-019",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "There are too ___ people on the bus; we can't get on.",
+      "opts": [
+        "much",
+        "many",
+        "few"
+      ],
+      "a": 1,
+      "why": "People terhitung, memakai too many."
+    },
+    {
+      "id": "r20261130-020",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "She ___ me a postcard from Bali last month.",
+      "opts": [
+        "send",
+        "sended",
+        "sent"
+      ],
+      "a": 2,
+      "why": "Simple past dari send adalah sent."
+    },
+    {
+      "id": "r20261130-021",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "The letter ___ by the secretary yesterday.",
+      "opts": [
+        "typed",
+        "was typed",
+        "is typed"
+      ],
+      "a": 1,
+      "why": "Pasif simple past: was typed."
+    },
+    {
+      "id": "r20261130-022",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "If they ___ more time, they would visit the museum.",
+      "opts": [
+        "have",
+        "will have",
+        "had"
+      ],
+      "a": 2,
+      "why": "Second conditional: if + past."
+    },
+    {
+      "id": "r20261130-023",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "The girl sitting ___ the window is my sister.",
+      "opts": [
+        "by",
+        "between",
+        "among"
+      ],
+      "a": 0,
+      "why": "By the window = di samping jendela."
+    },
+    {
+      "id": "r20261130-024",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "He told me that he ___ a new job in Jakarta.",
+      "opts": [
+        "has found",
+        "had found",
+        "finds"
+      ],
+      "a": 1,
+      "why": "Reported speech mundur satu tenses: had found."
+    },
+    {
+      "id": "r20261130-025",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "She ___ be at home; the lights are on.",
+      "opts": [
+        "must",
+        "can't",
+        "might not"
+      ],
+      "a": 0,
+      "why": "Must be = pasti (kesimpulan logis)."
+    },
+    {
+      "id": "r20261130-026",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "He avoided ___ eye contact with the teacher.",
+      "opts": [
+        "to make",
+        "making",
+        "make"
+      ],
+      "a": 1,
+      "why": "Avoid diikuti V-ing: avoided making."
+    },
+    {
+      "id": "r20261130-027",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "The homework must ___ before Friday.",
+      "opts": [
+        "do",
+        "be doing",
+        "be done"
+      ],
+      "a": 2,
+      "why": "Pasif setelah modal: must be + V3."
+    },
+    {
+      "id": "r20261130-028",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "He insisted that I ___ at his house that night.",
+      "opts": [
+        "stay",
+        "stayed",
+        "staying"
+      ],
+      "a": 0,
+      "why": "Insist that + subjunctive (verb dasar): stay."
+    },
+    {
+      "id": "r20261130-029",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "It was such a boring lecture ___ many students fell asleep.",
+      "opts": [
+        "so",
+        "because",
+        "that"
+      ],
+      "a": 2,
+      "why": "Pola such ... that: sangat ... sehingga."
+    },
+    {
+      "id": "r20261130-030",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "My parents don't let me ___ out late.",
+      "opts": [
+        "stay",
+        "to stay",
+        "staying"
+      ],
+      "a": 0,
+      "why": "Let + object + verb dasar."
+    },
+    {
+      "id": "r20261130-031",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "The plan sounds good ___ paper, but will it work?",
+      "opts": [
+        "in",
+        "on",
+        "at"
+      ],
+      "a": 1,
+      "why": "Idiom on paper = secara teori."
+    },
+    {
+      "id": "r20261130-032",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "Stop beating around the ___ and tell me the truth.",
+      "opts": [
+        "tree",
+        "grass",
+        "bush"
+      ],
+      "a": 2,
+      "why": "Idiom beat around the bush = bertele-tele."
+    },
+    {
+      "id": "r20261130-033",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "The factory workers went ___ strike for higher wages.",
+      "opts": [
+        "in",
+        "on",
+        "for"
+      ],
+      "a": 1,
+      "why": "Idiom go on strike = mogok kerja."
+    },
+    {
+      "id": "r20261130-034",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "He bumped ___ an old friend at the airport.",
+      "opts": [
+        "over",
+        "across",
+        "into"
+      ],
+      "a": 2,
+      "why": "Phrasal verb bump into = bertemu tak sengaja."
+    },
+    {
+      "id": "r20261130-035",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "She's been burning the ___ at both ends lately.",
+      "opts": [
+        "candle",
+        "oil",
+        "midnight"
+      ],
+      "a": 0,
+      "why": "Idiom burn the candle at both ends = bekerja berlebihan."
+    },
+    {
+      "id": "r20261130-036",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "The company decided to branch ___ into new markets.",
+      "opts": [
+        "off",
+        "out",
+        "up"
+      ],
+      "a": 1,
+      "why": "Phrasal verb branch out = mengembangkan usaha."
+    },
+    {
+      "id": "r20261130-037",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "You can't have your ___ and eat it too.",
+      "opts": [
+        "cake",
+        "bread",
+        "pie"
+      ],
+      "a": 0,
+      "why": "Peribahasa: tidak bisa dapat dua-duanya sekaligus."
+    },
+    {
+      "id": "r20261130-038",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "They swept the problem ___ the rug for years.",
+      "opts": [
+        "below",
+        "under",
+        "behind"
+      ],
+      "a": 1,
+      "why": "Idiom sweep under the rug = menutupi masalah."
+    },
+    {
+      "id": "r20261130-039",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "The new employee quickly found his ___ in the team.",
+      "opts": [
+        "hands",
+        "way",
+        "feet"
+      ],
+      "a": 2,
+      "why": "Idiom find your feet = mulai beradaptasi."
+    },
+    {
+      "id": "r20261130-040",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "Hardly a day goes ___ without him calling.",
+      "opts": [
+        "by",
+        "on",
+        "off"
+      ],
+      "a": 0,
+      "why": "Idiom go by = berlalu (waktu)."
+    }
+  ],
+  "articles": [
+    {
+      "id": "r20261130-a01",
+      "level": "Dasar",
+      "title": "Pak Slamet and His Ducks",
+      "body": [
+        "Pak Slamet is a duck farmer. He has twenty brown ducks. Every morning at five, he opens their cage and takes them to the pond behind his house.",
+        "The ducks swim and look for food in the pond. Pak Slamet also feeds them rice bran twice a day. The ducks know his voice and follow him everywhere.",
+        "Every afternoon, Pak Slamet collects the duck eggs from the cage. He sells them at the market on Mondays and Thursdays. People say his eggs are the best in the village."
+      ],
+      "gloss": {
+        "duck": "bebek",
+        "farmer": "peternak",
+        "cage": "kandang",
+        "pond": "kolam",
+        "feeds": "memberi makan",
+        "bran": "dedak",
+        "collects": "mengumpulkan",
+        "eggs": "telur"
+      },
+      "qs": [
+        {
+          "q": "How many ducks does Pak Slamet have?",
+          "opts": [
+            "Twelve",
+            "Thirty",
+            "Twenty"
+          ],
+          "a": 2
+        },
+        {
+          "q": "Where do the ducks swim?",
+          "opts": [
+            "In the pond",
+            "In the river",
+            "In the sea"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What does Pak Slamet sell at the market?",
+          "opts": [
+            "Rice bran",
+            "Duck eggs",
+            "Brown ducks"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "r20261130-a02",
+      "level": "Menengah",
+      "title": "The Rainy Season in Jakarta",
+      "body": [
+        "The rainy season in Jakarta usually starts in November and ends in March. During these months, dark clouds cover the sky almost every afternoon, and heavy rain can fall for hours.",
+        "People in low areas prepare for floods. They put sandbags in front of their houses and clean the drains so the water can flow away. The government also asks everyone not to throw rubbish into the rivers.",
+        "Sari, a student in Jakarta, always carries a small umbrella in her bag during this season. 'The rain can come at any time,' she says. 'I don't want to get wet on my way home from school.'"
+      ],
+      "gloss": {
+        "season": "musim",
+        "flood": "banjir",
+        "sandbags": "karung pasir",
+        "drains": "selokan",
+        "flow": "mengalir",
+        "rubbish": "sampah",
+        "umbrella": "payung"
+      },
+      "qs": [
+        {
+          "q": "When does the rainy season in Jakarta usually start?",
+          "opts": [
+            "In March",
+            "In June",
+            "In November"
+          ],
+          "a": 2
+        },
+        {
+          "q": "What do people in low areas put in front of their houses?",
+          "opts": [
+            "Wooden boards",
+            "Sandbags",
+            "Big stones"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What does Sari always carry in her bag?",
+          "opts": [
+            "A raincoat",
+            "A pair of boots",
+            "A small umbrella"
+          ],
+          "a": 2
+        }
+      ]
+    }
+  ]
+}
