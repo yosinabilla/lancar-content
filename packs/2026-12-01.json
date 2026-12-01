@@ -1,0 +1,625 @@
+{
+  "date": "2026-12-01",
+  "bank": [
+    {
+      "id": "r20261201-001",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "The horse ___ grass in the field.",
+      "opts": [
+        "eats",
+        "eat",
+        "eating"
+      ],
+      "a": 0,
+      "why": "Present tense, subjek tunggal: eats."
+    },
+    {
+      "id": "r20261201-002",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "A ___ makes bread and cakes.",
+      "opts": [
+        "doctor",
+        "baker",
+        "driver"
+      ],
+      "a": 1,
+      "why": "Pembuat roti = baker."
+    },
+    {
+      "id": "r20261201-003",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "The school holiday starts ___ December.",
+      "opts": [
+        "on",
+        "at",
+        "in"
+      ],
+      "a": 2,
+      "why": "Bulan memakai in: in December."
+    },
+    {
+      "id": "r20261201-004",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "The opposite of 'light' (bright) is ___.",
+      "opts": [
+        "dark",
+        "heavy",
+        "soft"
+      ],
+      "a": 0,
+      "why": "Lawan kata terang (light) adalah gelap (dark)."
+    },
+    {
+      "id": "r20261201-005",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "He ___ his room every Saturday.",
+      "opts": [
+        "clean",
+        "cleaning",
+        "cleans"
+      ],
+      "a": 2,
+      "why": "Present tense, he + cleans."
+    },
+    {
+      "id": "r20261201-006",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "There are ten ___ on two hands.",
+      "opts": [
+        "fingers",
+        "toes",
+        "arms"
+      ],
+      "a": 0,
+      "why": "Dua tangan punya sepuluh jari tangan (fingers)."
+    },
+    {
+      "id": "r20261201-007",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "___ is the weather today? - Hot.",
+      "opts": [
+        "What",
+        "How",
+        "Why"
+      ],
+      "a": 1,
+      "why": "Menanyakan keadaan cuaca: How is the weather?"
+    },
+    {
+      "id": "r20261201-008",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "The ball is ___ the box and the chair.",
+      "opts": [
+        "behind",
+        "under",
+        "between"
+      ],
+      "a": 2,
+      "why": "Di antara dua benda: between ... and."
+    },
+    {
+      "id": "r20261201-009",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "Fourteen minus eight is ___.",
+      "opts": [
+        "seven",
+        "six",
+        "five"
+      ],
+      "a": 1,
+      "why": "Empat belas kurang delapan sama dengan enam."
+    },
+    {
+      "id": "r20261201-010",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "A ___ lives in the ocean and is very smart.",
+      "opts": [
+        "shark",
+        "crab",
+        "dolphin"
+      ],
+      "a": 2,
+      "why": "Lumba-lumba (dolphin) hidup di laut dan sangat pintar."
+    },
+    {
+      "id": "r20261201-011",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "She ___ a letter to her pen pal last week.",
+      "opts": [
+        "wrote",
+        "writes",
+        "written"
+      ],
+      "a": 0,
+      "why": "Simple past dari write adalah wrote."
+    },
+    {
+      "id": "r20261201-012",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "The city is ___ crowded than my hometown.",
+      "opts": [
+        "most",
+        "more",
+        "much"
+      ],
+      "a": 1,
+      "why": "Perbandingan memakai more ... than."
+    },
+    {
+      "id": "r20261201-013",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "I ___ the bus, so I had to walk home.",
+      "opts": [
+        "missed",
+        "miss",
+        "missing"
+      ],
+      "a": 0,
+      "why": "Simple past: missed (ketinggalan bus)."
+    },
+    {
+      "id": "r20261201-014",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "They ___ a new house near the beach last year.",
+      "opts": [
+        "buy",
+        "bought",
+        "buyed"
+      ],
+      "a": 1,
+      "why": "Simple past dari buy adalah bought."
+    },
+    {
+      "id": "r20261201-015",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "___ one do you prefer, the red or the blue?",
+      "opts": [
+        "What",
+        "Whose",
+        "Which"
+      ],
+      "a": 2,
+      "why": "Memilih dari pilihan terbatas memakai Which."
+    },
+    {
+      "id": "r20261201-016",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "This is the ___ day of my life!",
+      "opts": [
+        "happiest",
+        "happier",
+        "happy"
+      ],
+      "a": 0,
+      "why": "Superlatif dari happy adalah happiest."
+    },
+    {
+      "id": "r20261201-017",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "She ___ play the piano very well when she was ten.",
+      "opts": [
+        "can",
+        "may",
+        "could"
+      ],
+      "a": 2,
+      "why": "Kemampuan masa lalu memakai could."
+    },
+    {
+      "id": "r20261201-018",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "If the weather ___ good tomorrow, we will go swimming.",
+      "opts": [
+        "is",
+        "will be",
+        "was"
+      ],
+      "a": 0,
+      "why": "First conditional: if + simple present."
+    },
+    {
+      "id": "r20261201-019",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "There's ___ bread on the table; help yourself.",
+      "opts": [
+        "a",
+        "some",
+        "many"
+      ],
+      "a": 1,
+      "why": "Bread tak terhitung, kalimat positif memakai some."
+    },
+    {
+      "id": "r20261201-020",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "He ___ his homework carefully before submitting it.",
+      "opts": [
+        "checks",
+        "checking",
+        "checked"
+      ],
+      "a": 2,
+      "why": "Simple past: checked (memeriksa)."
+    },
+    {
+      "id": "r20261201-021",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "The new library ___ to the public last month.",
+      "opts": [
+        "opened",
+        "was opened",
+        "is opened"
+      ],
+      "a": 1,
+      "why": "Pasif simple past: was opened (diresmikan)."
+    },
+    {
+      "id": "r20261201-022",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "The film ___ we watched last night was scary.",
+      "opts": [
+        "who",
+        "whose",
+        "that"
+      ],
+      "a": 2,
+      "why": "Relative pronoun untuk benda: that/which."
+    },
+    {
+      "id": "r20261201-023",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "He asked her where she ___ the day before.",
+      "opts": [
+        "had been",
+        "has been",
+        "is"
+      ],
+      "a": 0,
+      "why": "Reported speech mundur satu tenses: had been."
+    },
+    {
+      "id": "r20261201-024",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "He ___ not have known the truth; nobody told him.",
+      "opts": [
+        "must",
+        "could",
+        "should"
+      ],
+      "a": 1,
+      "why": "Could not have + V3 = tidak mungkin sudah (masa lalu)."
+    },
+    {
+      "id": "r20261201-025",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "We considered ___ to a new city.",
+      "opts": [
+        "moving",
+        "to move",
+        "move"
+      ],
+      "a": 0,
+      "why": "Consider diikuti V-ing: considered moving."
+    },
+    {
+      "id": "r20261201-026",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "The suspect refused ___ any questions.",
+      "opts": [
+        "answering",
+        "to answer",
+        "answer"
+      ],
+      "a": 1,
+      "why": "Refuse diikuti to + verb."
+    },
+    {
+      "id": "r20261201-027",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "___ though the traffic was heavy, we arrived on time.",
+      "opts": [
+        "Although",
+        "Despite",
+        "Even"
+      ],
+      "a": 2,
+      "why": "Pasangan tetap: even though = walaupun."
+    },
+    {
+      "id": "r20261201-028",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "I ___ all afternoon, so I need a break.",
+      "opts": [
+        "have been working",
+        "work",
+        "am work"
+      ],
+      "a": 0,
+      "why": "Present perfect continuous untuk durasi sampai sekarang."
+    },
+    {
+      "id": "r20261201-029",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "___ harder the test, the more determined he becomes.",
+      "opts": [
+        "A",
+        "More",
+        "The"
+      ],
+      "a": 2,
+      "why": "Pola the + comparative, the + comparative."
+    },
+    {
+      "id": "r20261201-030",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "The parents had the kids ___ their rooms.",
+      "opts": [
+        "tidy",
+        "to tidy",
+        "tidying"
+      ],
+      "a": 0,
+      "why": "Have + object + verb dasar (causative)."
+    },
+    {
+      "id": "r20261201-031",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "Seldom ___ the chance to travel abroad.",
+      "opts": [
+        "we get",
+        "do we get",
+        "we do get"
+      ],
+      "a": 1,
+      "why": "Inversi setelah seldom: Seldom do we get."
+    },
+    {
+      "id": "r20261201-032",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "The talks finally bore ___ after months of discussion.",
+      "opts": [
+        "flowers",
+        "roots",
+        "fruit"
+      ],
+      "a": 2,
+      "why": "Idiom bear fruit = membuahkan hasil."
+    },
+    {
+      "id": "r20261201-033",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "He's as stubborn as a ___; he never changes his mind.",
+      "opts": [
+        "goat",
+        "mule",
+        "bull"
+      ],
+      "a": 1,
+      "why": "Idiom stubborn as a mule = sangat keras kepala."
+    },
+    {
+      "id": "r20261201-034",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "The manager took the team ___ task for the missed deadline.",
+      "opts": [
+        "on",
+        "over",
+        "to"
+      ],
+      "a": 2,
+      "why": "Idiom take to task = menegur keras."
+    },
+    {
+      "id": "r20261201-035",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "The project was put ___ hold until further notice.",
+      "opts": [
+        "on",
+        "in",
+        "at"
+      ],
+      "a": 0,
+      "why": "Idiom put on hold = ditunda sementara."
+    },
+    {
+      "id": "r20261201-036",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "She let the opportunity slip ___ her fingers.",
+      "opts": [
+        "off",
+        "through",
+        "away"
+      ],
+      "a": 1,
+      "why": "Idiom slip through your fingers = hilang begitu saja."
+    },
+    {
+      "id": "r20261201-037",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "The evidence pointed the finger ___ the night guard.",
+      "opts": [
+        "at",
+        "to",
+        "on"
+      ],
+      "a": 0,
+      "why": "Idiom point the finger at = menuduh."
+    },
+    {
+      "id": "r20261201-038",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "The new policy is a blessing in ___ for small businesses.",
+      "opts": [
+        "secret",
+        "disguise",
+        "hiding"
+      ],
+      "a": 1,
+      "why": "Idiom a blessing in disguise = berkah tersembunyi."
+    },
+    {
+      "id": "r20261201-039",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "The staff stood ___ the new manager from day one.",
+      "opts": [
+        "over",
+        "before",
+        "behind"
+      ],
+      "a": 2,
+      "why": "Idiom stand behind = mendukung."
+    },
+    {
+      "id": "r20261201-040",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "You can't teach an old dog new ___.",
+      "opts": [
+        "tricks",
+        "games",
+        "habits"
+      ],
+      "a": 0,
+      "why": "Peribahasa: sulit mengubah kebiasaan lama."
+    }
+  ],
+  "articles": [
+    {
+      "id": "r20261201-a01",
+      "level": "Dasar",
+      "title": "Wati's Birthday Party",
+      "body": [
+        "Today is Wati's tenth birthday. Her mother decorates the living room with colorful balloons, and her father buys a big chocolate cake with ten candles.",
+        "At four in the afternoon, Wati's friends come to her house. They sing 'Happy Birthday' together, and Wati blows out the candles. Everybody claps and cheers.",
+        "After eating the cake, the children play musical chairs in the yard. Wati's best friend, Sinta, gives her a storybook as a present. Wati is very happy. It is a wonderful day."
+      ],
+      "gloss": {
+        "birthday": "ulang tahun",
+        "decorates": "menghias",
+        "balloons": "balon",
+        "candles": "lilin",
+        "blows out": "meniup",
+        "cheers": "bersorak",
+        "musical chairs": "musikal kursi (permainan)",
+        "present": "hadiah"
+      },
+      "qs": [
+        {
+          "q": "How old is Wati today?",
+          "opts": [
+            "Eight",
+            "Twelve",
+            "Ten"
+          ],
+          "a": 2
+        },
+        {
+          "q": "What do the children play in the yard?",
+          "opts": [
+            "Musical chairs",
+            "Hide and seek",
+            "Football"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What does Sinta give Wati?",
+          "opts": [
+            "A doll",
+            "A storybook",
+            "A chocolate cake"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "r20261201-a02",
+      "level": "Menengah",
+      "title": "A Letter from Grandma",
+      "body": [
+        "Dani lives in the city, but his grandma lives in a small village far away. They do not call or text each other. Instead, Grandma writes Dani a letter every month, and Dani loves reading them again and again.",
+        "This month, Grandma's letter came with something special: dried flowers from her garden. They smelled sweet, and Dani put them inside his favorite book. In her letter, Grandma wrote about her chickens, her mango tree, and the rain in the village.",
+        "That evening, Dani took a piece of paper and wrote a letter back. He told Grandma about his school and his new bicycle. Writing letters is slow, but for Dani, it feels warmer than any message on a screen."
+      ],
+      "gloss": {
+        "letter": "surat",
+        "village": "desa",
+        "instead": "sebagai gantinya",
+        "dried": "kering",
+        "smelled": "berbau",
+        "envelope": "amplop",
+        "reply": "balasan",
+        "screen": "layar"
+      },
+      "qs": [
+        {
+          "q": "How often does Grandma write to Dani?",
+          "opts": [
+            "Every week",
+            "Every year",
+            "Every month"
+          ],
+          "a": 2
+        },
+        {
+          "q": "What came with the letter this month?",
+          "opts": [
+            "A photo of the village",
+            "Dried flowers from her garden",
+            "Some mango candy"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What does Dani do in the evening?",
+          "opts": [
+            "He calls his grandma",
+            "He reads a comic",
+            "He writes a letter back"
+          ],
+          "a": 2
+        }
+      ]
+    }
+  ]
+}
