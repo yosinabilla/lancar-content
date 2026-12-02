@@ -1,0 +1,623 @@
+{
+  "date": "2026-12-02",
+  "bank": [
+    {
+      "id": "r20261202-001",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "The snake ___ on the ground.",
+      "opts": [
+        "crawls",
+        "crawl",
+        "crawling"
+      ],
+      "a": 0,
+      "why": "Present tense, subjek tunggal: crawls (merayap)."
+    },
+    {
+      "id": "r20261202-002",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "A ___ catches fish for a living.",
+      "opts": [
+        "farmer",
+        "fisherman",
+        "sailor"
+      ],
+      "a": 1,
+      "why": "Nelayan = fisherman."
+    },
+    {
+      "id": "r20261202-003",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "The bank is ___ to the supermarket.",
+      "opts": [
+        "far",
+        "between",
+        "next"
+      ],
+      "a": 2,
+      "why": "Next to = di sebelah (pasangan tetap dengan to)."
+    },
+    {
+      "id": "r20261202-004",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "The opposite of 'empty' is ___.",
+      "opts": [
+        "full",
+        "open",
+        "clean"
+      ],
+      "a": 0,
+      "why": "Lawan kata kosong (empty) adalah penuh (full)."
+    },
+    {
+      "id": "r20261202-005",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "She ___ the flowers every afternoon.",
+      "opts": [
+        "water",
+        "watering",
+        "waters"
+      ],
+      "a": 2,
+      "why": "Present tense, she + waters (menyiram)."
+    },
+    {
+      "id": "r20261202-006",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "There are sixty seconds in a ___.",
+      "opts": [
+        "minute",
+        "hour",
+        "day"
+      ],
+      "a": 0,
+      "why": "Satu menit ada enam puluh detik."
+    },
+    {
+      "id": "r20261202-007",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "___ time do you get up? - At five.",
+      "opts": [
+        "How",
+        "What",
+        "When"
+      ],
+      "a": 1,
+      "why": "Menanyakan jam: What time."
+    },
+    {
+      "id": "r20261202-008",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "The cat runs ___ the dog.",
+      "opts": [
+        "between",
+        "among",
+        "after"
+      ],
+      "a": 2,
+      "why": "Run after = mengejar."
+    },
+    {
+      "id": "r20261202-009",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "Twenty minus twelve is ___.",
+      "opts": [
+        "nine",
+        "eight",
+        "seven"
+      ],
+      "a": 1,
+      "why": "Dua puluh kurang dua belas sama dengan delapan."
+    },
+    {
+      "id": "r20261202-010",
+      "level": "Dasar",
+      "topic": "grammar",
+      "q": "A ___ can carry heavy things and has a hump.",
+      "opts": [
+        "horse",
+        "donkey",
+        "camel"
+      ],
+      "a": 2,
+      "why": "Unta (camel) punya punuk dan kuat membawa beban."
+    },
+    {
+      "id": "r20261202-011",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "She ___ the question carefully before answering.",
+      "opts": [
+        "read",
+        "reads",
+        "reading"
+      ],
+      "a": 0,
+      "why": "Simple past dari read adalah read (dibaca red)."
+    },
+    {
+      "id": "r20261202-012",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "The road is ___ than I thought; it took two hours.",
+      "opts": [
+        "long",
+        "longer",
+        "longest"
+      ],
+      "a": 1,
+      "why": "Perbandingan dari long adalah longer."
+    },
+    {
+      "id": "r20261202-013",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "We ___ a great movie at the cinema last night.",
+      "opts": [
+        "saw",
+        "see",
+        "seen"
+      ],
+      "a": 0,
+      "why": "Simple past dari see adalah saw."
+    },
+    {
+      "id": "r20261202-014",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "The rain has ___ stopped; we can go out now.",
+      "opts": [
+        "yet",
+        "just",
+        "still"
+      ],
+      "a": 1,
+      "why": "Has just stopped = baru saja berhenti."
+    },
+    {
+      "id": "r20261202-015",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "___ much sugar do you want in your tea?",
+      "opts": [
+        "What",
+        "Which",
+        "How"
+      ],
+      "a": 2,
+      "why": "Menanyakan jumlah tak terhitung: How much."
+    },
+    {
+      "id": "r20261202-016",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "While he ___ for the bus, he read a book.",
+      "opts": [
+        "was waiting",
+        "waits",
+        "waited"
+      ],
+      "a": 0,
+      "why": "While + past continuous untuk aksi yang sedang berlangsung."
+    },
+    {
+      "id": "r20261202-017",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "Of the three brothers, Budi is the ___.",
+      "opts": [
+        "taller",
+        "tall",
+        "tallest"
+      ],
+      "a": 2,
+      "why": "Superlatif dari tall adalah tallest."
+    },
+    {
+      "id": "r20261202-018",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "You ___ talk loudly in the library.",
+      "opts": [
+        "shouldn't",
+        "wouldn't",
+        "couldn't"
+      ],
+      "a": 0,
+      "why": "Sebaiknya tidak: shouldn't."
+    },
+    {
+      "id": "r20261202-019",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "There's too ___ noise here; I can't study.",
+      "opts": [
+        "many",
+        "much",
+        "few"
+      ],
+      "a": 1,
+      "why": "Noise tak terhitung, memakai too much."
+    },
+    {
+      "id": "r20261202-020",
+      "level": "Menengah",
+      "topic": "grammar",
+      "q": "He ___ English for two hours every evening.",
+      "opts": [
+        "practice",
+        "practicing",
+        "practices"
+      ],
+      "a": 2,
+      "why": "Present tense, he + practices."
+    },
+    {
+      "id": "r20261202-021",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "The bridge ___ twice since it was built in 1950.",
+      "opts": [
+        "repaired",
+        "has been repaired",
+        "was repairing"
+      ],
+      "a": 1,
+      "why": "Pasif present perfect: has been + V3."
+    },
+    {
+      "id": "r20261202-022",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "If she ___ the job, she would move to Jakarta.",
+      "opts": [
+        "offered",
+        "will be offered",
+        "were offered"
+      ],
+      "a": 2,
+      "why": "Second conditional pasif: if + were + V3."
+    },
+    {
+      "id": "r20261202-023",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "The man ___ son won the competition was very proud.",
+      "opts": [
+        "whose",
+        "who",
+        "which"
+      ],
+      "a": 0,
+      "why": "Whose menyatakan kepemilikan: anaknya."
+    },
+    {
+      "id": "r20261202-024",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "She said she ___ the package the day before.",
+      "opts": [
+        "has received",
+        "had received",
+        "receives"
+      ],
+      "a": 1,
+      "why": "Reported speech mundur satu tenses: had received."
+    },
+    {
+      "id": "r20261202-025",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "You ___ have warned me about the icy road.",
+      "opts": [
+        "might",
+        "will",
+        "would"
+      ],
+      "a": 0,
+      "why": "Might have + V3 = seharusnya mungkin (kritik sopan)."
+    },
+    {
+      "id": "r20261202-026",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "He keeps ___ the same mistake over and over.",
+      "opts": [
+        "to make",
+        "making",
+        "make"
+      ],
+      "a": 1,
+      "why": "Keep diikuti V-ing: keeps making."
+    },
+    {
+      "id": "r20261202-027",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "The windows need ___; they're filthy.",
+      "opts": [
+        "clean",
+        "cleaned",
+        "cleaning"
+      ],
+      "a": 2,
+      "why": "Need + V-ing = perlu di- (makna pasif)."
+    },
+    {
+      "id": "r20261202-028",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "___ I known about the traffic, I would have left earlier.",
+      "opts": [
+        "Had",
+        "If",
+        "Should"
+      ],
+      "a": 0,
+      "why": "Inversi third conditional: Had I known ..."
+    },
+    {
+      "id": "r20261202-029",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "The more he explained, ___ confused I became.",
+      "opts": [
+        "more",
+        "most",
+        "the more"
+      ],
+      "a": 2,
+      "why": "Pola the + comparative, the + comparative."
+    },
+    {
+      "id": "r20261202-030",
+      "level": "Menengah atas",
+      "topic": "grammar",
+      "q": "She got her hair ___ at the salon yesterday.",
+      "opts": [
+        "cut",
+        "to cut",
+        "cutting"
+      ],
+      "a": 0,
+      "why": "Causative get something + V3: got her hair cut."
+    },
+    {
+      "id": "r20261202-031",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "Only then ___ I realize my mistake.",
+      "opts": [
+        "had",
+        "did",
+        "was"
+      ],
+      "a": 1,
+      "why": "Inversi setelah only then: Only then did I realize."
+    },
+    {
+      "id": "r20261202-032",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "The company went ___ during the economic crisis.",
+      "opts": [
+        "down",
+        "out",
+        "under"
+      ],
+      "a": 2,
+      "why": "Idiom go under = bangkrut."
+    },
+    {
+      "id": "r20261202-033",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "He's as busy as a ___ these days.",
+      "opts": [
+        "beaver",
+        "bee",
+        "ant"
+      ],
+      "a": 1,
+      "why": "Idiom busy as a bee = sangat sibuk."
+    },
+    {
+      "id": "r20261202-034",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "The negotiations hit a ___ over the salary issue.",
+      "opts": [
+        "rock",
+        "door",
+        "wall"
+      ],
+      "a": 2,
+      "why": "Idiom hit a wall = menemui jalan buntu."
+    },
+    {
+      "id": "r20261202-035",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "She stumbled ___ some old photos in the attic.",
+      "opts": [
+        "upon",
+        "over",
+        "into"
+      ],
+      "a": 0,
+      "why": "Phrasal verb stumble upon = menemukan tak sengaja."
+    },
+    {
+      "id": "r20261202-036",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "The minister played ___ the scandal in his speech.",
+      "opts": [
+        "off",
+        "down",
+        "out"
+      ],
+      "a": 1,
+      "why": "Phrasal verb play down = meremehkan/menyembunyikan."
+    },
+    {
+      "id": "r20261202-037",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "Don't put the cart before the ___.",
+      "opts": [
+        "horse",
+        "cow",
+        "goat"
+      ],
+      "a": 0,
+      "why": "Peribahasa: jangan lakukan sesuatu dengan urutan terbalik."
+    },
+    {
+      "id": "r20261202-038",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "The team's victory was a ___ in the arm for the whole town.",
+      "opts": [
+        "kick",
+        "shot",
+        "hit"
+      ],
+      "a": 1,
+      "why": "Idiom a shot in the arm = dorongan semangat."
+    },
+    {
+      "id": "r20261202-039",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "So little ___ she know about the danger that she went alone.",
+      "opts": [
+        "had",
+        "was",
+        "did"
+      ],
+      "a": 2,
+      "why": "Inversi setelah so little: So little did she know."
+    },
+    {
+      "id": "r20261202-040",
+      "level": "Menuju lancar",
+      "topic": "grammar",
+      "q": "He worked his fingers to the ___ to feed his family.",
+      "opts": [
+        "bone",
+        "skin",
+        "end"
+      ],
+      "a": 0,
+      "why": "Idiom work your fingers to the bone = bekerja sangat keras."
+    }
+  ],
+  "articles": [
+    {
+      "id": "r20261202-a01",
+      "level": "Dasar",
+      "title": "Beni's First Flight",
+      "body": [
+        "Beni is nine years old, and today he is on a plane for the first time. He and his father are flying from Jakarta to Surabaya. Before the plane takes off, the flight attendant shows everyone how to use the seatbelt.",
+        "Beni sits next to the window. When the plane goes up, he looks outside. The houses and cars become very small, like toys. Then the plane is above the clouds. The clouds look like white cotton.",
+        "After one hour, the plane lands in Surabaya. Uncle Hasan meets them at the airport. 'How was your first flight?' he asks. Beni smiles. 'Amazing! I want to fly again!'"
+      ],
+      "gloss": {
+        "flight": "penerbangan",
+        "attendant": "pramugari",
+        "seatbelt": "sabuk pengaman",
+        "takes off": "lepas landas",
+        "clouds": "awan",
+        "cotton": "kapas",
+        "lands": "mendarat"
+      },
+      "qs": [
+        {
+          "q": "Where does Beni fly to?",
+          "opts": [
+            "Jakarta",
+            "Medan",
+            "Surabaya"
+          ],
+          "a": 2
+        },
+        {
+          "q": "What do the clouds look like?",
+          "opts": [
+            "White cotton",
+            "Grey smoke",
+            "Soft pillows"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Who meets them at the airport?",
+          "opts": [
+            "Grandpa",
+            "Uncle Hasan",
+            "The flight attendant"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "r20261202-a02",
+      "level": "Menengah",
+      "title": "The Flood Helper",
+      "body": [
+        "Last month, heavy rain fell for three days in Fajar's town. The river overflowed, and brown water entered hundreds of houses. Many families had to leave their homes and stay at the school shelter.",
+        "Fajar, a sixteen-year-old student, wanted to help. Every morning, he joined the volunteers at the town hall. He carried boxes of food and bottles of water to the shelter and helped old people find their families.",
+        "After five days, the water went down, and the families went home. Fajar was tired, but he felt proud. 'Helping others is the best feeling in the world,' he told his mother. She smiled and said she was proud of him too."
+      ],
+      "gloss": {
+        "flood": "banjir",
+        "overflowed": "meluap",
+        "shelter": "tempat pengungsian",
+        "volunteers": "relawan",
+        "carried": "membawa",
+        "went down": "surut",
+        "proud": "bangga"
+      },
+      "qs": [
+        {
+          "q": "Why did the families leave their homes?",
+          "opts": [
+            "They went on holiday",
+            "The school was closed",
+            "Flood water entered their houses"
+          ],
+          "a": 2
+        },
+        {
+          "q": "What did Fajar carry to the shelter?",
+          "opts": [
+            "Blankets and clothes",
+            "Boxes of food and water",
+            "Books and toys"
+          ],
+          "a": 1
+        },
+        {
+          "q": "How did Fajar feel at the end?",
+          "opts": [
+            "Sad and angry",
+            "Scared of the rain",
+            "Tired but proud"
+          ],
+          "a": 2
+        }
+      ]
+    }
+  ]
+}
