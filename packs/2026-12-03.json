@@ -1,0 +1,587 @@
+{
+  "date": "2026-12-03",
+  "bank": [
+    {
+      "id": "r20261203-001",
+      "level": "Dasar",
+      "q": "The baby is ___ in the crib.",
+      "opts": [
+        "sleeping",
+        "sleeps",
+        "sleep"
+      ],
+      "a": 0,
+      "why": "Present continuous: is + verb-ing untuk kejadian yang sedang berlangsung."
+    },
+    {
+      "id": "r20261203-002",
+      "level": "Dasar",
+      "q": "A ___ has a long neck and eats leaves.",
+      "opts": [
+        "monkey",
+        "giraffe",
+        "snake"
+      ],
+      "a": 1,
+      "why": "Leher panjang dan makan daun = jerapah (giraffe)."
+    },
+    {
+      "id": "r20261203-003",
+      "level": "Dasar",
+      "q": "There are seven days in a ___.",
+      "opts": [
+        "month",
+        "year",
+        "week"
+      ],
+      "a": 2,
+      "why": "Tujuh hari = satu minggu (week)."
+    },
+    {
+      "id": "r20261203-004",
+      "level": "Dasar",
+      "q": "The children ___ in the park now.",
+      "opts": [
+        "are playing",
+        "is playing",
+        "plays"
+      ],
+      "a": 0,
+      "why": "Now = sedang berlangsung; subjek jamak memakai are + verb-ing."
+    },
+    {
+      "id": "r20261203-005",
+      "level": "Dasar",
+      "q": "___ is your bag? - It's under the chair.",
+      "opts": [
+        "When",
+        "Who",
+        "Where"
+      ],
+      "a": 2,
+      "why": "Jawaban berupa tempat (under the chair), jadi tanyanya Where."
+    },
+    {
+      "id": "r20261203-006",
+      "level": "Dasar",
+      "q": "The grass is ___.",
+      "opts": [
+        "green",
+        "blue",
+        "yellow"
+      ],
+      "a": 0,
+      "why": "Rumput berwarna hijau (green)."
+    },
+    {
+      "id": "r20261203-007",
+      "level": "Dasar",
+      "q": "She ___ her homework after dinner.",
+      "opts": [
+        "do",
+        "does",
+        "doing"
+      ],
+      "a": 1,
+      "why": "Subjek she memakai does (present simple)."
+    },
+    {
+      "id": "r20261203-008",
+      "level": "Dasar",
+      "q": "Ten plus fifteen is ___.",
+      "opts": [
+        "twenty",
+        "thirty",
+        "twenty-five"
+      ],
+      "a": 2,
+      "why": "10 + 15 = 25 (twenty-five)."
+    },
+    {
+      "id": "r20261203-009",
+      "level": "Dasar",
+      "q": "She ___ to school by bicycle.",
+      "opts": [
+        "go",
+        "goes",
+        "going"
+      ],
+      "a": 1,
+      "why": "Subjek she memakai goes (present simple)."
+    },
+    {
+      "id": "r20261203-010",
+      "level": "Dasar",
+      "q": "The fish swims in the ___.",
+      "opts": [
+        "sky",
+        "road",
+        "pond"
+      ],
+      "a": 2,
+      "why": "Ikan berenang di kolam (pond)."
+    },
+    {
+      "id": "r20261203-011",
+      "level": "Menengah",
+      "q": "They ___ to Bali last holiday.",
+      "opts": [
+        "went",
+        "go",
+        "goes"
+      ],
+      "a": 0,
+      "why": "Last holiday = lampau; bentuk past dari go adalah went."
+    },
+    {
+      "id": "r20261203-012",
+      "level": "Menengah",
+      "q": "This book is ___ than that one.",
+      "opts": [
+        "interesting",
+        "more interesting",
+        "most interesting"
+      ],
+      "a": 1,
+      "why": "Perbandingan dua benda: more + adjective panjang + than."
+    },
+    {
+      "id": "r20261203-013",
+      "level": "Menengah",
+      "q": "I haven't finished my lunch ___.",
+      "opts": [
+        "yet",
+        "just",
+        "already"
+      ],
+      "a": 0,
+      "why": "Yet dipakai di akhir kalimat negatif present perfect."
+    },
+    {
+      "id": "r20261203-014",
+      "level": "Menengah",
+      "q": "She ___ TV when I arrived.",
+      "opts": [
+        "watched",
+        "was watching",
+        "is watching"
+      ],
+      "a": 1,
+      "why": "Past continuous untuk kegiatan yang sedang berlangsung saat kejadian lain datang."
+    },
+    {
+      "id": "r20261203-015",
+      "level": "Menengah",
+      "q": "Have you ever ___ to Singapore?",
+      "opts": [
+        "gone",
+        "went",
+        "been"
+      ],
+      "a": 2,
+      "why": "Have you ever been to = pernah ke (sudah kembali); gone berarti masih di sana."
+    },
+    {
+      "id": "r20261203-016",
+      "level": "Menengah",
+      "q": "We ___ the museum last Saturday.",
+      "opts": [
+        "visited",
+        "visit",
+        "visiting"
+      ],
+      "a": 0,
+      "why": "Last Saturday = lampau, jadi pakai past tense: visited."
+    },
+    {
+      "id": "r20261203-017",
+      "level": "Menengah",
+      "q": "Of all the students, Rina works the ___.",
+      "opts": [
+        "harder",
+        "hard",
+        "hardest"
+      ],
+      "a": 2,
+      "why": "Superlatif: the hardest karena membandingkan semua siswa."
+    },
+    {
+      "id": "r20261203-018",
+      "level": "Menengah",
+      "q": "There isn't ___ milk left in the fridge.",
+      "opts": [
+        "much",
+        "many",
+        "a few"
+      ],
+      "a": 0,
+      "why": "Milk tak terhitung, jadi pakai much; many dan a few untuk kata terhitung."
+    },
+    {
+      "id": "r20261203-019",
+      "level": "Menengah",
+      "q": "He ___ his keys, so he can't open the door.",
+      "opts": [
+        "loses",
+        "has lost",
+        "is losing"
+      ],
+      "a": 1,
+      "why": "Present perfect: kejadian lampau dengan akibat sekarang (tidak bisa buka pintu)."
+    },
+    {
+      "id": "r20261203-020",
+      "level": "Menengah",
+      "q": "My brother is ___ at math than me.",
+      "opts": [
+        "good",
+        "best",
+        "better"
+      ],
+      "a": 2,
+      "why": "Bentuk perbandingan dari good adalah better."
+    },
+    {
+      "id": "r20261203-021",
+      "level": "Menengah atas",
+      "q": "The letter ___ by Sinta yesterday.",
+      "opts": [
+        "wrote",
+        "was written",
+        "is writing"
+      ],
+      "a": 1,
+      "why": "Pasif lampau: was + past participle (written)."
+    },
+    {
+      "id": "r20261203-022",
+      "level": "Menengah atas",
+      "q": "If it ___ tomorrow, we will stay home.",
+      "opts": [
+        "will rain",
+        "rained",
+        "rains"
+      ],
+      "a": 2,
+      "why": "First conditional: if + present simple, will + verb."
+    },
+    {
+      "id": "r20261203-023",
+      "level": "Menengah atas",
+      "q": "I look forward to ___ you again soon.",
+      "opts": [
+        "seeing",
+        "see",
+        "saw"
+      ],
+      "a": 0,
+      "why": "Look forward to diikuti verb-ing (gerund)."
+    },
+    {
+      "id": "r20261203-024",
+      "level": "Menengah atas",
+      "q": "The house ___ by my grandfather in 1970.",
+      "opts": [
+        "built",
+        "was built",
+        "is built"
+      ],
+      "a": 1,
+      "why": "Pasif lampau: was + past participle (built); tanpa was, kalimat tidak punya kata kerja utama."
+    },
+    {
+      "id": "r20261203-025",
+      "level": "Menengah atas",
+      "q": "She avoided ___ about the accident.",
+      "opts": [
+        "talking",
+        "to talk",
+        "talk"
+      ],
+      "a": 0,
+      "why": "Avoid selalu diikuti verb-ing."
+    },
+    {
+      "id": "r20261203-026",
+      "level": "Menengah atas",
+      "q": "___ harder, you would have passed the test.",
+      "opts": [
+        "If you worked",
+        "Had you worked",
+        "Should you work"
+      ],
+      "a": 1,
+      "why": "Inversi conditional 3: Had you worked = If you had worked."
+    },
+    {
+      "id": "r20261203-027",
+      "level": "Menengah atas",
+      "q": "The teacher made us ___ the essay again.",
+      "opts": [
+        "to rewrite",
+        "rewriting",
+        "rewrite"
+      ],
+      "a": 2,
+      "why": "Make + object + verb dasar (tanpa to)."
+    },
+    {
+      "id": "r20261203-028",
+      "level": "Menengah atas",
+      "q": "Not only ___ late, but he also forgot his books.",
+      "opts": [
+        "was he",
+        "he was",
+        "is he"
+      ],
+      "a": 0,
+      "why": "Setelah Not only di awal kalimat, subjek dan auxiliary dibalik (inversi)."
+    },
+    {
+      "id": "r20261203-029",
+      "level": "Menengah atas",
+      "q": "The project must ___ by Friday.",
+      "opts": [
+        "finish",
+        "finished",
+        "be finished"
+      ],
+      "a": 2,
+      "why": "Pasif setelah modal: must be + past participle."
+    },
+    {
+      "id": "r20261203-030",
+      "level": "Menengah atas",
+      "q": "I'd rather you ___ smoke inside the house.",
+      "opts": [
+        "didn't",
+        "don't",
+        "won't"
+      ],
+      "a": 0,
+      "why": "I'd rather + orang lain memakai past simple untuk makna sekarang."
+    },
+    {
+      "id": "r20261203-031",
+      "level": "Menuju lancar",
+      "q": "The new policy came into ___ last month.",
+      "opts": [
+        "affect",
+        "effect",
+        "action"
+      ],
+      "a": 1,
+      "why": "Come into effect = mulai berlaku; affect adalah kata kerja, bukan bentuk idiom."
+    },
+    {
+      "id": "r20261203-032",
+      "level": "Menuju lancar",
+      "q": "She ___ out to be the best candidate.",
+      "opts": [
+        "came",
+        "went",
+        "turned"
+      ],
+      "a": 2,
+      "why": "Turn out to be = ternyata menjadi."
+    },
+    {
+      "id": "r20261203-033",
+      "level": "Menuju lancar",
+      "q": "He's been burning the ___ oil to finish his thesis.",
+      "opts": [
+        "night",
+        "midnight",
+        "evening"
+      ],
+      "a": 1,
+      "why": "Idiom burn the midnight oil = begadang untuk bekerja/belajar."
+    },
+    {
+      "id": "r20261203-034",
+      "level": "Menuju lancar",
+      "q": "The manager ___ light on the cause of the failure.",
+      "opts": [
+        "put",
+        "brought",
+        "shed"
+      ],
+      "a": 2,
+      "why": "Idiom shed light on = menjelaskan/membuat jelas."
+    },
+    {
+      "id": "r20261203-035",
+      "level": "Menuju lancar",
+      "q": "No sooner ___ the bell rung than the students rushed out.",
+      "opts": [
+        "had",
+        "did",
+        "has"
+      ],
+      "a": 0,
+      "why": "No sooner + past perfect (inversi): No sooner had ... than ..."
+    },
+    {
+      "id": "r20261203-036",
+      "level": "Menuju lancar",
+      "q": "They decided to ___ off the meeting until next week.",
+      "opts": [
+        "take",
+        "put",
+        "call"
+      ],
+      "a": 1,
+      "why": "Put off = menunda; call off = membatalkan, take off = lepas landas/melepas."
+    },
+    {
+      "id": "r20261203-037",
+      "level": "Menuju lancar",
+      "q": "The scandal gave ___ to a public outcry.",
+      "opts": [
+        "rise",
+        "birth",
+        "way"
+      ],
+      "a": 0,
+      "why": "Give rise to = menyebabkan; give way to = mengalah/menyerah pada."
+    },
+    {
+      "id": "r20261203-038",
+      "level": "Menuju lancar",
+      "q": "She's always blowing her own ___.",
+      "opts": [
+        "drum",
+        "trumpet",
+        "flute"
+      ],
+      "a": 1,
+      "why": "Idiom blow one's own trumpet = membanggakan diri sendiri."
+    },
+    {
+      "id": "r20261203-039",
+      "level": "Menuju lancar",
+      "q": "Little ___ they know what awaited them.",
+      "opts": [
+        "do",
+        "had",
+        "did"
+      ],
+      "a": 2,
+      "why": "Little did they know = mereka sama sekali tidak tahu (inversi)."
+    },
+    {
+      "id": "r20261203-040",
+      "level": "Menuju lancar",
+      "q": "The company ___ through a rough patch last year.",
+      "opts": [
+        "went",
+        "came",
+        "passed"
+      ],
+      "a": 0,
+      "why": "Go through a rough patch = melewati masa sulit."
+    }
+  ],
+  "articles": [
+    {
+      "id": "r20261203-a01",
+      "level": "Dasar",
+      "title": "Mia's New Neighbors",
+      "body": [
+        "Mia and her family move to a new house in Bandung. The house is small but nice.",
+        "Next door lives a friendly family. They have two children, Dito and Rara. In the afternoon, Dito and Rara say hello and bring a plate of cakes.",
+        "Mia's mother makes tea for everyone. Then Mia, Dito, and Rara play badminton in the yard. Mia is happy. She has new friends."
+      ],
+      "gloss": {
+        "neighbors": "tetangga",
+        "move": "pindah",
+        "friendly": "ramah",
+        "plate": "piring",
+        "cakes": "kue",
+        "yard": "halaman",
+        "badminton": "bulu tangkis",
+        "happy": "senang"
+      },
+      "qs": [
+        {
+          "q": "Where does Mia move?",
+          "opts": [
+            "To a school in Bandung",
+            "To an old farm",
+            "To a new house in Bandung"
+          ],
+          "a": 2
+        },
+        {
+          "q": "What do the neighbors bring?",
+          "opts": [
+            "A plate of cakes",
+            "A basket of rice",
+            "A bowl of soup"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What do the children play?",
+          "opts": [
+            "Football",
+            "Badminton",
+            "Volleyball"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "r20261203-a02",
+      "level": "Menengah",
+      "title": "The Science Fair Winner",
+      "body": [
+        "Andi is a student at a junior high school in Yogyakarta. For the school science fair, he built a simple water filter. He made it from plastic bottles, sand, gravel, and charcoal.",
+        "At the fair, Andi poured dirty river water into the top of the filter. Slowly, clean water came out at the bottom. The judges watched carefully and asked him many questions.",
+        "In the evening, the school announced the winners. Andi won first prize! He was very proud. Now he wants to make more filters for the people in his village."
+      ],
+      "gloss": {
+        "science fair": "pameran sains",
+        "filter": "penyaring",
+        "gravel": "kerikil",
+        "charcoal": "arang",
+        "poured": "menuangkan",
+        "judges": "juri",
+        "announced": "mengumumkan",
+        "prize": "hadiah",
+        "proud": "bangga",
+        "village": "desa"
+      },
+      "qs": [
+        {
+          "q": "What did Andi build for the science fair?",
+          "opts": [
+            "A robot arm",
+            "A solar lamp",
+            "A water filter"
+          ],
+          "a": 2
+        },
+        {
+          "q": "What materials did he use?",
+          "opts": [
+            "Wood, glass, and metal",
+            "Bottles, sand, gravel, and charcoal",
+            "Paper, glue, and paint"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What does Andi want to do next?",
+          "opts": [
+            "Sell the filter to a shop",
+            "Study at a university",
+            "Make more filters for his village"
+          ],
+          "a": 2
+        }
+      ]
+    }
+  ]
+}
