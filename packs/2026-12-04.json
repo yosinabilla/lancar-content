@@ -1,0 +1,586 @@
+{
+  "date": "2026-12-04",
+  "bank": [
+    {
+      "id": "r20261204-001",
+      "level": "Dasar",
+      "q": "A ___ flies planes for a living.",
+      "why": "Pilot menerbangkan pesawat; sailor = pelaut, soldier = tentara.",
+      "opts": [
+        "pilot",
+        "sailor",
+        "soldier"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261204-002",
+      "level": "Dasar",
+      "q": "She ___ TV every night after dinner.",
+      "why": "Subjek she memakai watches (present simple).",
+      "opts": [
+        "watch",
+        "watches",
+        "watching"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261204-003",
+      "level": "Dasar",
+      "q": "The opposite of 'short' (tinggi badan) is ___.",
+      "why": "Lawan kata pendek (untuk tinggi) adalah tall (tinggi).",
+      "opts": [
+        "small",
+        "thin",
+        "tall"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261204-004",
+      "level": "Dasar",
+      "q": "A ___ has eight legs and makes a web.",
+      "why": "Laba-laba (spider) punya delapan kaki dan membuat sarang jaring.",
+      "opts": [
+        "spider",
+        "bee",
+        "ant"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261204-005",
+      "level": "Dasar",
+      "q": "We sleep on a ___ at night.",
+      "why": "Kita tidur di tempat tidur (bed).",
+      "opts": [
+        "chair",
+        "table",
+        "bed"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261204-006",
+      "level": "Dasar",
+      "q": "___ are my shoes? - Under the bed.",
+      "why": "Jawaban berupa tempat, jadi tanyanya Where.",
+      "opts": [
+        "Where",
+        "When",
+        "What"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261204-007",
+      "level": "Dasar",
+      "q": "The students ___ quietly in the classroom now.",
+      "why": "Now = sedang berlangsung; subjek jamak memakai are + verb-ing.",
+      "opts": [
+        "is sitting",
+        "are sitting",
+        "sit"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261204-008",
+      "level": "Dasar",
+      "q": "Five times six is ___.",
+      "why": "5 x 6 = 30 (thirty).",
+      "opts": [
+        "twenty-five",
+        "forty",
+        "thirty"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261204-009",
+      "level": "Dasar",
+      "q": "A ___ gives milk and says 'moo'.",
+      "why": "Sapi (cow) menghasilkan susu dan bersuara 'moo'.",
+      "opts": [
+        "goat",
+        "cow",
+        "horse"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261204-010",
+      "level": "Dasar",
+      "q": "I ___ my teeth twice a day.",
+      "why": "Subjek I memakai bentuk dasar (brush).",
+      "opts": [
+        "brushes",
+        "brushing",
+        "brush"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261204-011",
+      "level": "Menengah",
+      "q": "My family ___ to the beach every month.",
+      "why": "Every month = kebiasaan; subjek tunggal (family) memakai goes.",
+      "opts": [
+        "goes",
+        "go",
+        "is going"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261204-012",
+      "level": "Menengah",
+      "q": "I ___ my grandmother last Sunday.",
+      "why": "Last Sunday = lampau, pakai past tense: visited.",
+      "opts": [
+        "visit",
+        "visited",
+        "am visiting"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261204-013",
+      "level": "Menengah",
+      "q": "This test is ___ than the last one.",
+      "why": "Perbandingan dua hal: easier + than.",
+      "opts": [
+        "easier",
+        "easy",
+        "easiest"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261204-014",
+      "level": "Menengah",
+      "q": "We ___ already ___ this movie, so let's watch another one.",
+      "why": "Present perfect dengan already: have + past participle (seen).",
+      "opts": [
+        "did/see",
+        "have/seen",
+        "are/seeing"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261204-015",
+      "level": "Menengah",
+      "q": "She is the ___ singer in her school.",
+      "why": "Superlatif: the best (dari semua penyanyi di sekolah).",
+      "opts": [
+        "better",
+        "good",
+        "best"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261204-016",
+      "level": "Menengah",
+      "q": "___ you finish your homework yet?",
+      "why": "Yet + present perfect: Have you ... yet?",
+      "opts": [
+        "Have",
+        "Did",
+        "Do"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261204-017",
+      "level": "Menengah",
+      "q": "While we ___ home, it started to rain.",
+      "why": "Past continuous untuk kegiatan yang sedang berlangsung saat kejadian lain datang.",
+      "opts": [
+        "walked",
+        "are walking",
+        "were walking"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261204-018",
+      "level": "Menengah",
+      "q": "You ___ be late for the exam tomorrow.",
+      "why": "Shouldn't = sebaiknya tidak; memberi nasihat.",
+      "opts": [
+        "shouldn't",
+        "won't",
+        "don't"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261204-019",
+      "level": "Menengah",
+      "q": "There are too ___ people on the bus; it's very crowded.",
+      "why": "People terhitung, jadi pakai many; much untuk kata tak terhitung.",
+      "opts": [
+        "much",
+        "many",
+        "a little"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261204-020",
+      "level": "Menengah",
+      "q": "He ___ in this town since 2015.",
+      "why": "Since 2015 = dari dulu sampai sekarang, pakai present perfect.",
+      "opts": [
+        "lives",
+        "is living",
+        "has lived"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261204-021",
+      "level": "Menengah atas",
+      "q": "The novel ___ into ten languages so far.",
+      "why": "Present perfect pasif: has been + past participle (so far = sampai sekarang).",
+      "opts": [
+        "translated",
+        "has been translated",
+        "is translating"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261204-022",
+      "level": "Menengah atas",
+      "q": "If I ___ rich, I would travel around the world.",
+      "why": "Second conditional: if + past (were untuk semua subjek).",
+      "opts": [
+        "am",
+        "will be",
+        "were"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261204-023",
+      "level": "Menengah atas",
+      "q": "She asked me if I ___ her brother before.",
+      "why": "Reported speech mundur: past perfect (had met).",
+      "opts": [
+        "had met",
+        "have met",
+        "meet"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261204-024",
+      "level": "Menengah atas",
+      "q": "The children were made ___ their beds every morning.",
+      "why": "Pasif dari make + object + verb: be made to + verb (to muncul kembali).",
+      "opts": [
+        "make",
+        "to make",
+        "making"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261204-025",
+      "level": "Menengah atas",
+      "q": "I don't mind ___ the windows.",
+      "why": "Mind diikuti verb-ing (gerund).",
+      "opts": [
+        "closing",
+        "to close",
+        "close"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261204-026",
+      "level": "Menengah atas",
+      "q": "The work ___ by the time the manager arrived.",
+      "why": "Past perfect pasif: pekerjaan selesai lebih dulu sebelum manajer tiba.",
+      "opts": [
+        "was finishing",
+        "had been finished",
+        "has finished"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261204-027",
+      "level": "Menengah atas",
+      "q": "He is used to ___ up early since his army days.",
+      "why": "Be used to + verb-ing = terbiasa melakukan.",
+      "opts": [
+        "get",
+        "got",
+        "getting"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261204-028",
+      "level": "Menengah atas",
+      "q": "The report needs ___ before the meeting.",
+      "why": "Need + verb-ing = perlu di-... (makna pasif).",
+      "opts": [
+        "checking",
+        "checked",
+        "check"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261204-029",
+      "level": "Menengah atas",
+      "q": "Seldom ___ such a beautiful sunset.",
+      "why": "Inversi setelah seldom di awal kalimat.",
+      "opts": [
+        "I have seen",
+        "I saw",
+        "have I seen"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261204-030",
+      "level": "Menengah atas",
+      "q": "She suggested ___ a taxi instead of walking.",
+      "why": "Suggest diikuti verb-ing.",
+      "opts": [
+        "taking",
+        "to take",
+        "take"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261204-031",
+      "level": "Menuju lancar",
+      "q": "The two companies struck a ___ after weeks of talks.",
+      "why": "Strike a deal = mencapai kesepakatan (idiom).",
+      "opts": [
+        "bargain",
+        "deal",
+        "contract"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261204-032",
+      "level": "Menuju lancar",
+      "q": "He's been feeling under the ___ since Monday.",
+      "why": "Idiom under the weather = merasa kurang sehat.",
+      "opts": [
+        "climate",
+        "clouds",
+        "weather"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261204-033",
+      "level": "Menuju lancar",
+      "q": "The witness's story didn't ___ up under questioning.",
+      "why": "Hold up = tetap masuk akal/tahan diperiksa; stand up untuk orang/berdiri.",
+      "opts": [
+        "turn",
+        "hold",
+        "keep"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261204-034",
+      "level": "Menuju lancar",
+      "q": "Scarcely had she entered the room ___ the phone rang.",
+      "why": "Scarcely ... when (pasangan tetap); No sooner ... than.",
+      "opts": [
+        "than",
+        "then",
+        "when"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261204-035",
+      "level": "Menuju lancar",
+      "q": "The government is trying to ___ down on illegal logging.",
+      "why": "Crack down on = menindak tegas.",
+      "opts": [
+        "crack",
+        "break",
+        "cut"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261204-036",
+      "level": "Menuju lancar",
+      "q": "She let the cat out of the ___ about the surprise party.",
+      "why": "Idiom let the cat out of the bag = membocorkan rahasia.",
+      "opts": [
+        "box",
+        "bag",
+        "house"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261204-037",
+      "level": "Menuju lancar",
+      "q": "The talks reached a ___ over border issues.",
+      "why": "Reach a deadlock = menemui jalan buntu.",
+      "opts": [
+        "deadlock",
+        "deadline",
+        "deadweight"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261204-038",
+      "level": "Menuju lancar",
+      "q": "He passed the exam with flying ___.",
+      "why": "Idiom with flying colors = dengan sangat sukses.",
+      "opts": [
+        "marks",
+        "colors",
+        "flags"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261204-039",
+      "level": "Menuju lancar",
+      "q": "The old bridge finally gave ___ under the weight of the flood.",
+      "why": "Give way = runtuh; give in = menyerah, give up = berhenti.",
+      "opts": [
+        "in",
+        "up",
+        "way"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261204-040",
+      "level": "Menuju lancar",
+      "q": "Barely ___ he finished speaking when the lights went out.",
+      "why": "Barely + past perfect dengan inversi: Barely had he ...",
+      "opts": [
+        "had",
+        "did",
+        "was"
+      ],
+      "a": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "r20261204-a01",
+      "level": "Dasar",
+      "title": "Dina's Vegetable Garden",
+      "body": [
+        "Dina has a small garden behind her house. She grows tomatoes, carrots, and spinach there.",
+        "Every morning, Dina waters the plants and pulls out the weeds. Her little brother, Yusuf, likes to help her. He carries the small watering can.",
+        "In three months, the vegetables are ready. Dina's mother cooks a fresh soup with the carrots and spinach. It tastes delicious. Dina is proud of her garden."
+      ],
+      "gloss": {
+        "garden": "kebun",
+        "grows": "menanam",
+        "spinach": "bayam",
+        "waters": "menyiram",
+        "weeds": "rumput liar",
+        "watering can": "ceret penyiram",
+        "fresh": "segar",
+        "delicious": "lezat",
+        "proud": "bangga"
+      },
+      "qs": [
+        {
+          "q": "Where is Dina's garden?",
+          "opts": [
+            "In front of her school",
+            "Next to the market",
+            "Behind her house"
+          ],
+          "a": 2
+        },
+        {
+          "q": "What does Yusuf carry?",
+          "opts": [
+            "The small watering can",
+            "A big basket",
+            "A bag of seeds"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What does Dina's mother cook?",
+          "opts": [
+            "Fried chicken",
+            "A fresh vegetable soup",
+            "A sweet cake"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "r20261204-a02",
+      "level": "Menengah",
+      "title": "The Old Lighthouse Keeper",
+      "body": [
+        "Pak Salim has worked as a lighthouse keeper for thirty years. His lighthouse stands on a small rocky island near Lampung.",
+        "Every evening, before the sun goes down, he climbs one hundred and twenty steps to light the big lamp. The light warns ships about the dangerous rocks.",
+        "Last month, a strong storm hit the island. Pak Salim kept the lamp burning all night. In the morning, a fisherman came to thank him. Because of the light, his boat had found the safe path home."
+      ],
+      "gloss": {
+        "lighthouse": "mercusuar",
+        "keeper": "penjaga",
+        "rocky": "berbatu",
+        "climbs": "menaiki",
+        "warns": "memperingatkan",
+        "storm": "badai",
+        "burning": "menyala",
+        "safe path": "jalur yang aman"
+      },
+      "qs": [
+        {
+          "q": "How long has Pak Salim worked as a lighthouse keeper?",
+          "opts": [
+            "For thirteen years",
+            "For twenty years",
+            "For thirty years"
+          ],
+          "a": 2
+        },
+        {
+          "q": "Why does he light the big lamp every evening?",
+          "opts": [
+            "To cook his dinner",
+            "To warn ships about the dangerous rocks",
+            "To call the fishermen"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What happened during the storm?",
+          "opts": [
+            "The lighthouse fell down",
+            "Pak Salim left the island",
+            "Pak Salim kept the lamp burning all night"
+          ],
+          "a": 2
+        }
+      ]
+    }
+  ]
+}
