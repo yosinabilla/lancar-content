@@ -1,0 +1,585 @@
+{
+  "date": "2026-12-05",
+  "bank": [
+    {
+      "id": "r20261205-001",
+      "level": "Dasar",
+      "q": "The opposite of 'heavy' is ___.",
+      "why": "Lawan kata heavy (berat) adalah light (ringan).",
+      "opts": [
+        "light",
+        "big",
+        "soft"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261205-002",
+      "level": "Dasar",
+      "q": "He ___ his bicycle to school every day.",
+      "why": "Subjek he memakai rides (present simple).",
+      "opts": [
+        "ride",
+        "rides",
+        "riding"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261205-003",
+      "level": "Dasar",
+      "q": "There are sixty minutes in an ___.",
+      "why": "Enam puluh menit = satu jam (hour).",
+      "opts": [
+        "day",
+        "week",
+        "hour"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261205-004",
+      "level": "Dasar",
+      "q": "A ___ barks and guards the house.",
+      "why": "Anjing (dog) menggonggong dan menjaga rumah.",
+      "opts": [
+        "dog",
+        "cat",
+        "duck"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261205-005",
+      "level": "Dasar",
+      "q": "My mother ___ fried rice for breakfast.",
+      "why": "Kegiatan yang sudah selesai memakai past tense: cooked.",
+      "opts": [
+        "cooks",
+        "cooking",
+        "cooked"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261205-006",
+      "level": "Dasar",
+      "q": "___ is your birthday? - In June.",
+      "why": "Jawaban berupa waktu, jadi tanyanya When.",
+      "opts": [
+        "When",
+        "Where",
+        "Who"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261205-007",
+      "level": "Dasar",
+      "q": "The baby ___ because it is hungry.",
+      "why": "Sedang terjadi sekarang: present continuous is crying.",
+      "opts": [
+        "cry",
+        "is crying",
+        "cries"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261205-008",
+      "level": "Dasar",
+      "q": "A ___ grows in the garden and smells nice.",
+      "why": "Bunga (flower) tumbuh di kebun dan harum.",
+      "opts": [
+        "stone",
+        "chair",
+        "flower"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261205-009",
+      "level": "Dasar",
+      "q": "We wear ___ on our feet when we go out.",
+      "why": "Sepatu (shoes) dipakai di kaki.",
+      "opts": [
+        "hats",
+        "shoes",
+        "gloves"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261205-010",
+      "level": "Dasar",
+      "q": "I have two ___; one is red and one is blue.",
+      "why": "Dua = jamak: pencils.",
+      "opts": [
+        "pencil",
+        "penciles",
+        "pencils"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261205-011",
+      "level": "Menengah",
+      "q": "They ___ a new house in the city last year.",
+      "why": "Last year = lampau; bentuk past dari buy adalah bought.",
+      "opts": [
+        "bought",
+        "buy",
+        "are buying"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261205-012",
+      "level": "Menengah",
+      "q": "Your bag is ___ than mine.",
+      "why": "Perbandingan dua benda: heavier + than.",
+      "opts": [
+        "heavy",
+        "heavier",
+        "heaviest"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261205-013",
+      "level": "Menengah",
+      "q": "She has ___ visited the National Museum.",
+      "why": "Never = belum pernah, dipakai di tengah kalimat present perfect.",
+      "opts": [
+        "never",
+        "yet",
+        "since"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261205-014",
+      "level": "Menengah",
+      "q": "We ___ our grandparents in the village next week.",
+      "why": "Next week dengan rencana pasti memakai present continuous.",
+      "opts": [
+        "visited",
+        "are visiting",
+        "visit"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261205-015",
+      "level": "Menengah",
+      "q": "The children ___ TV when the lights went out.",
+      "why": "Past continuous: sedang menonton saat lampu mati.",
+      "opts": [
+        "watched",
+        "watch",
+        "were watching"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261205-016",
+      "level": "Menengah",
+      "q": "You ___ eat too much candy; it's bad for your teeth.",
+      "why": "Nasihat larangan: shouldn't (sebaiknya tidak).",
+      "opts": [
+        "shouldn't",
+        "should",
+        "must"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261205-017",
+      "level": "Menengah",
+      "q": "How ___ books do you read every month?",
+      "why": "Books terhitung, jadi pakai many.",
+      "opts": [
+        "much",
+        "long",
+        "many"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261205-018",
+      "level": "Menengah",
+      "q": "This is the ___ film I have ever watched.",
+      "why": "Superlatif: the funniest (dari semua film yang pernah ditonton).",
+      "opts": [
+        "funniest",
+        "funnier",
+        "funny"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261205-019",
+      "level": "Menengah",
+      "q": "He ___ his leg while playing football yesterday.",
+      "why": "Yesterday = lampau; bentuk past dari hurt tetap hurt.",
+      "opts": [
+        "hurts",
+        "hurt",
+        "is hurting"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261205-020",
+      "level": "Menengah",
+      "q": "I ___ finished my project yet.",
+      "why": "Yet + present perfect negatif: haven't finished.",
+      "opts": [
+        "didn't",
+        "don't",
+        "haven't"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261205-021",
+      "level": "Menengah atas",
+      "q": "The ceremony ___ place every year in May.",
+      "why": "Take place = berlangsung/diadakan; make/do tidak dipasangkan dengan place.",
+      "opts": [
+        "makes",
+        "takes",
+        "does"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261205-022",
+      "level": "Menengah atas",
+      "q": "The student ___ answered all the questions was given a prize.",
+      "why": "Who untuk orang sebagai subjek klausa relatif.",
+      "opts": [
+        "whose",
+        "which",
+        "who"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261205-023",
+      "level": "Menengah atas",
+      "q": "My father said he ___ very busy that week.",
+      "why": "Reported speech mundur: is menjadi was.",
+      "opts": [
+        "was",
+        "is",
+        "will be"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261205-024",
+      "level": "Menengah atas",
+      "q": "The packages ___ to the customers tomorrow.",
+      "why": "Future pasif: will be + past participle.",
+      "opts": [
+        "will send",
+        "will be sent",
+        "are sending"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261205-025",
+      "level": "Menengah atas",
+      "q": "___ I see the sign, I would have stopped.",
+      "why": "Inversi conditional 3: Had I seen = If I had seen.",
+      "opts": [
+        "Had",
+        "If",
+        "Should"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261205-026",
+      "level": "Menengah atas",
+      "q": "The manager had the report ___ by the team.",
+      "why": "Have something done: had + object + past participle.",
+      "opts": [
+        "check",
+        "checked",
+        "checking"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261205-027",
+      "level": "Menengah atas",
+      "q": "You ___ be tired after such a long journey.",
+      "why": "Must = pasti (kesimpulan logis positif); can't = tidak mungkin.",
+      "opts": [
+        "can't",
+        "may not",
+        "must"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261205-028",
+      "level": "Menengah atas",
+      "q": "The song ___ by millions of people online.",
+      "why": "Present perfect pasif: has been + past participle.",
+      "opts": [
+        "has been heard",
+        "has heard",
+        "is hearing"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261205-029",
+      "level": "Menengah atas",
+      "q": "He suggested that we ___ earlier to avoid the traffic.",
+      "why": "Suggest that + subjek + verb dasar (subjunctive).",
+      "opts": [
+        "left",
+        "would leave",
+        "leave"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261205-030",
+      "level": "Menengah atas",
+      "q": "No sooner had the show started ___ the power failed.",
+      "why": "No sooner ... than (pasangan tetap).",
+      "opts": [
+        "than",
+        "when",
+        "then"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261205-031",
+      "level": "Menuju lancar",
+      "q": "The merger talks finally came to a ___ last Friday.",
+      "why": "Come to a head = mencapai titik kritis/puncak (idiom).",
+      "opts": [
+        "close",
+        "head",
+        "stop"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261205-032",
+      "level": "Menuju lancar",
+      "q": "She's been on cloud ___ since she got the job.",
+      "why": "Idiom on cloud nine = sangat bahagia.",
+      "opts": [
+        "seven",
+        "ten",
+        "nine"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261205-033",
+      "level": "Menuju lancar",
+      "q": "The committee decided to ___ over the budget details again.",
+      "why": "Go over = memeriksa/meninjau kembali dengan teliti.",
+      "opts": [
+        "pass",
+        "go",
+        "look"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261205-034",
+      "level": "Menuju lancar",
+      "q": "He hit the nail on the ___ with his analysis.",
+      "why": "Idiom hit the nail on the head = tepat sekali.",
+      "opts": [
+        "point",
+        "mark",
+        "head"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261205-035",
+      "level": "Menuju lancar",
+      "q": "The project was completed ahead of ___.",
+      "why": "Ahead of schedule = lebih cepat dari jadwal.",
+      "opts": [
+        "schedule",
+        "time",
+        "plan"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261205-036",
+      "level": "Menuju lancar",
+      "q": "Little did we ___ that the trip would change our lives.",
+      "why": "Little did we know + verb dasar (bentuk inversi idiomatik).",
+      "opts": [
+        "realize",
+        "know",
+        "think"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261205-037",
+      "level": "Menuju lancar",
+      "q": "The new evidence turned the case on its ___.",
+      "why": "Turn something on its head = membalikkan pemahaman sepenuhnya.",
+      "opts": [
+        "head",
+        "back",
+        "side"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261205-038",
+      "level": "Menuju lancar",
+      "q": "They tried to sweep the scandal under the ___.",
+      "why": "Idiom sweep under the carpet = menutupi masalah.",
+      "opts": [
+        "floor",
+        "carpet",
+        "table"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261205-039",
+      "level": "Menuju lancar",
+      "q": "The soldiers were ordered to ___ their ground.",
+      "why": "Stand one's ground = bertahan pada posisi/pendirian.",
+      "opts": [
+        "keep",
+        "hold",
+        "stand"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261205-040",
+      "level": "Menuju lancar",
+      "q": "Her speech really struck a ___ with the young audience.",
+      "why": "Idiom strike a chord = menyentuh perasaan; strike a note nadanya berbeda.",
+      "opts": [
+        "chord",
+        "note",
+        "string"
+      ],
+      "a": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "r20261205-a01",
+      "level": "Dasar",
+      "title": "Rudi and His Red Bicycle",
+      "body": [
+        "Rudi has a new bicycle. It is red and it has a small bell. His father bought it for his birthday.",
+        "Every afternoon, Rudi rides his bicycle around the village. He wears a helmet to stay safe. His friend Toni rides with him.",
+        "One day, Rudi's bicycle has a flat tire. His father helps him fix it. Now Rudi can ride again. He is very happy."
+      ],
+      "gloss": {
+        "bicycle": "sepeda",
+        "bell": "bel",
+        "birthday": "ulang tahun",
+        "rides": "mengendarai",
+        "village": "desa",
+        "helmet": "helm",
+        "flat tire": "ban kempes",
+        "fix": "memperbaiki"
+      },
+      "qs": [
+        {
+          "q": "What color is Rudi's bicycle?",
+          "opts": [
+            "Blue",
+            "Green",
+            "Red"
+          ],
+          "a": 2
+        },
+        {
+          "q": "Who bought the bicycle?",
+          "opts": [
+            "Rudi's father",
+            "Rudi's mother",
+            "Toni"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Why does Rudi wear a helmet?",
+          "opts": [
+            "To look nice",
+            "To stay safe",
+            "To keep warm"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "r20261205-a02",
+      "level": "Menengah",
+      "title": "Sari and the Plastic Bottle Garden",
+      "body": [
+        "Sari is a student in Surabaya who cares about the environment. She noticed that her family threw away many plastic bottles every week.",
+        "She decided to reuse them. She cut the bottles in half, filled them with soil, and planted chili seeds inside. She hung the bottles on the wall behind her house.",
+        "After two months, small green chilies appeared. Her neighbors saw the wall garden and asked Sari to teach them. Now, five families on her street have their own bottle gardens."
+      ],
+      "gloss": {
+        "environment": "lingkungan",
+        "threw away": "membuang",
+        "reuse": "menggunakan kembali",
+        "soil": "tanah",
+        "seeds": "biji",
+        "hung": "menggantung",
+        "appeared": "muncul",
+        "neighbors": "tetangga"
+      },
+      "qs": [
+        {
+          "q": "What problem did Sari notice?",
+          "opts": [
+            "Her garden had too many plants",
+            "Her school had no water",
+            "Her family threw away many plastic bottles"
+          ],
+          "a": 2
+        },
+        {
+          "q": "What did Sari plant in the bottles?",
+          "opts": [
+            "Flower seeds",
+            "Chili seeds",
+            "Rice seeds"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What did the neighbors do after seeing the wall garden?",
+          "opts": [
+            "They bought bottles from Sari",
+            "They reported Sari to the school",
+            "They asked Sari to teach them"
+          ],
+          "a": 2
+        }
+      ]
+    }
+  ]
+}
