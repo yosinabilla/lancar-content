@@ -1,0 +1,586 @@
+{
+  "date": "2026-12-06",
+  "bank": [
+    {
+      "id": "r20261206-001",
+      "level": "Dasar",
+      "q": "A ___ fixes cars and motorcycles.",
+      "why": "Mechanic = montir; barber = tukang cukur, sailor = pelaut.",
+      "opts": [
+        "mechanic",
+        "barber",
+        "sailor"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261206-002",
+      "level": "Dasar",
+      "q": "The opposite of 'clean' is ___.",
+      "why": "Lawan kata clean (bersih) adalah dirty (kotor).",
+      "opts": [
+        "tidy",
+        "dirty",
+        "new"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261206-003",
+      "level": "Dasar",
+      "q": "They ___ football in the yard every afternoon.",
+      "why": "Subjek jamak (they) memakai play.",
+      "opts": [
+        "plays",
+        "playing",
+        "play"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261206-004",
+      "level": "Dasar",
+      "q": "A ___ says 'meow' and likes fish.",
+      "why": "Kucing (cat) bersuara meow dan suka ikan.",
+      "opts": [
+        "cat",
+        "dog",
+        "cow"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261206-005",
+      "level": "Dasar",
+      "q": "I ___ my homework last night.",
+      "why": "Last night = lampau: finished.",
+      "opts": [
+        "finish",
+        "finishing",
+        "finished"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261206-006",
+      "level": "Dasar",
+      "q": "___ old are you? - I'm ten.",
+      "why": "Menanyakan umur: How old are you?",
+      "opts": [
+        "How",
+        "What",
+        "Who"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261206-007",
+      "level": "Dasar",
+      "q": "The bus is ___ the stop now.",
+      "why": "Now = sedang berlangsung: is leaving. Setelah is, pakai verb-ing.",
+      "opts": [
+        "leave",
+        "leaving",
+        "leaves"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261206-008",
+      "level": "Dasar",
+      "q": "A ___ has two humps and lives in the desert.",
+      "why": "Unta (camel) punya punuk dan hidup di gurun.",
+      "opts": [
+        "horse",
+        "donkey",
+        "camel"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261206-009",
+      "level": "Dasar",
+      "q": "She ___ a picture of a mountain yesterday.",
+      "why": "Yesterday = lampau; bentuk past dari draw adalah drew.",
+      "opts": [
+        "draws",
+        "drew",
+        "drawing"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261206-010",
+      "level": "Dasar",
+      "q": "Fish live in ___.",
+      "why": "Ikan hidup di air (water).",
+      "opts": [
+        "trees",
+        "sand",
+        "water"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261206-011",
+      "level": "Menengah",
+      "q": "I ___ to the dentist twice last year.",
+      "why": "Last year = lampau; bentuk past dari go adalah went.",
+      "opts": [
+        "went",
+        "go",
+        "am going"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261206-012",
+      "level": "Menengah",
+      "q": "Her house is ___ from school than mine.",
+      "why": "Perbandingan dua rumah: farther + than.",
+      "opts": [
+        "far",
+        "farther",
+        "farthest"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261206-013",
+      "level": "Menengah",
+      "q": "We have lived in this house ___ 2018.",
+      "why": "Since + titik waktu (2018); for + durasi (for 8 years).",
+      "opts": [
+        "since",
+        "for",
+        "ago"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261206-014",
+      "level": "Menengah",
+      "q": "You ___ smoke in the hospital; it's forbidden.",
+      "why": "Mustn't = dilarang keras; needn't = tidak perlu.",
+      "opts": [
+        "should",
+        "mustn't",
+        "needn't"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261206-015",
+      "level": "Menengah",
+      "q": "There are too ___ cars on the road today.",
+      "why": "Cars terhitung, jadi pakai many.",
+      "opts": [
+        "much",
+        "little",
+        "many"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261206-016",
+      "level": "Menengah",
+      "q": "She ___ her purse on the bus this morning.",
+      "why": "This morning yang sudah lewat = lampau: lost.",
+      "opts": [
+        "lost",
+        "loses",
+        "is losing"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261206-017",
+      "level": "Menengah",
+      "q": "The shop ___ at nine in the evening.",
+      "why": "Jadwal rutin memakai present simple: closes.",
+      "opts": [
+        "closed",
+        "is closing",
+        "closes"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261206-018",
+      "level": "Menengah",
+      "q": "___ you ever ___ a komodo dragon?",
+      "why": "Pernahkah: Have you ever + past participle (seen).",
+      "opts": [
+        "Have/seen",
+        "Did/see",
+        "Are/seeing"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261206-019",
+      "level": "Menengah",
+      "q": "Can you show me ___ to use this machine?",
+      "why": "How to use = bagaimana cara menggunakan.",
+      "opts": [
+        "what",
+        "how",
+        "that"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261206-020",
+      "level": "Menengah",
+      "q": "We ___ our passports before going abroad.",
+      "why": "Kejadian selesai sebelum berangkat: past tense checked.",
+      "opts": [
+        "check",
+        "are checking",
+        "checked"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261206-021",
+      "level": "Menengah atas",
+      "q": "If she ___ the medicine, she would feel better now.",
+      "why": "Mixed conditional: if + past perfect (lampau), would + verb (sekarang).",
+      "opts": [
+        "took",
+        "had taken",
+        "takes"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261206-022",
+      "level": "Menengah atas",
+      "q": "The man ___ car broke down called a mechanic.",
+      "why": "Whose menunjukkan kepemilikan (mobil milik pria itu).",
+      "opts": [
+        "who",
+        "which",
+        "whose"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261206-023",
+      "level": "Menengah atas",
+      "q": "He said he ___ me the next day.",
+      "why": "Reported speech mundur: will menjadi would.",
+      "opts": [
+        "would call",
+        "will call",
+        "calls"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261206-024",
+      "level": "Menengah atas",
+      "q": "The proposal is still ___ discussed by the board.",
+      "why": "Present continuous pasif: is being + past participle.",
+      "opts": [
+        "been",
+        "being",
+        "be"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261206-025",
+      "level": "Menengah atas",
+      "q": "They succeeded ___ climbing the mountain after three attempts.",
+      "why": "Succeed in + verb-ing = berhasil melakukan.",
+      "opts": [
+        "in",
+        "at",
+        "to"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261206-026",
+      "level": "Menengah atas",
+      "q": "___ you work faster, we won't finish on time.",
+      "why": "Unless = kecuali jika (= if ... not).",
+      "opts": [
+        "If",
+        "Unless",
+        "When"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261206-027",
+      "level": "Menengah atas",
+      "q": "I regret ___ him the secret; now everyone knows.",
+      "why": "Regret + verb-ing = menyesali yang sudah terjadi.",
+      "opts": [
+        "to tell",
+        "tell",
+        "telling"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261206-028",
+      "level": "Menengah atas",
+      "q": "The movie is worth ___ twice.",
+      "why": "Worth diikuti verb-ing.",
+      "opts": [
+        "watching",
+        "to watch",
+        "watch"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261206-029",
+      "level": "Menengah atas",
+      "q": "Scarcely had the door closed ___ the phone rang.",
+      "why": "Scarcely ... when (pasangan tetap).",
+      "opts": [
+        "than",
+        "that",
+        "when"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261206-030",
+      "level": "Menengah atas",
+      "q": "She is believed ___ the competition last year.",
+      "why": "Is believed + to have + participle untuk kejadian lampau.",
+      "opts": [
+        "to have won",
+        "to win",
+        "winning"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261206-031",
+      "level": "Menuju lancar",
+      "q": "The negotiations reached a ___ point after both sides refused to move.",
+      "why": "Sticking point = titik buntu dalam negosiasi.",
+      "opts": [
+        "standing",
+        "sticking",
+        "holding"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261206-032",
+      "level": "Menuju lancar",
+      "q": "She always goes the extra ___ for her clients.",
+      "why": "Idiom go the extra mile = berusaha lebih dari yang diminta.",
+      "opts": [
+        "step",
+        "road",
+        "mile"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261206-033",
+      "level": "Menuju lancar",
+      "q": "The company decided to ___ back on advertising costs.",
+      "why": "Cut back on = mengurangi pengeluaran.",
+      "opts": [
+        "pull",
+        "cut",
+        "draw"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261206-034",
+      "level": "Menuju lancar",
+      "q": "He's been sitting on the ___ about changing jobs.",
+      "why": "Idiom sit on the fence = ragu/tidak memihak.",
+      "opts": [
+        "wall",
+        "gate",
+        "fence"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261206-035",
+      "level": "Menuju lancar",
+      "q": "The soldiers ___ off the attack until reinforcements arrived.",
+      "why": "Hold off = menahan/menunda serangan; put off = menunda (jadwal).",
+      "opts": [
+        "held",
+        "kept",
+        "put"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261206-036",
+      "level": "Menuju lancar",
+      "q": "Not until the results came out ___ the truth.",
+      "why": "Inversi setelah Not until di awal kalimat.",
+      "opts": [
+        "we learned",
+        "did we learn",
+        "we had learned"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261206-037",
+      "level": "Menuju lancar",
+      "q": "She hit the ___ running in her new role.",
+      "why": "Idiom hit the ground running = langsung bekerja dengan penuh semangat.",
+      "opts": [
+        "ground",
+        "floor",
+        "road"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261206-038",
+      "level": "Menuju lancar",
+      "q": "The minister's remark poured ___ on troubled waters.",
+      "why": "Idiom pour oil on troubled waters = meredakan ketegangan.",
+      "opts": [
+        "water",
+        "oil",
+        "salt"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261206-039",
+      "level": "Menuju lancar",
+      "q": "The project finally got off the ___ after two years of planning.",
+      "why": "Get off the ground = mulai berjalan/terlaksana.",
+      "opts": [
+        "floor",
+        "mark",
+        "ground"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261206-040",
+      "level": "Menuju lancar",
+      "q": "He tends to ___ up excuses whenever he is late.",
+      "why": "Make up excuses = mengarang alasan.",
+      "opts": [
+        "make",
+        "do",
+        "take"
+      ],
+      "a": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "r20261206-a01",
+      "level": "Dasar",
+      "title": "Lina's Morning at the Market",
+      "body": [
+        "Lina goes to the market with her mother every Sunday. The market is big and busy. There are many sellers and buyers.",
+        "They buy fresh vegetables, fruits, and fish. Lina carries a small green bag. Her favorite fruit is mango.",
+        "Before they go home, Lina's mother buys her a glass of cold juice. Lina drinks it happily. Sunday mornings at the market are fun."
+      ],
+      "gloss": {
+        "market": "pasar",
+        "sellers": "penjual",
+        "buyers": "pembeli",
+        "fresh": "segar",
+        "carries": "membawa",
+        "favorite": "favorit",
+        "juice": "jus",
+        "happily": "dengan senang"
+      },
+      "qs": [
+        {
+          "q": "When does Lina go to the market?",
+          "opts": [
+            "Every Saturday",
+            "Every Monday",
+            "Every Sunday"
+          ],
+          "a": 2
+        },
+        {
+          "q": "What is Lina's favorite fruit?",
+          "opts": [
+            "Mango",
+            "Apple",
+            "Banana"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What does Lina's mother buy her before going home?",
+          "opts": [
+            "A bowl of noodles",
+            "A glass of cold juice",
+            "A piece of cake"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "r20261206-a02",
+      "level": "Menengah",
+      "title": "The Train to Grandma's Village",
+      "body": [
+        "Last school holiday, Kirana took a train to her grandmother's village in East Java. It was her first long trip alone.",
+        "Her mother walked her to the station and gave her a small backpack. Inside it, there were sandwiches, a bottle of water, and a phone. 'Call me when you arrive,' her mother said.",
+        "The trip took six hours. Kirana watched rice fields and mountains from the window. When the train stopped, her grandfather was waiting on the platform. Kirana ran to him and smiled. She felt brave and happy."
+      ],
+      "gloss": {
+        "holiday": "liburan",
+        "alone": "sendirian",
+        "station": "stasiun",
+        "backpack": "tas ransel",
+        "arrive": "tiba",
+        "trip": "perjalanan",
+        "rice fields": "sawah",
+        "platform": "peron",
+        "brave": "berani"
+      },
+      "qs": [
+        {
+          "q": "Where did Kirana go last school holiday?",
+          "opts": [
+            "To her uncle's house in Jakarta",
+            "To a beach in Bali",
+            "To her grandmother's village in East Java"
+          ],
+          "a": 2
+        },
+        {
+          "q": "What was inside the backpack?",
+          "opts": [
+            "Books, clothes, and money",
+            "Sandwiches, water, and a phone",
+            "Toys, candy, and a camera"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Who waited for Kirana at the station?",
+          "opts": [
+            "Her grandmother",
+            "Her mother",
+            "Her grandfather"
+          ],
+          "a": 2
+        }
+      ]
+    }
+  ]
+}
