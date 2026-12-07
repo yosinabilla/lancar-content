@@ -1,0 +1,586 @@
+{
+  "date": "2026-12-07",
+  "bank": [
+    {
+      "id": "r20261207-001",
+      "level": "Dasar",
+      "q": "We keep food cold in the ___.",
+      "why": "Makanan disimpan dingin di kulkas (fridge).",
+      "opts": [
+        "fridge",
+        "oven",
+        "cupboard"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261207-002",
+      "level": "Dasar",
+      "q": "The opposite of 'dry' is ___.",
+      "why": "Lawan kata dry (kering) adalah wet (basah).",
+      "opts": [
+        "hot",
+        "wet",
+        "cold"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261207-003",
+      "level": "Dasar",
+      "q": "He ___ the newspaper every morning.",
+      "why": "Subjek he memakai reads (present simple).",
+      "opts": [
+        "read",
+        "reading",
+        "reads"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261207-004",
+      "level": "Dasar",
+      "q": "There are five ___ on one hand.",
+      "why": "Satu tangan punya lima jari tangan (fingers).",
+      "opts": [
+        "fingers",
+        "toes",
+        "arms"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261207-005",
+      "level": "Dasar",
+      "q": "They ___ a song at the party last night.",
+      "why": "Last night = lampau; bentuk past dari sing adalah sang.",
+      "opts": [
+        "sing",
+        "singing",
+        "sang"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261207-006",
+      "level": "Dasar",
+      "q": "___ is that woman? - She's my aunt.",
+      "why": "Menanyakan orang: Who.",
+      "opts": [
+        "Who",
+        "What",
+        "Where"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261207-007",
+      "level": "Dasar",
+      "q": "Look! The children ___ kites in the field.",
+      "why": "Look! = sedang terjadi; subjek jamak memakai are + verb-ing.",
+      "opts": [
+        "is flying",
+        "are flying",
+        "fly"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261207-008",
+      "level": "Dasar",
+      "q": "A ___ lives in water and has a hard shell.",
+      "why": "Kura-kura (turtle) punya tempurung keras.",
+      "opts": [
+        "frog",
+        "fish",
+        "turtle"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261207-009",
+      "level": "Dasar",
+      "q": "We write with a ___ on paper.",
+      "why": "Menulis memakai pulpen (pen).",
+      "opts": [
+        "ruler",
+        "pen",
+        "eraser"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261207-010",
+      "level": "Dasar",
+      "q": "She ___ her bag at home yesterday.",
+      "why": "Yesterday = lampau; bentuk past dari leave (tertinggal) adalah left.",
+      "opts": [
+        "leaves",
+        "leaving",
+        "left"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261207-011",
+      "level": "Menengah",
+      "q": "We ___ a football match on TV last night.",
+      "why": "Last night = lampau: watched.",
+      "opts": [
+        "watched",
+        "watch",
+        "are watching"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261207-012",
+      "level": "Menengah",
+      "q": "I have known her ___ we were children.",
+      "why": "Since + klausa waktu (sejak kami kecil).",
+      "opts": [
+        "for",
+        "since",
+        "when"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261207-013",
+      "level": "Menengah",
+      "q": "She ___ to music while she was cleaning her room.",
+      "why": "Past continuous untuk kegiatan yang sedang berlangsung bersamaan dengan kegiatan lampau lain.",
+      "opts": [
+        "was listening",
+        "listened",
+        "listens"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261207-014",
+      "level": "Menengah",
+      "q": "You ___ hurry; the movie starts in ten minutes.",
+      "why": "Should = sebaiknya (nasihat).",
+      "opts": [
+        "mustn't",
+        "should",
+        "can't"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261207-015",
+      "level": "Menengah",
+      "q": "There isn't ___ rice left; we need to cook more.",
+      "why": "Rice tak terhitung, jadi pakai much.",
+      "opts": [
+        "many",
+        "a few",
+        "much"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261207-016",
+      "level": "Menengah",
+      "q": "January is the ___ month of the year.",
+      "why": "Bulan pertama: first.",
+      "opts": [
+        "first",
+        "one",
+        "onest"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261207-017",
+      "level": "Menengah",
+      "q": "He ___ his wallet between the sofa cushions.",
+      "why": "Kejadian selesai: past tense found.",
+      "opts": [
+        "finds",
+        "is finding",
+        "found"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261207-018",
+      "level": "Menengah",
+      "q": "The library ___ at five in the afternoon on weekdays.",
+      "why": "Jadwal rutin memakai present simple: closes.",
+      "opts": [
+        "closes",
+        "closed",
+        "is closing"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261207-019",
+      "level": "Menengah",
+      "q": "___ long does it take to get to the airport?",
+      "why": "How long = berapa lama.",
+      "opts": [
+        "What",
+        "How",
+        "Which"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261207-020",
+      "level": "Menengah",
+      "q": "They ___ in this city for ten years now.",
+      "why": "For ten years sampai sekarang: present perfect.",
+      "opts": [
+        "live",
+        "are living",
+        "have lived"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261207-021",
+      "level": "Menengah atas",
+      "q": "The injured bird ___ to the vet by a kind passerby.",
+      "why": "Pasif lampau: was + past participle (taken).",
+      "opts": [
+        "took",
+        "was taken",
+        "is taking"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261207-022",
+      "level": "Menengah atas",
+      "q": "If we ___ the map, we wouldn't have got lost.",
+      "why": "Third conditional: if + past perfect, would have + participle.",
+      "opts": [
+        "brought",
+        "bring",
+        "had brought"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261207-023",
+      "level": "Menengah atas",
+      "q": "The girl ___ singing you heard is my cousin.",
+      "why": "Whose + noun: nyanyian milik gadis itu (whose singing).",
+      "opts": [
+        "whose",
+        "who",
+        "whom"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261207-024",
+      "level": "Menengah atas",
+      "q": "She told me she ___ the key under the mat.",
+      "why": "Reported speech mundur: past perfect.",
+      "opts": [
+        "has left",
+        "had left",
+        "leaves"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261207-025",
+      "level": "Menengah atas",
+      "q": "A new bridge ___ across the river next year.",
+      "why": "Future pasif: will be + past participle.",
+      "opts": [
+        "will be built",
+        "will build",
+        "is building"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261207-026",
+      "level": "Menengah atas",
+      "q": "We are looking forward to ___ from you.",
+      "why": "Look forward to diikuti verb-ing.",
+      "opts": [
+        "hear",
+        "hearing",
+        "heard"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261207-027",
+      "level": "Menengah atas",
+      "q": "___ it not for your help, I would have failed.",
+      "why": "Were it not for = kalau bukan karena (inversi conditional 2).",
+      "opts": [
+        "Should",
+        "Had",
+        "Were"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261207-028",
+      "level": "Menengah atas",
+      "q": "The boss had us ___ the files before noon.",
+      "why": "Have + object + verb dasar (bare infinitive).",
+      "opts": [
+        "sort",
+        "to sort",
+        "sorting"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261207-029",
+      "level": "Menengah atas",
+      "q": "You ___ have seen her face when she won; she was so happy.",
+      "why": "Should have seen = seharusnya melihat (menyesal tidak melihat).",
+      "opts": [
+        "mustn't",
+        "can't",
+        "should"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261207-030",
+      "level": "Menengah atas",
+      "q": "The question ___ by the committee at the moment.",
+      "why": "Present continuous pasif: is being + past participle.",
+      "opts": [
+        "is being discussed",
+        "is discussing",
+        "has discussed"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261207-031",
+      "level": "Menuju lancar",
+      "q": "The project went down the ___ when the funding was cut.",
+      "why": "Idiom go down the drain = gagal/sia-sia total.",
+      "opts": [
+        "river",
+        "drain",
+        "pipe"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261207-032",
+      "level": "Menuju lancar",
+      "q": "She always keeps her cards close to her ___.",
+      "why": "Idiom keep cards close to one's chest = merahasiakan rencana.",
+      "opts": [
+        "heart",
+        "hand",
+        "chest"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261207-033",
+      "level": "Menuju lancar",
+      "q": "The two sides finally came to ___ on the trade deal.",
+      "why": "Come to terms = mencapai kesepakatan; come to peace bukan idiom standar.",
+      "opts": [
+        "agreement",
+        "terms",
+        "peace"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261207-034",
+      "level": "Menuju lancar",
+      "q": "He's been resting on his ___ since the award.",
+      "why": "Idiom rest on one's laurels = berpuas diri atas prestasi lama.",
+      "opts": [
+        "medals",
+        "trophies",
+        "laurels"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261207-035",
+      "level": "Menuju lancar",
+      "q": "The police decided to ___ up the investigation.",
+      "why": "Step up = meningkatkan/mengintensifkan.",
+      "opts": [
+        "step",
+        "walk",
+        "pick"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261207-036",
+      "level": "Menuju lancar",
+      "q": "Only by working together ___ overcome this crisis.",
+      "why": "Inversi setelah Only by di awal kalimat.",
+      "opts": [
+        "we can",
+        "can we",
+        "we could"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261207-037",
+      "level": "Menuju lancar",
+      "q": "The news came as a ___ from the blue.",
+      "why": "Idiom a bolt from the blue = kejutan yang sama sekali tak terduga.",
+      "opts": [
+        "bolt",
+        "flash",
+        "shock"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261207-038",
+      "level": "Menuju lancar",
+      "q": "The rebels were told to ___ in their weapons.",
+      "why": "Turn in = menyerahkan kepada pihak berwenang.",
+      "opts": [
+        "send",
+        "turn",
+        "take"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261207-039",
+      "level": "Menuju lancar",
+      "q": "She has her head in the ___; her plans are unrealistic.",
+      "why": "Idiom head in the clouds = melamun/tidak realistis.",
+      "opts": [
+        "sky",
+        "stars",
+        "clouds"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261207-040",
+      "level": "Menuju lancar",
+      "q": "The new rules will come into ___ next January.",
+      "why": "Come into force = mulai berlaku (resmi, untuk aturan).",
+      "opts": [
+        "force",
+        "power",
+        "law"
+      ],
+      "a": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "r20261207-a01",
+      "level": "Dasar",
+      "title": "A Visit to the Zoo",
+      "body": [
+        "On Saturday, Bimo visits the zoo with his class. The zoo is not far from his school. They go there by bus.",
+        "At the zoo, Bimo sees many animals. There are elephants, tigers, and colorful birds. His favorite animal is the giraffe because it is very tall.",
+        "The students eat lunch under a big tree. After that, they take photos near the bird cage. Bimo goes home with a big smile."
+      ],
+      "gloss": {
+        "zoo": "kebun binatang",
+        "far": "jauh",
+        "colorful": "berwarna-warni",
+        "favorite": "favorit",
+        "tall": "tinggi",
+        "cage": "kandang",
+        "smile": "senyum"
+      },
+      "qs": [
+        {
+          "q": "How do the students go to the zoo?",
+          "opts": [
+            "By train",
+            "On foot",
+            "By bus"
+          ],
+          "a": 2
+        },
+        {
+          "q": "What is Bimo's favorite animal?",
+          "opts": [
+            "The giraffe",
+            "The tiger",
+            "The elephant"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Where do the students eat lunch?",
+          "opts": [
+            "In a restaurant",
+            "Under a big tree",
+            "Inside the bus"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "r20261207-a02",
+      "level": "Menengah",
+      "title": "Rahmat's First Kite Competition",
+      "body": [
+        "Rahmat lives in a small town near Makassar. Every August, the town holds a kite competition on the beach. This year, Rahmat joined for the first time.",
+        "He built his kite from bamboo and plastic paper. He painted it red and white, like the Indonesian flag. His father helped him tie the strings.",
+        "On the competition day, the wind was strong. Rahmat's kite flew higher than most of the other kites. He did not win the first prize, but he got a medal for the best design. Rahmat was very proud and promised to try again next year."
+      ],
+      "gloss": {
+        "competition": "lomba",
+        "holds": "mengadakan",
+        "joined": "ikut serta",
+        "bamboo": "bambu",
+        "strings": "benang",
+        "wind": "angin",
+        "prize": "hadiah utama",
+        "medal": "medali",
+        "design": "desain",
+        "proud": "bangga"
+      },
+      "qs": [
+        {
+          "q": "Where is the kite competition held?",
+          "opts": [
+            "On a hill",
+            "In a stadium",
+            "On the beach"
+          ],
+          "a": 2
+        },
+        {
+          "q": "What colors did Rahmat paint his kite?",
+          "opts": [
+            "Blue and yellow",
+            "Red and white",
+            "Green and black"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What did Rahmat win?",
+          "opts": [
+            "The first prize",
+            "A new bicycle",
+            "A medal for the best design"
+          ],
+          "a": 2
+        }
+      ]
+    }
+  ]
+}
