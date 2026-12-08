@@ -1,0 +1,585 @@
+{
+  "date": "2026-12-08",
+  "bank": [
+    {
+      "id": "r20261208-001",
+      "level": "Dasar",
+      "q": "A ___ helps sick animals.",
+      "why": "Vet (dokter hewan) merawat hewan yang sakit.",
+      "opts": [
+        "vet",
+        "chef",
+        "singer"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261208-002",
+      "level": "Dasar",
+      "q": "We sit on a ___ at the table.",
+      "why": "Duduk di kursi (chair) di meja makan.",
+      "opts": [
+        "bed",
+        "chair",
+        "mat"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261208-003",
+      "level": "Dasar",
+      "q": "The opposite of 'strong' is ___.",
+      "why": "Lawan kata strong (kuat) adalah weak (lemah).",
+      "opts": [
+        "thin",
+        "small",
+        "weak"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261208-004",
+      "level": "Dasar",
+      "q": "She ___ English songs very well.",
+      "why": "Subjek she memakai sings (present simple).",
+      "opts": [
+        "sings",
+        "sing",
+        "singing"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261208-005",
+      "level": "Dasar",
+      "q": "There are two ___ in a pair of shoes.",
+      "why": "Sepasang sepatu = dua shoes (jamak).",
+      "opts": [
+        "shoe",
+        "shoess",
+        "shoes"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261208-006",
+      "level": "Dasar",
+      "q": "A ___ gives us eggs and says 'cluck'.",
+      "why": "Ayam betina (hen) bertelur dan bersuara 'cluck'.",
+      "opts": [
+        "hen",
+        "duck",
+        "goat"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261208-007",
+      "level": "Dasar",
+      "q": "I ___ my new uniform yesterday.",
+      "why": "Yesterday = lampau; bentuk past dari wear adalah wore.",
+      "opts": [
+        "wear",
+        "wore",
+        "wearing"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261208-008",
+      "level": "Dasar",
+      "q": "Twelve minus four is ___.",
+      "why": "12 - 4 = 8 (eight).",
+      "opts": [
+        "seven",
+        "nine",
+        "eight"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261208-009",
+      "level": "Dasar",
+      "q": "A ___ carries people across the river.",
+      "why": "Perahu (boat) menyeberangkan orang di sungai.",
+      "opts": [
+        "train",
+        "boat",
+        "truck"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261208-010",
+      "level": "Dasar",
+      "q": "We use a ___ to cut paper.",
+      "why": "Gunting (a pair of scissors) untuk memotong kertas.",
+      "opts": [
+        "sharp eraser",
+        "pencil",
+        "pair of scissors"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261208-011",
+      "level": "Menengah",
+      "q": "They ___ their grandparents in Yogyakarta two days ago.",
+      "why": "Two days ago = lampau: visited.",
+      "opts": [
+        "visited",
+        "visit",
+        "are visiting"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261208-012",
+      "level": "Menengah",
+      "q": "This exercise is ___ than the previous one.",
+      "why": "Perbandingan dua latihan: harder + than.",
+      "opts": [
+        "hard",
+        "harder",
+        "hardest"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261208-013",
+      "level": "Menengah",
+      "q": "She has been a teacher ___ 2010.",
+      "why": "Since + titik waktu (2010).",
+      "opts": [
+        "since",
+        "for",
+        "from"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261208-014",
+      "level": "Menengah",
+      "q": "He ___ a shower when the earthquake happened.",
+      "why": "Past continuous: sedang mandi saat gempa terjadi.",
+      "opts": [
+        "took",
+        "was taking",
+        "takes"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261208-015",
+      "level": "Menengah",
+      "q": "You ___ cross the road when the light is red.",
+      "why": "Mustn't = dilarang (aturan keselamatan).",
+      "opts": [
+        "should",
+        "needn't",
+        "mustn't"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261208-016",
+      "level": "Menengah",
+      "q": "Borobudur is one of the ___ temples in the world.",
+      "why": "One of the + superlatif: the largest.",
+      "opts": [
+        "largest",
+        "larger",
+        "large"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261208-017",
+      "level": "Menengah",
+      "q": "I ___ my umbrella at the office this morning.",
+      "why": "This morning yang sudah lewat = lampau: forgot.",
+      "opts": [
+        "forget",
+        "am forgetting",
+        "forgot"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261208-018",
+      "level": "Menengah",
+      "q": "The bank ___ at eight in the morning.",
+      "why": "Jadwal rutin memakai present simple: opens.",
+      "opts": [
+        "opens",
+        "opened",
+        "is opening"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261208-019",
+      "level": "Menengah",
+      "q": "Can you tell me ___ your house is from here?",
+      "why": "How far = berapa jauh (jarak).",
+      "opts": [
+        "how long",
+        "how far",
+        "how much"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261208-020",
+      "level": "Menengah",
+      "q": "We ___ this song many times before.",
+      "why": "Before = pengalaman sampai sekarang: present perfect.",
+      "opts": [
+        "hear",
+        "are hearing",
+        "have heard"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261208-021",
+      "level": "Menengah atas",
+      "q": "The lost hikers ___ by the rescue team this morning.",
+      "why": "Pasif lampau: were + past participle (found).",
+      "opts": [
+        "found",
+        "were found",
+        "are finding"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261208-022",
+      "level": "Menengah atas",
+      "q": "If I ___ you, I would apologize immediately.",
+      "why": "If I were you = kalau saya jadi kamu (conditional 2 baku).",
+      "opts": [
+        "am",
+        "will be",
+        "were"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261208-023",
+      "level": "Menengah atas",
+      "q": "The village ___ I was born is very quiet.",
+      "why": "Where merujuk tempat (di desa itu saya lahir).",
+      "opts": [
+        "where",
+        "which",
+        "whose"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261208-024",
+      "level": "Menengah atas",
+      "q": "The guide said the temple ___ a thousand years old.",
+      "why": "Reported speech mundur: is menjadi was.",
+      "opts": [
+        "is",
+        "was",
+        "will be"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261208-025",
+      "level": "Menengah atas",
+      "q": "The new rules ___ at the start of next semester.",
+      "why": "Future pasif: will be + past participle.",
+      "opts": [
+        "will be applied",
+        "will apply",
+        "are applying"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261208-026",
+      "level": "Menengah atas",
+      "q": "He apologized for ___ late to the meeting.",
+      "why": "Apologize for diikuti verb-ing (being).",
+      "opts": [
+        "be",
+        "being",
+        "been"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261208-027",
+      "level": "Menengah atas",
+      "q": "___ the weather improve, the trip will be canceled.",
+      "why": "Inversi conditional 1 formal: Should the weather improve = If the weather should improve.",
+      "opts": [
+        "Would",
+        "Had",
+        "Should"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261208-028",
+      "level": "Menengah atas",
+      "q": "The company had its logo ___ by a famous designer.",
+      "why": "Have something done: had + object + past participle.",
+      "opts": [
+        "redesigned",
+        "redesign",
+        "redesigning"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261208-029",
+      "level": "Menengah atas",
+      "q": "The matter ___ seriously by the authorities now.",
+      "why": "Present continuous pasif: is being + past participle.",
+      "opts": [
+        "is treating",
+        "has treated",
+        "is being treated"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261208-030",
+      "level": "Menengah atas",
+      "q": "She would rather we ___ the discussion until tomorrow.",
+      "why": "Would rather + orang lain memakai past simple.",
+      "opts": [
+        "postponed",
+        "postpone",
+        "will postpone"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261208-031",
+      "level": "Menuju lancar",
+      "q": "The project hit a ___ when the main investor pulled out.",
+      "why": "Hit a snag = menemui hambatan kecil; hit a wall = buntu total (konteksnya investor mundur, snag lebih tepat; wall pernah dipakai).",
+      "opts": [
+        "wall",
+        "snag",
+        "block"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261208-032",
+      "level": "Menuju lancar",
+      "q": "She always calls a ___ a spade, even when it's uncomfortable.",
+      "why": "Idiom call a spade a spade = berkata apa adanya.",
+      "opts": [
+        "shovel",
+        "tool",
+        "spade"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261208-033",
+      "level": "Menuju lancar",
+      "q": "The company is trying to ___ into the Asian market.",
+      "why": "Break into = menembus pasar baru.",
+      "opts": [
+        "cut",
+        "break",
+        "push"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261208-034",
+      "level": "Menuju lancar",
+      "q": "The army managed to ___ off the enemy advance.",
+      "why": "Hold off = menahan (serangan); put off = menunda, call off = membatalkan.",
+      "opts": [
+        "put",
+        "call",
+        "hold"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261208-035",
+      "level": "Menuju lancar",
+      "q": "Scarcely had the auction begun ___ bids started pouring in.",
+      "why": "Scarcely ... when (pasangan tetap).",
+      "opts": [
+        "when",
+        "than",
+        "that"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261208-036",
+      "level": "Menuju lancar",
+      "q": "Her explanation just doesn't ___ water.",
+      "why": "Idiom hold water = masuk akal; carry water artinya mengangkut air (harfiah).",
+      "opts": [
+        "carry",
+        "hold",
+        "stand"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261208-037",
+      "level": "Menuju lancar",
+      "q": "The striker scored in the ___ minutes of the match.",
+      "why": "Idiom dying minutes = menit-menit terakhir yang menentukan.",
+      "opts": [
+        "dying",
+        "last",
+        "end"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261208-038",
+      "level": "Menuju lancar",
+      "q": "The government refused to ___ in to the kidnappers' demands.",
+      "why": "Give in = menyerah/mengalah; turn in = menyerahkan.",
+      "opts": [
+        "take",
+        "give",
+        "turn"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261208-039",
+      "level": "Menuju lancar",
+      "q": "She threw caution to the ___ and quit her job to travel.",
+      "why": "Idiom throw caution to the wind = berani ambil risiko.",
+      "opts": [
+        "air",
+        "sea",
+        "wind"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261208-040",
+      "level": "Menuju lancar",
+      "q": "The plan was dead in the ___ from the start.",
+      "why": "Idiom dead in the water = gagal total sejak awal.",
+      "opts": [
+        "water",
+        "mud",
+        "sand"
+      ],
+      "a": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "r20261208-a01",
+      "level": "Dasar",
+      "title": "Andi's Pet Rabbit",
+      "body": [
+        "Andi has a pet rabbit named Momo. Momo is white and has long ears. It lives in a small cage behind the house.",
+        "Every morning, Andi feeds Momo carrots and fresh grass. He also gives it clean water. On Sundays, Andi lets Momo play in the yard.",
+        "Momo likes to hop around Andi's feet. Andi loves his rabbit very much. He wants to take good care of it."
+      ],
+      "gloss": {
+        "pet": "peliharaan",
+        "rabbit": "kelinci",
+        "ears": "telinga",
+        "cage": "kandang",
+        "feeds": "memberi makan",
+        "grass": "rumput",
+        "hop": "melompat",
+        "care": "perawatan"
+      },
+      "qs": [
+        {
+          "q": "What is the rabbit's name?",
+          "opts": [
+            "Mimi",
+            "Molly",
+            "Momo"
+          ],
+          "a": 2
+        },
+        {
+          "q": "Where does Momo live?",
+          "opts": [
+            "In a small cage behind the house",
+            "In Andi's bedroom",
+            "Under the table"
+          ],
+          "a": 0
+        },
+        {
+          "q": "When does Momo play in the yard?",
+          "opts": [
+            "Every night",
+            "On Sundays",
+            "On Mondays"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "r20261208-a02",
+      "level": "Menengah",
+      "title": "The Mangrove Planting Day",
+      "body": [
+        "Last month, the students of SMP 2 Demak joined a mangrove planting day at the coast. Their teacher explained that mangroves protect the beach from big waves.",
+        "The students arrived early in the morning. Each group received twenty small mangrove trees. They dug holes in the wet sand and planted the trees carefully.",
+        "The work was hard and the sun was hot, but nobody complained. By noon, they had planted two hundred trees. Before going home, the head of the village thanked them and promised to take care of the young mangroves."
+      ],
+      "gloss": {
+        "mangrove": "bakau",
+        "coast": "pantai",
+        "protect": "melindungi",
+        "waves": "ombak",
+        "dug": "menggali",
+        "complained": "mengeluh",
+        "village": "desa",
+        "young": "muda"
+      },
+      "qs": [
+        {
+          "q": "Why are mangroves important according to the teacher?",
+          "opts": [
+            "They give fruit to the villagers",
+            "They make the beach look green",
+            "They protect the beach from big waves"
+          ],
+          "a": 2
+        },
+        {
+          "q": "How many trees did each group receive?",
+          "opts": [
+            "Twelve",
+            "Twenty",
+            "Two hundred"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What did the village head promise?",
+          "opts": [
+            "To give the students medals",
+            "To plant more trees himself",
+            "To take care of the young mangroves"
+          ],
+          "a": 2
+        }
+      ]
+    }
+  ]
+}
