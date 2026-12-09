@@ -1,0 +1,584 @@
+{
+  "date": "2026-12-09",
+  "bank": [
+    {
+      "id": "r20261209-001",
+      "level": "Dasar",
+      "q": "A ___ makes wooden furniture.",
+      "why": "Carpenter = tukang kayu; painter = pelukis/tukang cat.",
+      "opts": [
+        "carpenter",
+        "painter",
+        "driver"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261209-002",
+      "level": "Dasar",
+      "q": "We boil water in a ___.",
+      "why": "Merebus air di ketel (kettle).",
+      "opts": [
+        "plate",
+        "kettle",
+        "glass"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261209-003",
+      "level": "Dasar",
+      "q": "The opposite of 'cheap' is ___.",
+      "why": "Lawan kata cheap (murah) adalah expensive (mahal).",
+      "opts": [
+        "costly",
+        "dear",
+        "expensive"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261209-004",
+      "level": "Dasar",
+      "q": "He ___ the bus to work every day.",
+      "why": "Subjek he memakai takes (present simple).",
+      "opts": [
+        "takes",
+        "take",
+        "taking"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261209-005",
+      "level": "Dasar",
+      "q": "There are two ___ in our nose.",
+      "why": "Hidung punya dua lubang hidung (nostrils).",
+      "opts": [
+        "ears",
+        "eyes",
+        "nostrils"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261209-006",
+      "level": "Dasar",
+      "q": "A ___ carries goods on a ship.",
+      "why": "Sailor = pelaut, bekerja di kapal.",
+      "opts": [
+        "sailor",
+        "pilot",
+        "driver"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261209-007",
+      "level": "Dasar",
+      "q": "They ___ football at the field yesterday.",
+      "why": "Yesterday = lampau: played.",
+      "opts": [
+        "play",
+        "played",
+        "playing"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261209-008",
+      "level": "Dasar",
+      "q": "Look! It ___ heavily outside.",
+      "why": "Look! = sedang terjadi: is raining.",
+      "opts": [
+        "rain",
+        "rains",
+        "is raining"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261209-009",
+      "level": "Dasar",
+      "q": "Six times seven is ___.",
+      "why": "6 x 7 = 42 (forty-two).",
+      "opts": [
+        "thirty-six",
+        "forty-two",
+        "forty-eight"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261209-010",
+      "level": "Dasar",
+      "q": "A ___ has a very long neck.",
+      "why": "Jerapah (giraffe) berleher panjang.",
+      "opts": [
+        "zebra",
+        "hippo",
+        "giraffe"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261209-011",
+      "level": "Menengah",
+      "q": "We ___ a volleyball game at the beach yesterday.",
+      "why": "Yesterday = lampau: played.",
+      "opts": [
+        "played",
+        "play",
+        "are playing"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261209-012",
+      "level": "Menengah",
+      "q": "Your answer is ___ than mine.",
+      "why": "Bentuk perbandingan dari good adalah better.",
+      "opts": [
+        "good",
+        "better",
+        "best"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261209-013",
+      "level": "Menengah",
+      "q": "They have known each other ___ ten years.",
+      "why": "For + durasi (ten years).",
+      "opts": [
+        "for",
+        "since",
+        "ago"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261209-014",
+      "level": "Menengah",
+      "q": "She ___ a letter when I entered the room.",
+      "why": "Past continuous: sedang menulis saat saya masuk.",
+      "opts": [
+        "wrote",
+        "was writing",
+        "writes"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261209-015",
+      "level": "Menengah",
+      "q": "You ___ forget to bring your ticket tomorrow.",
+      "why": "Mustn't = jangan sampai (larangan kuat).",
+      "opts": [
+        "needn't",
+        "may",
+        "mustn't"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261209-016",
+      "level": "Menengah",
+      "q": "There are too ___ people in the queue.",
+      "why": "People terhitung, jadi pakai many.",
+      "opts": [
+        "many",
+        "much",
+        "little"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261209-017",
+      "level": "Menengah",
+      "q": "Rinjani is one of the ___ volcanoes in Indonesia.",
+      "why": "One of the + superlatif: the highest.",
+      "opts": [
+        "higher",
+        "high",
+        "highest"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261209-018",
+      "level": "Menengah",
+      "q": "He ___ his wallet at the mall this morning.",
+      "why": "This morning yang sudah lewat = lampau: lost.",
+      "opts": [
+        "lost",
+        "loses",
+        "is losing"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261209-019",
+      "level": "Menengah",
+      "q": "The museum ___ at nine in the morning.",
+      "why": "Jadwal rutin memakai present simple: opens.",
+      "opts": [
+        "opened",
+        "opens",
+        "is opening"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261209-020",
+      "level": "Menengah",
+      "q": "Do you know ___ the airport is?",
+      "why": "Menanyakan tempat: where the airport is.",
+      "opts": [
+        "what",
+        "when",
+        "where"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261209-021",
+      "level": "Menengah atas",
+      "q": "The stolen painting ___ by the police last night.",
+      "why": "Pasif lampau: was + past participle (recovered).",
+      "opts": [
+        "recovered",
+        "was recovered",
+        "is recovering"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261209-022",
+      "level": "Menengah atas",
+      "q": "If she ___ the truth, she would be very upset.",
+      "why": "Second conditional: if + past simple, would + verb.",
+      "opts": [
+        "knows",
+        "will know",
+        "knew"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261209-023",
+      "level": "Menengah atas",
+      "q": "The teacher ___ students passed the exam was very proud.",
+      "why": "Whose menunjukkan kepemilikan (siswa-siswa milik guru itu).",
+      "opts": [
+        "whose",
+        "who",
+        "which"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261209-024",
+      "level": "Menengah atas",
+      "q": "He told me he ___ to Bandung the following week.",
+      "why": "Reported speech mundur: will menjadi would.",
+      "opts": [
+        "will move",
+        "would move",
+        "moves"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261209-025",
+      "level": "Menengah atas",
+      "q": "The road ___ by the workers at the moment.",
+      "why": "Present continuous pasif: is being + past participle.",
+      "opts": [
+        "is being repaired",
+        "is repairing",
+        "has repaired"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261209-026",
+      "level": "Menengah atas",
+      "q": "She is good at ___ stories for children.",
+      "why": "Be good at diikuti verb-ing; make up stories = mengarang cerita.",
+      "opts": [
+        "make up",
+        "making up",
+        "made up"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261209-027",
+      "level": "Menengah atas",
+      "q": "___ he been more careful, the accident wouldn't have happened.",
+      "why": "Inversi conditional 3: Had he been = If he had been.",
+      "opts": [
+        "If",
+        "Should",
+        "Had"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261209-028",
+      "level": "Menengah atas",
+      "q": "We had our house ___ last month.",
+      "why": "Have something done: had + object + past participle.",
+      "opts": [
+        "painted",
+        "paint",
+        "painting"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261209-029",
+      "level": "Menengah atas",
+      "q": "You ___ have left the door unlocked; the cat got out.",
+      "why": "Shouldn't have + participle = seharusnya tidak (kritik atas kejadian lampau).",
+      "opts": [
+        "mustn't",
+        "can't",
+        "shouldn't"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261209-030",
+      "level": "Menengah atas",
+      "q": "The problem ___ by the experts since last week.",
+      "why": "Present perfect pasif: has been + past participle.",
+      "opts": [
+        "has been studied",
+        "has studied",
+        "is studying"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261209-031",
+      "level": "Menuju lancar",
+      "q": "The talks broke ___ over the revenue-sharing issue.",
+      "why": "Break down = gagal total (untuk negosiasi); break off = memutuskan hubungan.",
+      "opts": [
+        "off",
+        "down",
+        "up"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261209-032",
+      "level": "Menuju lancar",
+      "q": "She's been working her ___ to the bone for the family.",
+      "why": "Idiom work one's fingers to the bone = bekerja sangat keras.",
+      "opts": [
+        "hands",
+        "arms",
+        "fingers"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261209-033",
+      "level": "Menuju lancar",
+      "q": "The company decided to ___ out a new line of products.",
+      "why": "Roll out = meluncurkan produk baru.",
+      "opts": [
+        "turn",
+        "roll",
+        "take"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261209-034",
+      "level": "Menuju lancar",
+      "q": "He let the secret ___ during dinner last night.",
+      "why": "Let something slip = tidak sengaja membocorkan.",
+      "opts": [
+        "slide",
+        "fall",
+        "slip"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261209-035",
+      "level": "Menuju lancar",
+      "q": "The troops were ordered to ___ their position at all costs.",
+      "why": "Hold a position = mempertahankan posisi (militer); stand one's ground sudah dipakai.",
+      "opts": [
+        "hold",
+        "keep",
+        "stand"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261209-036",
+      "level": "Menuju lancar",
+      "q": "Under no circumstances ___ open the door for strangers.",
+      "why": "Inversi setelah frasa negatif di awal kalimat.",
+      "opts": [
+        "you should",
+        "should you",
+        "must you"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261209-037",
+      "level": "Menuju lancar",
+      "q": "The manager's sudden resignation caught everyone off ___.",
+      "why": "Idiom catch someone off guard = mengejutkan seseorang yang tidak siap.",
+      "opts": [
+        "guard",
+        "watch",
+        "duty"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261209-038",
+      "level": "Menuju lancar",
+      "q": "The evidence finally came to ___ after ten years.",
+      "why": "Idiom come to light = terungkap.",
+      "opts": [
+        "life",
+        "light",
+        "view"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261209-039",
+      "level": "Menuju lancar",
+      "q": "He tends to bite off more than he can ___.",
+      "why": "Idiom bite off more than you can chew = mengambil lebih dari kemampuan.",
+      "opts": [
+        "swallow",
+        "eat",
+        "chew"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261209-040",
+      "level": "Menuju lancar",
+      "q": "She passed the exam with flying ___ on her first try.",
+      "why": "Idiom with flying colors = dengan sangat sukses.",
+      "opts": [
+        "colors",
+        "marks",
+        "scores"
+      ],
+      "a": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "r20261209-a01",
+      "level": "Dasar",
+      "title": "Tania's School Library",
+      "body": [
+        "Tania loves reading. Her favorite place at school is the library. It is a quiet room with many bookshelves.",
+        "Every Tuesday, Tania borrows two books. She likes storybooks and books about animals. The librarian, Mrs. Rina, always helps her choose.",
+        "Tania reads every night before bed. She tells her little brother the stories. He always wants to hear more."
+      ],
+      "gloss": {
+        "library": "perpustakaan",
+        "quiet": "tenang",
+        "bookshelves": "rak buku",
+        "borrows": "meminjam",
+        "librarian": "pustakawan",
+        "choose": "memilih",
+        "stories": "cerita"
+      },
+      "qs": [
+        {
+          "q": "What is Tania's favorite place at school?",
+          "opts": [
+            "The canteen",
+            "The field",
+            "The library"
+          ],
+          "a": 2
+        },
+        {
+          "q": "When does Tania borrow books?",
+          "opts": [
+            "Every Tuesday",
+            "Every Friday",
+            "Every weekend"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Who helps Tania choose books?",
+          "opts": [
+            "Her little brother",
+            "Mrs. Rina, the librarian",
+            "Her teacher"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "r20261209-a02",
+      "level": "Menengah",
+      "title": "A Night at Grandma's Rice Field",
+      "body": [
+        "During the last school holiday, Fajar spent a week at his grandmother's house near a rice field in Sukabumi. He had never seen a rice field up close before.",
+        "Early in the morning, his uncle took him to the field. Fajar learned how farmers plant rice. The work looked hard, but the farmers smiled and sang while they worked.",
+        "One evening, Fajar sat on a small hut and watched the sun go down behind the green field. Fireflies appeared around him. He took many photos and sent them to his friends in the city. It was the best holiday he had ever had."
+      ],
+      "gloss": {
+        "rice field": "sawah",
+        "spent": "menghabiskan",
+        "up close": "dari dekat",
+        "farmers": "petani",
+        "plant": "menanam",
+        "hut": "saung",
+        "fireflies": "kunang-kunang",
+        "appeared": "muncul"
+      },
+      "qs": [
+        {
+          "q": "Where did Fajar spend his holiday?",
+          "opts": [
+            "At a hotel in the city",
+            "At his uncle's office",
+            "At his grandmother's house near a rice field"
+          ],
+          "a": 2
+        },
+        {
+          "q": "What did Fajar learn from his uncle?",
+          "opts": [
+            "How to drive a tractor",
+            "How farmers plant rice",
+            "How to sell vegetables"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What appeared around Fajar in the evening?",
+          "opts": [
+            "Butterflies",
+            "Mosquitoes",
+            "Fireflies"
+          ],
+          "a": 2
+        }
+      ]
+    }
+  ]
+}
