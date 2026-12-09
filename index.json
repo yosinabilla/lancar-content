@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "packs": [
     "packs/2026-10-13-2.json",
     "packs/2026-10-14.json",
@@ -60,6 +60,7 @@
     "packs/2026-12-05.json",
     "packs/2026-12-06.json",
     "packs/2026-12-07.json",
-    "packs/2026-12-08.json"
+    "packs/2026-12-08.json",
+    "packs/2026-12-09.json"
   ]
 }
