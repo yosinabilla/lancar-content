@@ -1,0 +1,583 @@
+{
+  "date": "2026-12-10",
+  "bank": [
+    {
+      "id": "r20261210-001",
+      "level": "Dasar",
+      "q": "A ___ sells meat at the market.",
+      "why": "Butcher = penjual daging; baker = pembuat roti, grocer = penjual bahan makanan.",
+      "opts": [
+        "butcher",
+        "baker",
+        "grocer"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261210-002",
+      "level": "Dasar",
+      "q": "We keep our clothes in a ___.",
+      "why": "Pakaian disimpan di lemari (wardrobe).",
+      "opts": [
+        "sink",
+        "wardrobe",
+        "stove"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261210-003",
+      "level": "Dasar",
+      "q": "She ___ her hands before eating.",
+      "why": "Subjek she memakai washes (present simple).",
+      "opts": [
+        "wash",
+        "washing",
+        "washes"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261210-004",
+      "level": "Dasar",
+      "q": "A ___ has a long trunk and big ears.",
+      "why": "Gajah (elephant) berbelalai panjang dan bertelinga besar.",
+      "opts": [
+        "elephant",
+        "tiger",
+        "rabbit"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261210-005",
+      "level": "Dasar",
+      "q": "We ___ a cake for my mother's birthday last week.",
+      "why": "Last week = lampau: baked.",
+      "opts": [
+        "bake",
+        "baking",
+        "baked"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261210-006",
+      "level": "Dasar",
+      "q": "The children ___ in the pool right now.",
+      "why": "Right now = sedang berlangsung; subjek jamak memakai are + verb-ing.",
+      "opts": [
+        "are swimming",
+        "is swimming",
+        "swim"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261210-007",
+      "level": "Dasar",
+      "q": "Ten times two is ___.",
+      "why": "10 x 2 = 20 (twenty).",
+      "opts": [
+        "twelve",
+        "twenty",
+        "thirty"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261210-008",
+      "level": "Dasar",
+      "q": "A ___ flies and has colorful wings.",
+      "why": "Kupu-kupu (butterfly) terbang dan bersayap warna-warni.",
+      "opts": [
+        "bee",
+        "ant",
+        "butterfly"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261210-009",
+      "level": "Dasar",
+      "q": "We wear a ___ when it is cold.",
+      "why": "Saat dingin kita memakai jaket (jacket).",
+      "opts": [
+        "sandals",
+        "jacket",
+        "shorts"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261210-010",
+      "level": "Dasar",
+      "q": "He ___ his teeth before bed last night.",
+      "why": "Last night = lampau: brushed.",
+      "opts": [
+        "brushes",
+        "brushing",
+        "brushed"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261210-011",
+      "level": "Menengah",
+      "q": "She has lived here ___ she was born.",
+      "why": "Since + klausa/titik waktu; for + durasi.",
+      "opts": [
+        "since",
+        "for",
+        "from"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261210-012",
+      "level": "Menengah",
+      "q": "He ___ dinner when I knocked on the door.",
+      "why": "Past continuous: sedang memasak saat saya mengetuk.",
+      "opts": [
+        "cooked",
+        "was cooking",
+        "cooks"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261210-013",
+      "level": "Menengah",
+      "q": "You ___ turn off your phone during the exam.",
+      "why": "Must = wajib; mustn't = dilarang (berlawanan makna).",
+      "opts": [
+        "must",
+        "mustn't",
+        "needn't"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261210-014",
+      "level": "Menengah",
+      "q": "How ___ sugar do you take in your coffee?",
+      "why": "Sugar tak terhitung, jadi pakai much.",
+      "opts": [
+        "many",
+        "much",
+        "few"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261210-015",
+      "level": "Menengah",
+      "q": "This is the ___ book I have ever read.",
+      "why": "Superlatif untuk kata panjang: the most interesting.",
+      "opts": [
+        "more interesting",
+        "interesting",
+        "most interesting"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261210-016",
+      "level": "Menengah",
+      "q": "They ___ each other since primary school.",
+      "why": "Since + titik waktu lampau sampai sekarang: present perfect.",
+      "opts": [
+        "have known",
+        "know",
+        "knew"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261210-017",
+      "level": "Menengah",
+      "q": "Could you tell me ___ the museum opens?",
+      "why": "Menanyakan waktu buka: when the museum opens.",
+      "opts": [
+        "what",
+        "that",
+        "when"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261210-018",
+      "level": "Menengah",
+      "q": "If it rains, we ___ the game.",
+      "why": "First conditional: if + present, will + verb.",
+      "opts": [
+        "will cancel",
+        "would cancel",
+        "canceled"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261210-019",
+      "level": "Menengah",
+      "q": "She sings ___ than her sister.",
+      "why": "Bentuk perbandingan dari well adalah better.",
+      "opts": [
+        "good",
+        "better",
+        "best"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261210-020",
+      "level": "Menengah",
+      "q": "My father ___ in a bank for twenty years.",
+      "why": "For twenty years sampai sekarang: present perfect.",
+      "opts": [
+        "works",
+        "is working",
+        "has worked"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261210-021",
+      "level": "Menengah atas",
+      "q": "If I had known, I ___ differently.",
+      "why": "Third conditional: if + past perfect, would have + participle.",
+      "opts": [
+        "would act",
+        "would have acted",
+        "acted"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261210-022",
+      "level": "Menengah atas",
+      "q": "He admitted ___ the window.",
+      "why": "Admit diikuti verb-ing (gerund).",
+      "opts": [
+        "to break",
+        "break",
+        "breaking"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261210-023",
+      "level": "Menengah atas",
+      "q": "The meeting ___ until next Monday.",
+      "why": "Present perfect pasif: has been + past participle.",
+      "opts": [
+        "has been postponed",
+        "has postponed",
+        "is postponing"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261210-024",
+      "level": "Menengah atas",
+      "q": "___ finishing the report, she went home.",
+      "why": "After + verb-ing untuk urutan kejadian; although/despite menyatakan kontras.",
+      "opts": [
+        "Although",
+        "After",
+        "Despite"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261210-025",
+      "level": "Menengah atas",
+      "q": "It's the first time I ___ such a large crowd.",
+      "why": "It's the first time + present perfect.",
+      "opts": [
+        "have seen",
+        "saw",
+        "see"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261210-026",
+      "level": "Menengah atas",
+      "q": "No sooner ___ the door than the dog ran out.",
+      "why": "No sooner + past perfect dengan inversi: No sooner had I opened ... than ...",
+      "opts": [
+        "I had opened",
+        "had I opened",
+        "did I open"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261210-027",
+      "level": "Menengah atas",
+      "q": "The teacher insisted that the students ___ on time.",
+      "why": "Insist that + subjek + verb dasar (subjunctive).",
+      "opts": [
+        "arrived",
+        "would arrive",
+        "arrive"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261210-028",
+      "level": "Menengah atas",
+      "q": "She is said ___ in London now.",
+      "why": "Is said + to be + verb-ing untuk keadaan yang sedang berlangsung.",
+      "opts": [
+        "to be living",
+        "to live",
+        "living"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261210-029",
+      "level": "Menengah atas",
+      "q": "The more you practice, ___ you become.",
+      "why": "Pola the more ... the better (kedua sisi memakai the).",
+      "opts": [
+        "better",
+        "the best",
+        "the better"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261210-030",
+      "level": "Menengah atas",
+      "q": "I wish I ___ more time to prepare.",
+      "why": "Wish + past simple untuk harapan yang tidak nyata sekarang.",
+      "opts": [
+        "had",
+        "have",
+        "will have"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261210-031",
+      "level": "Menuju lancar",
+      "q": "The two leaders finally buried the ___ and shook hands.",
+      "why": "Idiom bury the hatchet = berdamai.",
+      "opts": [
+        "axe",
+        "hatchet",
+        "knife"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261210-032",
+      "level": "Menuju lancar",
+      "q": "The company is on the ___ of a major breakthrough.",
+      "why": "On the brink of = di ambang (mendekati sesuatu besar).",
+      "opts": [
+        "border",
+        "shelf",
+        "brink"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261210-033",
+      "level": "Menuju lancar",
+      "q": "She took the bull by the ___ and called the manager.",
+      "why": "Idiom take the bull by the horns = menghadapi masalah langsung.",
+      "opts": [
+        "ears",
+        "horns",
+        "tail"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261210-034",
+      "level": "Menuju lancar",
+      "q": "The proposal was given the green ___ to proceed.",
+      "why": "Green light = izin untuk melanjutkan.",
+      "opts": [
+        "flag",
+        "sign",
+        "light"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261210-035",
+      "level": "Menuju lancar",
+      "q": "He always tries to keep up with the ___.",
+      "why": "Idiom keep up with the Joneses = meniru gaya hidup orang lain.",
+      "opts": [
+        "Joneses",
+        "neighbors",
+        "others"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261210-036",
+      "level": "Menuju lancar",
+      "q": "The scandal dealt a heavy ___ to his reputation.",
+      "why": "Deal a blow = memberi pukulan/kerugian besar.",
+      "opts": [
+        "push",
+        "blow",
+        "shake"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261210-037",
+      "level": "Menuju lancar",
+      "q": "They decided to call it a ___ and go home.",
+      "why": "Idiom call it a day = mengakhiri pekerjaan hari itu.",
+      "opts": [
+        "day",
+        "night",
+        "time"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261210-038",
+      "level": "Menuju lancar",
+      "q": "She has a knack ___ solving difficult problems.",
+      "why": "Have a knack for = berbakat/terampil dalam.",
+      "opts": [
+        "of",
+        "for",
+        "in"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261210-039",
+      "level": "Menuju lancar",
+      "q": "The team's success hinged ___ the captain's performance.",
+      "why": "Hinge on = bergantung pada.",
+      "opts": [
+        "in",
+        "at",
+        "on"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261210-040",
+      "level": "Menuju lancar",
+      "q": "The manager's decision was met ___ strong opposition.",
+      "why": "Be met with = mendapat (reaksi/sikap).",
+      "opts": [
+        "with",
+        "for",
+        "to"
+      ],
+      "a": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "r20261210-a01",
+      "level": "Dasar",
+      "title": "Bayu's First Day at the New School",
+      "body": [
+        "Bayu moved to a new town with his family last month. On Monday, he started at a new school. He felt nervous because he did not know anyone.",
+        "A boy named Rizky showed Bayu to his classroom. Rizky sat next to him and helped him find his books. At break time, they played badminton together.",
+        "After school, Bayu told his mother about his day. He was tired but happy. He already had a new friend."
+      ],
+      "gloss": {
+        "moved": "pindah",
+        "nervous": "gugup",
+        "showed": "menunjukkan",
+        "classroom": "ruang kelas",
+        "break time": "waktu istirahat",
+        "tired": "lelah",
+        "already": "sudah"
+      },
+      "qs": [
+        {
+          "q": "Why did Bayu feel nervous on Monday?",
+          "opts": [
+            "He forgot his books",
+            "He missed the bus",
+            "It was his first day at a new school"
+          ],
+          "a": 2
+        },
+        {
+          "q": "Who showed Bayu to his classroom?",
+          "opts": [
+            "A boy named Rizky",
+            "His mother",
+            "The headmaster"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What did Bayu and Rizky do at break time?",
+          "opts": [
+            "They ate in the canteen",
+            "They played badminton",
+            "They read in the library"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "r20261210-a02",
+      "level": "Menengah",
+      "title": "Wulan's Small Coffee Business",
+      "body": [
+        "Wulan's family grows coffee on a small hill near Bandung. For years, they sold the beans to a big company at a low price.",
+        "Last year, Wulan decided to roast and sell the coffee herself. She opened a small shop in front of her house. In the first month, only a few people came. So she offered free samples on Saturday mornings and explained how the coffee was made.",
+        "Slowly, word spread. Now three cafés in the city buy her coffee every month, and her father has stopped selling to the big company. Wulan plans to teach other farmers in the village to do the same."
+      ],
+      "gloss": {
+        "grows": "menanam",
+        "beans": "biji kopi",
+        "roast": "menyangrai",
+        "samples": "contoh (gratis)",
+        "spread": "menyebar",
+        "cafés": "kedai kopi",
+        "farmers": "petani"
+      },
+      "qs": [
+        {
+          "q": "What does Wulan's family grow?",
+          "opts": [
+            "Rice",
+            "Tea",
+            "Coffee"
+          ],
+          "a": 2
+        },
+        {
+          "q": "What did Wulan do to attract customers in the first month?",
+          "opts": [
+            "She lowered the shop rent",
+            "She offered free samples",
+            "She hired a famous singer"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Where is Wulan's coffee sold now?",
+          "opts": [
+            "Only at the village market",
+            "To the big company again",
+            "To cafés in the city"
+          ],
+          "a": 2
+        }
+      ]
+    }
+  ]
+}
