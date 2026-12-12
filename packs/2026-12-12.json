@@ -1,0 +1,583 @@
+{
+  "date": "2026-12-12",
+  "bank": [
+    {
+      "id": "r20261212-001",
+      "level": "Dasar",
+      "q": "A ___ takes photos with a camera.",
+      "why": "Photographer = juru foto; painter = pelukis.",
+      "opts": [
+        "photographer",
+        "painter",
+        "driver"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261212-002",
+      "level": "Dasar",
+      "q": "My father ___ coffee every morning.",
+      "why": "Subjek my father (orang ketiga tunggal) memakai drinks.",
+      "opts": [
+        "drink",
+        "drinks",
+        "drinking"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261212-003",
+      "level": "Dasar",
+      "q": "There are sixty ___ in an hour.",
+      "why": "Enam puluh menit = satu jam (minutes).",
+      "opts": [
+        "seconds",
+        "hours",
+        "minutes"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261212-004",
+      "level": "Dasar",
+      "q": "A ___ has wings and flies at night.",
+      "why": "Kelelawar (bat) bersayap dan terbang pada malam hari.",
+      "opts": [
+        "bat",
+        "fish",
+        "frog"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261212-005",
+      "level": "Dasar",
+      "q": "They ___ a big fish yesterday.",
+      "why": "Yesterday = lampau; bentuk past dari catch adalah caught.",
+      "opts": [
+        "catch",
+        "catching",
+        "caught"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261212-006",
+      "level": "Dasar",
+      "q": "___ does the film start? - At seven.",
+      "why": "Jawaban berupa waktu, jadi tanyanya When.",
+      "opts": [
+        "When",
+        "Where",
+        "Who"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261212-007",
+      "level": "Dasar",
+      "q": "The boy is ___ his bicycle in the yard.",
+      "why": "Setelah is, kata kerja memakai bentuk -ing: riding.",
+      "opts": [
+        "ride",
+        "riding",
+        "rides"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261212-008",
+      "level": "Dasar",
+      "q": "A ___ grows on a vine and can be purple or green.",
+      "why": "Anggur (grape) tumbuh merambat, warnanya ungu atau hijau.",
+      "opts": [
+        "apple",
+        "corn",
+        "grape"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261212-009",
+      "level": "Dasar",
+      "q": "We wash our hands with ___ and water.",
+      "why": "Cuci tangan memakai sabun (soap).",
+      "opts": [
+        "salt",
+        "soap",
+        "sugar"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261212-010",
+      "level": "Dasar",
+      "q": "He ___ his finger while cutting vegetables.",
+      "why": "Bentuk past dari cut tetap cut.",
+      "opts": [
+        "cuts",
+        "cutting",
+        "cut"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261212-011",
+      "level": "Menengah",
+      "q": "This shirt is ___ than that one.",
+      "why": "Perbandingan dua barang: cheaper + than.",
+      "opts": [
+        "cheaper",
+        "cheap",
+        "cheapest"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261212-012",
+      "level": "Menengah",
+      "q": "She has ___ finished her dinner.",
+      "why": "Already dipakai di kalimat positif present perfect.",
+      "opts": [
+        "yet",
+        "already",
+        "still"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261212-013",
+      "level": "Menengah",
+      "q": "I ___ my umbrella because it was raining.",
+      "why": "Kejadian lampau: took (past dari take).",
+      "opts": [
+        "took",
+        "take",
+        "taking"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261212-014",
+      "level": "Menengah",
+      "q": "The film was ___ than I expected.",
+      "why": "Perbandingan untuk kata panjang: more boring + than.",
+      "opts": [
+        "boring",
+        "more boring",
+        "most boring"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261212-015",
+      "level": "Menengah",
+      "q": "They ___ the match by two goals.",
+      "why": "Kejadian selesai di masa lampau: won.",
+      "opts": [
+        "win",
+        "winning",
+        "won"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261212-016",
+      "level": "Menengah",
+      "q": "She asked me ___ I liked the book.",
+      "why": "Pertanyaan tidak langsung ya/tidak memakai if.",
+      "opts": [
+        "if",
+        "that",
+        "what"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261212-017",
+      "level": "Menengah",
+      "q": "There ___ some milk in the fridge.",
+      "why": "Milk tak terhitung, jadi memakai is.",
+      "opts": [
+        "are",
+        "be",
+        "is"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261212-018",
+      "level": "Menengah",
+      "q": "We will start the meeting when everyone ___.",
+      "why": "Setelah when untuk masa depan, pakai present simple: arrives.",
+      "opts": [
+        "arrives",
+        "will arrive",
+        "arrived"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261212-019",
+      "level": "Menengah",
+      "q": "They ___ the room before the guests came.",
+      "why": "Past perfect: bersih-bersih selesai lebih dulu sebelum tamu datang.",
+      "opts": [
+        "have cleaned",
+        "had cleaned",
+        "clean"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261212-020",
+      "level": "Menengah",
+      "q": "Neither my brother ___ my sister likes fish.",
+      "why": "Pasangan tetap neither ... nor.",
+      "opts": [
+        "or",
+        "and",
+        "nor"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261212-021",
+      "level": "Menengah atas",
+      "q": "The report ___ by the manager yesterday.",
+      "why": "Pasif lampau: was + past participle (signed).",
+      "opts": [
+        "signed",
+        "was signed",
+        "is signing"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261212-022",
+      "level": "Menengah atas",
+      "q": "If I ___ harder, I would have passed the exam.",
+      "why": "Third conditional: if + past perfect, would have + participle.",
+      "opts": [
+        "studied",
+        "study",
+        "had studied"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261212-023",
+      "level": "Menengah atas",
+      "q": "The boy ___ won the race is my cousin.",
+      "why": "Who untuk orang sebagai subjek klausa relatif.",
+      "opts": [
+        "who",
+        "which",
+        "whose"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261212-024",
+      "level": "Menengah atas",
+      "q": "He regretted ___ the offer.",
+      "why": "Regret + verb-ing untuk penyesalan atas kejadian lampau.",
+      "opts": [
+        "refuse",
+        "refusing",
+        "to refuse"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261212-025",
+      "level": "Menengah atas",
+      "q": "The building ___ next year will be a hospital.",
+      "why": "Pasif infinitive untuk masa depan: to be + past participle.",
+      "opts": [
+        "to be built",
+        "building",
+        "built"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261212-026",
+      "level": "Menengah atas",
+      "q": "No matter how hard he ___, he cannot open the jar.",
+      "why": "Subjek he pada present simple memakai tries.",
+      "opts": [
+        "try",
+        "tries",
+        "tried"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261212-027",
+      "level": "Menengah atas",
+      "q": "She behaves as though she ___ the boss.",
+      "why": "As though + past subjunctive (were) untuk keadaan tidak nyata.",
+      "opts": [
+        "is",
+        "has",
+        "were"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261212-028",
+      "level": "Menengah atas",
+      "q": "It is essential that every student ___ the safety rules.",
+      "why": "It is essential that + subjek + verb dasar (subjunctive).",
+      "opts": [
+        "follow",
+        "follows",
+        "followed"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261212-029",
+      "level": "Menengah atas",
+      "q": "The car ___ down on the way to Bandung.",
+      "why": "Kejadian lampau: broke (break down = mogok).",
+      "opts": [
+        "breaks",
+        "broken",
+        "broke"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261212-030",
+      "level": "Menengah atas",
+      "q": "I'd rather ___ the truth than be lied to.",
+      "why": "Would rather + verb dasar (tanpa to).",
+      "opts": [
+        "know",
+        "to know",
+        "knowing"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261212-031",
+      "level": "Menuju lancar",
+      "q": "The company is going from strength to ___.",
+      "why": "Idiom from strength to strength = makin maju dan kuat.",
+      "opts": [
+        "power",
+        "strength",
+        "force"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261212-032",
+      "level": "Menuju lancar",
+      "q": "She has an eye ___ detail.",
+      "why": "Have an eye for = punya kepekaan terhadap.",
+      "opts": [
+        "on",
+        "at",
+        "for"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261212-033",
+      "level": "Menuju lancar",
+      "q": "The agreement is a ___ deal now; nothing can change it.",
+      "why": "Idiom a done deal = sudah pasti.",
+      "opts": [
+        "made",
+        "done",
+        "closed"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261212-034",
+      "level": "Menuju lancar",
+      "q": "He has been giving me the cold ___ since Monday.",
+      "why": "Idiom give the cold shoulder = bersikap dingin/mengabaikan.",
+      "opts": [
+        "hand",
+        "back",
+        "shoulder"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261212-035",
+      "level": "Menuju lancar",
+      "q": "They are at ___ ends about the budget.",
+      "why": "Idiom at loose ends = tidak terarah/bingung; loose ends juga berarti hal yang belum selesai.",
+      "opts": [
+        "loose",
+        "open",
+        "free"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261212-036",
+      "level": "Menuju lancar",
+      "q": "The manager's words cut him to the ___.",
+      "why": "Idiom cut to the quick = melukai perasaan sangat dalam.",
+      "opts": [
+        "core",
+        "quick",
+        "bone"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261212-037",
+      "level": "Menuju lancar",
+      "q": "She kept a stiff upper ___ during the crisis.",
+      "why": "Idiom keep a stiff upper lip = tetap tenang dan tegar.",
+      "opts": [
+        "lip",
+        "chin",
+        "mouth"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261212-038",
+      "level": "Menuju lancar",
+      "q": "He still has an ___ to grind with his old boss.",
+      "why": "Idiom have an axe to grind = menyimpan dendam/alasan pribadi.",
+      "opts": [
+        "knife",
+        "axe",
+        "hammer"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261212-039",
+      "level": "Menuju lancar",
+      "q": "The news hit him like a ___ of bricks.",
+      "why": "Idiom like a ton of bricks = sangat mengejutkan/berat.",
+      "opts": [
+        "pile",
+        "load",
+        "ton"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261212-040",
+      "level": "Menuju lancar",
+      "q": "We need to get our ___ together before the deadline.",
+      "why": "Idiom get one's act together = mulai tertib dan efisien.",
+      "opts": [
+        "act",
+        "plans",
+        "heads"
+      ],
+      "a": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "r20261212-a01",
+      "level": "Dasar",
+      "title": "A Rainy Day at Home",
+      "body": [
+        "It rains all morning on Saturday. Nina and her brother cannot play outside. They stay at home and watch the water falling from the roof.",
+        "Their mother makes fried bananas in the kitchen. The house smells sweet. After eating, Nina and Dimas play chess in the living room.",
+        "In the afternoon, the rain stops. The sky becomes bright. Nina opens the window and sees a beautiful rainbow over the trees."
+      ],
+      "gloss": {
+        "rains": "hujan",
+        "roof": "atap",
+        "fried bananas": "pisang goreng",
+        "smells": "berbau",
+        "chess": "catur",
+        "rainbow": "pelangi"
+      },
+      "qs": [
+        {
+          "q": "Why can the children not play outside?",
+          "opts": [
+            "They are sick",
+            "The yard is closed",
+            "It rains all morning"
+          ],
+          "a": 2
+        },
+        {
+          "q": "What does their mother make?",
+          "opts": [
+            "Fried bananas",
+            "Fried rice",
+            "A cake"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What does Nina see after the rain stops?",
+          "opts": [
+            "A bird nest",
+            "A rainbow",
+            "A big cloud"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "r20261212-a02",
+      "level": "Menengah",
+      "title": "Sinta's First Job Interview",
+      "body": [
+        "Sinta finished vocational school last June. She applied for a job at a hotel in Bali because she wants to work in tourism.",
+        "A week later, the hotel invited her for an interview. Sinta was nervous, so her older sister helped her practice every evening. They talked about how to answer questions about teamwork and about handling difficult guests.",
+        "On the interview day, Sinta arrived thirty minutes early. The interviewer asked her about teamwork, and she remembered her sister's advice. Two days later, the hotel called to offer her the job. She starts on Monday."
+      ],
+      "gloss": {
+        "vocational school": "sekolah kejuruan",
+        "applied": "melamar",
+        "invited": "mengundang",
+        "nervous": "gugup",
+        "practice": "berlatih",
+        "teamwork": "kerja sama tim",
+        "handling": "menangani",
+        "offer": "menawarkan"
+      },
+      "qs": [
+        {
+          "q": "Why did Sinta apply to a hotel in Bali?",
+          "opts": [
+            "Her sister works there",
+            "The hotel is near her house",
+            "She wants to work in tourism"
+          ],
+          "a": 2
+        },
+        {
+          "q": "Who helped Sinta practice for the interview?",
+          "opts": [
+            "Her teacher",
+            "Her older sister",
+            "Her friend from school"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What did the interviewer ask Sinta about?",
+          "opts": [
+            "Her favorite food",
+            "Her family's business",
+            "Teamwork"
+          ],
+          "a": 2
+        }
+      ]
+    }
+  ]
+}
