@@ -1,0 +1,584 @@
+{
+  "date": "2026-12-14",
+  "bank": [
+    {
+      "id": "r20261214-001",
+      "level": "Dasar",
+      "q": "A ___ paints pictures.",
+      "why": "Painter = pelukis; plumber = tukang pipa, baker = pembuat roti.",
+      "opts": [
+        "painter",
+        "plumber",
+        "baker"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261214-002",
+      "level": "Dasar",
+      "q": "We turn on the light with a ___.",
+      "why": "Lampu dinyalakan dengan saklar (switch).",
+      "opts": [
+        "plug",
+        "switch",
+        "wire"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261214-003",
+      "level": "Dasar",
+      "q": "The opposite of 'cold' is ___.",
+      "why": "Lawan kata cold (dingin) adalah hot (panas).",
+      "opts": [
+        "cool",
+        "wet",
+        "hot"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261214-004",
+      "level": "Dasar",
+      "q": "My brother ___ his homework in the evening.",
+      "why": "Subjek tunggal memakai does (present simple).",
+      "opts": [
+        "does",
+        "do",
+        "doing"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261214-005",
+      "level": "Dasar",
+      "q": "A ___ swims in the sea and has fins.",
+      "why": "Ikan (fish) berenang di laut dan punya sirip.",
+      "opts": [
+        "bird",
+        "cat",
+        "fish"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261214-006",
+      "level": "Dasar",
+      "q": "We keep our money in a ___.",
+      "why": "Uang disimpan di dompet (wallet).",
+      "opts": [
+        "wallet",
+        "basket",
+        "bottle"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261214-007",
+      "level": "Dasar",
+      "q": "They ___ a film at home last night.",
+      "why": "Last night = lampau: watched.",
+      "opts": [
+        "watch",
+        "watched",
+        "watching"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261214-008",
+      "level": "Dasar",
+      "q": "___ color is your bag? - It is black.",
+      "why": "Menanyakan warna/benda: What color.",
+      "opts": [
+        "Who",
+        "When",
+        "What"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261214-009",
+      "level": "Dasar",
+      "q": "My father is ___ the newspaper.",
+      "why": "Setelah is, kata kerja memakai bentuk -ing: reading.",
+      "opts": [
+        "read",
+        "reading",
+        "reads"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261214-010",
+      "level": "Dasar",
+      "q": "Eighteen minus nine is ___.",
+      "why": "18 - 9 = 9 (nine).",
+      "opts": [
+        "eight",
+        "ten",
+        "nine"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261214-011",
+      "level": "Menengah",
+      "q": "We ___ our teacher at the market yesterday afternoon.",
+      "why": "Yesterday = lampau; bentuk past dari meet adalah met.",
+      "opts": [
+        "met",
+        "meet",
+        "meeting"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261214-012",
+      "level": "Menengah",
+      "q": "Her handwriting is ___ than mine.",
+      "why": "Perbandingan dua tulisan: neater + than.",
+      "opts": [
+        "neat",
+        "neater",
+        "neatest"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261214-013",
+      "level": "Menengah",
+      "q": "Have you ___ eaten durian?",
+      "why": "Ever dipakai dalam pertanyaan present perfect (pernahkah).",
+      "opts": [
+        "ever",
+        "never",
+        "yet"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261214-014",
+      "level": "Menengah",
+      "q": "When I called her, she ___ the piano.",
+      "why": "Past continuous: sedang bermain piano saat saya menelepon.",
+      "opts": [
+        "played",
+        "was playing",
+        "plays"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261214-015",
+      "level": "Menengah",
+      "q": "You ___ bring an umbrella; it is not raining.",
+      "why": "Needn't = tidak perlu; mustn't = dilarang.",
+      "opts": [
+        "mustn't",
+        "should",
+        "needn't"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261214-016",
+      "level": "Menengah",
+      "q": "How ___ rice should I cook for ten people?",
+      "why": "Rice tak terhitung, jadi pakai much.",
+      "opts": [
+        "much",
+        "many",
+        "few"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261214-017",
+      "level": "Menengah",
+      "q": "She is the ___ person I have ever met.",
+      "why": "Superlatif: the kindest (dari semua orang yang pernah saya temui).",
+      "opts": [
+        "kinder",
+        "kind",
+        "kindest"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261214-018",
+      "level": "Menengah",
+      "q": "They ___ in Bandung since 2019.",
+      "why": "Since 2019 sampai sekarang: present perfect.",
+      "opts": [
+        "have lived",
+        "live",
+        "lived"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261214-019",
+      "level": "Menengah",
+      "q": "Do you know ___ this word means?",
+      "why": "Menanyakan arti: what this word means.",
+      "opts": [
+        "that",
+        "what",
+        "if"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261214-020",
+      "level": "Menengah",
+      "q": "We ___ visit the museum if we have time.",
+      "why": "First conditional: if + present, will + verb.",
+      "opts": [
+        "would",
+        "were",
+        "will"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261214-021",
+      "level": "Menengah atas",
+      "q": "The bridge ___ next year.",
+      "why": "Future pasif: will be + past participle.",
+      "opts": [
+        "will rebuild",
+        "will be rebuilt",
+        "is rebuilding"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261214-022",
+      "level": "Menengah atas",
+      "q": "If he ___ the truth, he would tell us.",
+      "why": "Second conditional: if + past simple, would + verb.",
+      "opts": [
+        "knows",
+        "will know",
+        "knew"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261214-023",
+      "level": "Menengah atas",
+      "q": "The teacher, ___ taught us last year, has retired.",
+      "why": "Who untuk orang sebagai subjek klausa relatif.",
+      "opts": [
+        "who",
+        "which",
+        "whose"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261214-024",
+      "level": "Menengah atas",
+      "q": "He insisted on ___ the bill himself.",
+      "why": "Insist on diikuti verb-ing.",
+      "opts": [
+        "pay",
+        "paying",
+        "to pay"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261214-025",
+      "level": "Menengah atas",
+      "q": "The room ___ cleaned when I arrived.",
+      "why": "Past continuous pasif: was being + past participle.",
+      "opts": [
+        "was being",
+        "was",
+        "has"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261214-026",
+      "level": "Menengah atas",
+      "q": "I wish she ___ here with us now.",
+      "why": "Wish + were untuk keadaan yang tidak nyata sekarang.",
+      "opts": [
+        "is",
+        "were",
+        "will be"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261214-027",
+      "level": "Menengah atas",
+      "q": "No matter how ___ he tried, he failed.",
+      "why": "Hard = dengan keras (usaha); hardly = hampir tidak (makna berbeda).",
+      "opts": [
+        "hardly",
+        "harder",
+        "hard"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261214-028",
+      "level": "Menengah atas",
+      "q": "It is necessary that every member ___ the meeting.",
+      "why": "It is necessary that + subjek + verb dasar (subjunctive).",
+      "opts": [
+        "attend",
+        "attends",
+        "attended"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261214-029",
+      "level": "Menengah atas",
+      "q": "___ the letter, he posted it immediately.",
+      "why": "Having + past participle untuk kejadian yang selesai lebih dulu.",
+      "opts": [
+        "Write",
+        "Writing",
+        "Having written"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261214-030",
+      "level": "Menengah atas",
+      "q": "The less you practice, ___ you become.",
+      "why": "Pola the less ... the worse.",
+      "opts": [
+        "the worse",
+        "worse",
+        "worst"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261214-031",
+      "level": "Menuju lancar",
+      "q": "He has been in the ___ of the action since the beginning.",
+      "why": "Idiom in the thick of = berada di tengah-tengah kesibukan.",
+      "opts": [
+        "middle",
+        "thick",
+        "center"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261214-032",
+      "level": "Menuju lancar",
+      "q": "The company is trying to ___ its losses.",
+      "why": "Idiom cut one's losses = berhenti sebelum rugi lebih besar.",
+      "opts": [
+        "chop",
+        "slice",
+        "cut"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261214-033",
+      "level": "Menuju lancar",
+      "q": "She has a ___ to pick with the manager.",
+      "why": "Idiom have a bone to pick = ada masalah yang ingin dibicarakan.",
+      "opts": [
+        "tooth",
+        "bone",
+        "nail"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261214-034",
+      "level": "Menuju lancar",
+      "q": "His advice fell ___ deaf ears.",
+      "why": "Fall on deaf ears = tidak didengarkan.",
+      "opts": [
+        "in",
+        "to",
+        "on"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261214-035",
+      "level": "Menuju lancar",
+      "q": "He has been living from hand to ___.",
+      "why": "Idiom live from hand to mouth = hidup pas-pasan.",
+      "opts": [
+        "mouth",
+        "pocket",
+        "purse"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261214-036",
+      "level": "Menuju lancar",
+      "q": "They decided to ___ the bullet and accept the offer.",
+      "why": "Idiom bite the bullet = menerima hal tidak enak dengan berani.",
+      "opts": [
+        "chew",
+        "bite",
+        "swallow"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261214-037",
+      "level": "Menuju lancar",
+      "q": "The new players were still learning the ___ in the first half.",
+      "why": "Idiom learn the ropes = mempelajari cara kerja.",
+      "opts": [
+        "ropes",
+        "rules",
+        "lines"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261214-038",
+      "level": "Menuju lancar",
+      "q": "He is the salt of the ___.",
+      "why": "Idiom salt of the earth = orang yang sangat baik dan jujur.",
+      "opts": [
+        "land",
+        "earth",
+        "world"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261214-039",
+      "level": "Menuju lancar",
+      "q": "She kept her ___ crossed that the results would be good.",
+      "why": "Idiom keep one's fingers crossed = berharap keberuntungan.",
+      "opts": [
+        "hands",
+        "arms",
+        "fingers"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261214-040",
+      "level": "Menuju lancar",
+      "q": "The manager gave him a ___ of his mind.",
+      "why": "Idiom give someone a piece of one's mind = memarahi.",
+      "opts": [
+        "piece",
+        "part",
+        "slice"
+      ],
+      "a": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "r20261214-a01",
+      "level": "Dasar",
+      "title": "The New Student from Flores",
+      "body": [
+        "On Monday, a new student joins Class Five. Her name is Maria, and she comes from Flores. She sits near the window.",
+        "The teacher asks Maria to introduce herself. Maria speaks softly, but everyone listens. She tells the class about the beaches and the hills in her island.",
+        "After her story, the students ask many questions. Rani shares her snack with Maria. By the end of the day, Maria has three new friends."
+      ],
+      "gloss": {
+        "joins": "bergabung",
+        "comes from": "berasal dari",
+        "introduce": "memperkenalkan",
+        "softly": "dengan pelan",
+        "island": "pulau",
+        "shares": "berbagi",
+        "snack": "makanan ringan"
+      },
+      "qs": [
+        {
+          "q": "Where does Maria come from?",
+          "opts": [
+            "Bandung",
+            "Surabaya",
+            "Flores"
+          ],
+          "a": 2
+        },
+        {
+          "q": "What does Maria do in front of the class?",
+          "opts": [
+            "She introduces herself",
+            "She sings a song",
+            "She reads a book"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What do the students do after Maria's story?",
+          "opts": [
+            "They leave the class",
+            "They ask her many questions",
+            "They call the teacher"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "r20261214-a02",
+      "level": "Menengah",
+      "title": "Rina's Woven Bag Business",
+      "body": [
+        "Rina lives in a village in Lombok where many women weave bags from pandan leaves. Her grandmother taught her the skill when she was twelve.",
+        "Two years ago, Rina noticed that tourists who visited the village often asked about the bags, but nobody sold them online. She borrowed a phone and opened a small online shop.",
+        "In the first month, she only received three orders. She then improved her photos and wrote clear descriptions. Now she sends about sixty bags every month to customers in Jakarta and Bali, and she pays five neighbors to help her weave."
+      ],
+      "gloss": {
+        "weave": "menenun",
+        "pandan leaves": "daun pandan",
+        "skill": "keterampilan",
+        "tourists": "wisatawan",
+        "borrowed": "meminjam",
+        "orders": "pesanan",
+        "descriptions": "deskripsi",
+        "neighbors": "tetangga"
+      },
+      "qs": [
+        {
+          "q": "Who taught Rina to weave?",
+          "opts": [
+            "Her mother",
+            "A tourist",
+            "Her grandmother"
+          ],
+          "a": 2
+        },
+        {
+          "q": "Why did Rina open an online shop?",
+          "opts": [
+            "The tourists stopped coming",
+            "Nobody sold the bags online",
+            "The village asked her to"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What did Rina do after her first month with only three orders?",
+          "opts": [
+            "She lowered the price to zero",
+            "She closed the shop",
+            "She improved her photos and descriptions"
+          ],
+          "a": 2
+        }
+      ]
+    }
+  ]
+}
