@@ -1,0 +1,582 @@
+{
+  "date": "2026-12-15",
+  "bank": [
+    {
+      "id": "r20261215-001",
+      "level": "Dasar",
+      "q": "A ___ works in a shop and sells things.",
+      "why": "Shopkeeper = pemilik/penjaga toko.",
+      "opts": [
+        "shopkeeper",
+        "farmer",
+        "driver"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261215-002",
+      "level": "Dasar",
+      "q": "We drink water from a ___.",
+      "why": "Minum air dari gelas (glass).",
+      "opts": [
+        "plate",
+        "glass",
+        "spoon"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261215-003",
+      "level": "Dasar",
+      "q": "My mother ___ the floor every morning.",
+      "why": "Subjek my mother memakai sweeps (present simple).",
+      "opts": [
+        "sweep",
+        "sweeping",
+        "sweeps"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261215-004",
+      "level": "Dasar",
+      "q": "A ___ has four legs and gives wool.",
+      "why": "Domba (sheep) berkaki empat dan menghasilkan wol.",
+      "opts": [
+        "sheep",
+        "duck",
+        "hen"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261215-005",
+      "level": "Dasar",
+      "q": "The baby ___ loudly last night.",
+      "why": "Last night = lampau: cried.",
+      "opts": [
+        "cries",
+        "crying",
+        "cried"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261215-006",
+      "level": "Dasar",
+      "q": "___ many books do you have?",
+      "why": "How many = berapa banyak (untuk kata terhitung).",
+      "opts": [
+        "How",
+        "What",
+        "Who"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261215-007",
+      "level": "Dasar",
+      "q": "We are ___ a movie now.",
+      "why": "Now = sedang berlangsung: are watching.",
+      "opts": [
+        "watch",
+        "watching",
+        "watches"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261215-008",
+      "level": "Dasar",
+      "q": "Five plus twelve is ___.",
+      "why": "5 + 12 = 17 (seventeen).",
+      "opts": [
+        "sixteen",
+        "eighteen",
+        "seventeen"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261215-009",
+      "level": "Dasar",
+      "q": "A ___ has bright feathers and can repeat words.",
+      "why": "Burung beo (parrot) berbulu cerah dan bisa menirukan kata.",
+      "opts": [
+        "pigeon",
+        "parrot",
+        "sparrow"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261215-010",
+      "level": "Dasar",
+      "q": "We sleep with a ___ on the bed.",
+      "why": "Kita tidur dengan bantal (pillow).",
+      "opts": [
+        "carpet",
+        "curtain",
+        "pillow"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261215-011",
+      "level": "Menengah",
+      "q": "We ___ a birthday party for my sister last week.",
+      "why": "Last week = lampau; bentuk past dari hold adalah held.",
+      "opts": [
+        "held",
+        "hold",
+        "holding"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261215-012",
+      "level": "Menengah",
+      "q": "This jacket is ___ than the blue one.",
+      "why": "Perbandingan untuk kata panjang: more expensive + than.",
+      "opts": [
+        "expensive",
+        "more expensive",
+        "most expensive"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261215-013",
+      "level": "Menengah",
+      "q": "I have never ___ a lion.",
+      "why": "Never + present perfect memakai past participle: seen.",
+      "opts": [
+        "seen",
+        "see",
+        "saw"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261215-014",
+      "level": "Menengah",
+      "q": "When the teacher came in, the students ___ loudly.",
+      "why": "Past continuous: sedang berbicara saat guru masuk.",
+      "opts": [
+        "talked",
+        "were talking",
+        "talk"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261215-015",
+      "level": "Menengah",
+      "q": "Passengers ___ fasten their seat belts.",
+      "why": "Must = wajib (aturan).",
+      "opts": [
+        "needn't",
+        "might",
+        "must"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261215-016",
+      "level": "Menengah",
+      "q": "The film ___ at eight tonight.",
+      "why": "Jadwal memakai present simple: starts.",
+      "opts": [
+        "starts",
+        "started",
+        "is start"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261215-017",
+      "level": "Menengah",
+      "q": "This is the ___ meal I have ever eaten.",
+      "why": "Superlatif kata panjang: the most delicious.",
+      "opts": [
+        "more delicious",
+        "delicious",
+        "most delicious"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261215-018",
+      "level": "Menengah",
+      "q": "He ___ his leg last week, so he cannot walk.",
+      "why": "Last week = lampau: broke.",
+      "opts": [
+        "broke",
+        "breaks",
+        "broken"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261215-019",
+      "level": "Menengah",
+      "q": "Do you know where she ___?",
+      "why": "Pertanyaan tidak langsung tetap memakai urutan normal dan present simple: lives.",
+      "opts": [
+        "live",
+        "lives",
+        "living"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261215-020",
+      "level": "Menengah",
+      "q": "We ___ to the beach if the weather is good.",
+      "why": "First conditional: if + present, will + verb.",
+      "opts": [
+        "would go",
+        "went",
+        "will go"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261215-021",
+      "level": "Menengah atas",
+      "q": "The prizes ___ to the winners next week.",
+      "why": "Future pasif: will be + past participle.",
+      "opts": [
+        "will give",
+        "will be given",
+        "are giving"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261215-022",
+      "level": "Menengah atas",
+      "q": "Should you ___ any problems, please call me.",
+      "why": "Inversi conditional: Should you have = If you should have.",
+      "opts": [
+        "had",
+        "having",
+        "have"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261215-023",
+      "level": "Menengah atas",
+      "q": "This is the reason ___ he left early.",
+      "why": "The reason why = alasan mengapa.",
+      "opts": [
+        "why",
+        "which",
+        "what"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261215-024",
+      "level": "Menengah atas",
+      "q": "He is capable ___ handling the project alone.",
+      "why": "Capable of + verb-ing.",
+      "opts": [
+        "to",
+        "of",
+        "for"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261215-025",
+      "level": "Menengah atas",
+      "q": "The house ___ when we arrived.",
+      "why": "Past continuous pasif: was being + past participle.",
+      "opts": [
+        "was being painted",
+        "was painting",
+        "has painted"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261215-026",
+      "level": "Menengah atas",
+      "q": "I wish I ___ more careful yesterday.",
+      "why": "Wish + past perfect untuk penyesalan tentang masa lampau.",
+      "opts": [
+        "was",
+        "had been",
+        "were"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261215-027",
+      "level": "Menengah atas",
+      "q": "No matter where you ___, remember your home.",
+      "why": "No matter where + present simple untuk keadaan umum.",
+      "opts": [
+        "went",
+        "will go",
+        "go"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261215-028",
+      "level": "Menengah atas",
+      "q": "Only if you ___ hard will you succeed.",
+      "why": "Setelah Only if memakai present simple; inversi terjadi di klausa utama.",
+      "opts": [
+        "work",
+        "worked",
+        "will work"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261215-029",
+      "level": "Menengah atas",
+      "q": "He was the first person ___ the news.",
+      "why": "The first person to + verb (infinitive).",
+      "opts": [
+        "hearing",
+        "heard",
+        "to hear"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261215-030",
+      "level": "Menengah atas",
+      "q": "The medicine should ___ three times a day.",
+      "why": "Pasif setelah modal: should be + past participle.",
+      "opts": [
+        "be taken",
+        "take",
+        "taking"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261215-031",
+      "level": "Menuju lancar",
+      "q": "He was on the ___ of his seat during the match.",
+      "why": "Idiom on the edge of one's seat = sangat tegang menantikan hasil.",
+      "opts": [
+        "corner",
+        "edge",
+        "side"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261215-032",
+      "level": "Menuju lancar",
+      "q": "The two departments are working at ___ purposes.",
+      "why": "Idiom at cross purposes = salah paham satu sama lain.",
+      "opts": [
+        "mixed",
+        "opposite",
+        "cross"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261215-033",
+      "level": "Menuju lancar",
+      "q": "Her argument has a ___ in its armour.",
+      "why": "Idiom a chink in one's armour = titik lemah.",
+      "opts": [
+        "hole",
+        "chink",
+        "crack"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261215-034",
+      "level": "Menuju lancar",
+      "q": "He has been ___ the boat about the new policy.",
+      "why": "Idiom rock the boat = mengganggu kestabilan.",
+      "opts": [
+        "shaking",
+        "moving",
+        "rocking"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261215-035",
+      "level": "Menuju lancar",
+      "q": "The event went off without a ___.",
+      "why": "Idiom without a hitch = berjalan lancar tanpa masalah.",
+      "opts": [
+        "hitch",
+        "fault",
+        "break"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261215-036",
+      "level": "Menuju lancar",
+      "q": "They are all ___ the same boat.",
+      "why": "Idiom in the same boat = senasib.",
+      "opts": [
+        "on",
+        "in",
+        "at"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261215-037",
+      "level": "Menuju lancar",
+      "q": "The goalkeeper has been ___ the ball lately.",
+      "why": "Idiom drop the ball = membuat kesalahan karena lalai.",
+      "opts": [
+        "dropping",
+        "losing",
+        "missing"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261215-038",
+      "level": "Menuju lancar",
+      "q": "The company turned over a new ___ after the scandal.",
+      "why": "Idiom turn over a new leaf = memulai lembaran baru.",
+      "opts": [
+        "page",
+        "leaf",
+        "side"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261215-039",
+      "level": "Menuju lancar",
+      "q": "He has been in the ___ books since the incident.",
+      "why": "Idiom in someone's bad books = tidak disukai.",
+      "opts": [
+        "black",
+        "wrong",
+        "bad"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261215-040",
+      "level": "Menuju lancar",
+      "q": "The project is on the ___ burner for now.",
+      "why": "Idiom on the back burner = ditunda sementara.",
+      "opts": [
+        "back",
+        "slow",
+        "low"
+      ],
+      "a": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "r20261215-a01",
+      "level": "Dasar",
+      "title": "The Class Fish Tank",
+      "body": [
+        "Class Four has a new fish tank. It stands near the window, and five small goldfish swim inside.",
+        "The teacher explains how to feed the fish. Each student takes a turn. Rina has Monday, and Bayu has Tuesday. They must not give too much food.",
+        "When the school holiday comes, someone must take the fish home. Rina raises her hand. She puts the tank in her living room and sends a photo to the class group."
+      ],
+      "gloss": {
+        "tank": "akuarium",
+        "goldfish": "ikan mas koki",
+        "feed": "memberi makan",
+        "takes a turn": "bergiliran",
+        "raises": "mengangkat",
+        "living room": "ruang tamu"
+      },
+      "qs": [
+        {
+          "q": "What does Class Four get?",
+          "opts": [
+            "A new blackboard",
+            "A pet rabbit",
+            "A fish tank"
+          ],
+          "a": 2
+        },
+        {
+          "q": "What is Rina's job on Mondays?",
+          "opts": [
+            "She feeds the fish",
+            "She cleans the window",
+            "She waters the plants"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Where do the fish go during the holiday?",
+          "opts": [
+            "To the teacher's office",
+            "To Rina's house",
+            "To the market"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "r20261215-a02",
+      "level": "Menengah",
+      "title": "The Village Tailor's Apprentice",
+      "body": [
+        "Pak Yusuf has been a tailor in Solo for thirty years. His small shop is busy before every holiday, when people order new clothes.",
+        "Three years ago, a quiet boy named Dimas came to the shop. He had left school early and could not find work. He asked Pak Yusuf to teach him. At first, Pak Yusuf only let him sweep the floor and arrange the buttons.",
+        "Dimas watched carefully every day and practiced on old cloth at night. After six months, he could sew a simple shirt. Today, Dimas runs his own small shop two streets away, and he sends his younger sister to school with the money he earns."
+      ],
+      "gloss": {
+        "tailor": "penjahit",
+        "apprentice": "murid magang",
+        "order": "memesan",
+        "arrange": "menata",
+        "cloth": "kain",
+        "sew": "menjahit",
+        "earns": "menghasilkan"
+      },
+      "qs": [
+        {
+          "q": "What is Pak Yusuf's job?",
+          "opts": [
+            "He is a teacher",
+            "He is a cloth seller",
+            "He is a tailor"
+          ],
+          "a": 2
+        },
+        {
+          "q": "Why did Dimas come to the shop?",
+          "opts": [
+            "He wanted to buy a shirt",
+            "He wanted to learn a skill",
+            "He was sent by his school"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What does Dimas do now?",
+          "opts": [
+            "He works for Pak Yusuf",
+            "He moved to another city",
+            "He runs his own small shop"
+          ],
+          "a": 2
+        }
+      ]
+    }
+  ]
+}
