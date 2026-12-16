@@ -1,0 +1,582 @@
+{
+  "date": "2026-12-16",
+  "bank": [
+    {
+      "id": "r20261216-001",
+      "level": "Dasar",
+      "q": "A ___ builds houses.",
+      "why": "Builder = tukang bangunan; painter = pelukis/tukang cat.",
+      "opts": [
+        "builder",
+        "painter",
+        "driver"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261216-002",
+      "level": "Dasar",
+      "q": "We eat rice with a ___.",
+      "why": "Makan nasi dari piring (plate).",
+      "opts": [
+        "glass",
+        "plate",
+        "cup"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261216-003",
+      "level": "Dasar",
+      "q": "The opposite of 'buy' is ___.",
+      "why": "Lawan kata buy (membeli) adalah sell (menjual).",
+      "opts": [
+        "give",
+        "keep",
+        "sell"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261216-004",
+      "level": "Dasar",
+      "q": "My sister ___ the piano every Sunday.",
+      "why": "Subjek my sister memakai plays (present simple).",
+      "opts": [
+        "plays",
+        "play",
+        "playing"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261216-005",
+      "level": "Dasar",
+      "q": "A ___ is a bird that cannot fly and lives in cold places.",
+      "why": "Penguin tidak bisa terbang dan hidup di daerah dingin.",
+      "opts": [
+        "parrot",
+        "eagle",
+        "penguin"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261216-006",
+      "level": "Dasar",
+      "q": "I ___ to bed at nine o'clock.",
+      "why": "Subjek I memakai bentuk dasar: go.",
+      "opts": [
+        "go",
+        "goes",
+        "going"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261216-007",
+      "level": "Dasar",
+      "q": "___ is your father? - He is in the office.",
+      "why": "Jawaban berupa tempat, jadi tanyanya Where.",
+      "opts": [
+        "When",
+        "Where",
+        "Who"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261216-008",
+      "level": "Dasar",
+      "q": "The students are ___ English now.",
+      "why": "Now = sedang berlangsung: are studying.",
+      "opts": [
+        "study",
+        "studies",
+        "studying"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261216-009",
+      "level": "Dasar",
+      "q": "Six plus seven is ___.",
+      "why": "6 + 7 = 13 (thirteen).",
+      "opts": [
+        "twelve",
+        "thirteen",
+        "fourteen"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261216-010",
+      "level": "Dasar",
+      "q": "We keep our books on a ___.",
+      "why": "Buku disimpan di rak (shelf).",
+      "opts": [
+        "floor",
+        "roof",
+        "shelf"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261216-011",
+      "level": "Menengah",
+      "q": "We ___ a great time at the beach last week.",
+      "why": "Last week = lampau: had.",
+      "opts": [
+        "had",
+        "have",
+        "having"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261216-012",
+      "level": "Menengah",
+      "q": "This street is ___ than the main road.",
+      "why": "Perbandingan dua jalan: quieter + than.",
+      "opts": [
+        "quiet",
+        "quieter",
+        "quietest"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261216-013",
+      "level": "Menengah",
+      "q": "The bus ___ when we reached the stop.",
+      "why": "Past perfect: bus sudah pergi sebelum kami sampai.",
+      "opts": [
+        "had left",
+        "has left",
+        "leaves"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261216-014",
+      "level": "Menengah",
+      "q": "The teacher asked us ___ quietly.",
+      "why": "Ask someone to + verb dasar (infinitive).",
+      "opts": [
+        "work",
+        "to work",
+        "working"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261216-015",
+      "level": "Menengah",
+      "q": "There are ___ students in the hall than yesterday.",
+      "why": "Students terhitung, jadi pakai fewer.",
+      "opts": [
+        "less",
+        "few",
+        "fewer"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261216-016",
+      "level": "Menengah",
+      "q": "This is the ___ book in the library.",
+      "why": "Superlatif: the thickest.",
+      "opts": [
+        "thickest",
+        "thicker",
+        "thick"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261216-017",
+      "level": "Menengah",
+      "q": "If you ___ me, I will help you.",
+      "why": "First conditional: if + present simple.",
+      "opts": [
+        "asked",
+        "will ask",
+        "ask"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261216-018",
+      "level": "Menengah",
+      "q": "Do you know ___ he will arrive?",
+      "why": "Menanyakan waktu: when he will arrive.",
+      "opts": [
+        "when",
+        "that",
+        "what"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261216-019",
+      "level": "Menengah",
+      "q": "She ___ the door and went out.",
+      "why": "Kejadian lampau berurutan: opened.",
+      "opts": [
+        "opens",
+        "opened",
+        "opening"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261216-020",
+      "level": "Menengah",
+      "q": "He speaks English ___ than his teacher.",
+      "why": "Perbandingan kata keterangan: more clearly + than.",
+      "opts": [
+        "clear",
+        "most clearly",
+        "more clearly"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261216-021",
+      "level": "Menengah atas",
+      "q": "The letters ___ by the secretary yesterday.",
+      "why": "Pasif lampau: were + past participle (typed).",
+      "opts": [
+        "typed",
+        "were typed",
+        "are typing"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261216-022",
+      "level": "Menengah atas",
+      "q": "If she ___ the invitation, she would have come.",
+      "why": "Third conditional: if + past perfect, would have + participle.",
+      "opts": [
+        "received",
+        "receives",
+        "had received"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261216-023",
+      "level": "Menengah atas",
+      "q": "I don't mind ___ the dishes tonight.",
+      "why": "Mind diikuti verb-ing.",
+      "opts": [
+        "washing",
+        "wash",
+        "to wash"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261216-024",
+      "level": "Menengah atas",
+      "q": "The thief ___ entering the house by a neighbor.",
+      "why": "Pasif: was seen + verb-ing.",
+      "opts": [
+        "saw",
+        "was seen",
+        "is seeing"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261216-025",
+      "level": "Menengah atas",
+      "q": "It is high time we ___ for the airport.",
+      "why": "It is high time + past simple (sudah waktunya).",
+      "opts": [
+        "left",
+        "leave",
+        "will leave"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261216-026",
+      "level": "Menengah atas",
+      "q": "Were it not for your help, I ___ finished on time.",
+      "why": "Inversi conditional 3: Were it not for = If it had not been for.",
+      "opts": [
+        "will not have",
+        "would not have",
+        "did not"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261216-027",
+      "level": "Menengah atas",
+      "q": "Such ___ his anger that he could not speak.",
+      "why": "Pola Such was his anger that ... (inversi dengan such).",
+      "opts": [
+        "is",
+        "were",
+        "was"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261216-028",
+      "level": "Menengah atas",
+      "q": "She speaks English as though she ___ in London.",
+      "why": "As though + past perfect untuk keadaan lampau yang tidak nyata.",
+      "opts": [
+        "had lived",
+        "lives",
+        "live"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261216-029",
+      "level": "Menengah atas",
+      "q": "The more careful you are, ___ mistakes you will make.",
+      "why": "Pola the more ... the fewer (untuk kata terhitung).",
+      "opts": [
+        "fewer",
+        "the less",
+        "the fewer"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261216-030",
+      "level": "Menengah atas",
+      "q": "Provided that the weather ___ fine, the event will go on.",
+      "why": "Provided that + present simple untuk syarat.",
+      "opts": [
+        "is",
+        "will be",
+        "was"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261216-031",
+      "level": "Menuju lancar",
+      "q": "He has been keeping a ___ profile since the scandal.",
+      "why": "Idiom keep a low profile = tidak menarik perhatian.",
+      "opts": [
+        "small",
+        "low",
+        "quiet"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261216-032",
+      "level": "Menuju lancar",
+      "q": "The company has been in the ___ for two years.",
+      "why": "In the red = merugi; in the black = untung.",
+      "opts": [
+        "black",
+        "blue",
+        "red"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261216-033",
+      "level": "Menuju lancar",
+      "q": "She has a ___ memory; she remembers everything.",
+      "why": "A photographic memory = daya ingat sangat tajam.",
+      "opts": [
+        "picture",
+        "photographic",
+        "visual"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261216-034",
+      "level": "Menuju lancar",
+      "q": "They decided to throw in the ___ and stop the project.",
+      "why": "Idiom throw in the towel = menyerah.",
+      "opts": [
+        "cloth",
+        "sponge",
+        "towel"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261216-035",
+      "level": "Menuju lancar",
+      "q": "He has been barking up the wrong ___ about the cause.",
+      "why": "Idiom bark up the wrong tree = salah sasaran/menuduh.",
+      "opts": [
+        "tree",
+        "wall",
+        "road"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261216-036",
+      "level": "Menuju lancar",
+      "q": "She has been walking on ___ since the mistake.",
+      "why": "Idiom walk on eggshells = sangat hati-hati agar tidak menyinggung.",
+      "opts": [
+        "glass",
+        "eggshells",
+        "ice"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261216-037",
+      "level": "Menuju lancar",
+      "q": "They are ___ at the hip these days.",
+      "why": "Idiom joined at the hip = selalu bersama.",
+      "opts": [
+        "joined",
+        "tied",
+        "linked"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261216-038",
+      "level": "Menuju lancar",
+      "q": "The proposal was shot ___ at the meeting.",
+      "why": "Shoot down = menolak mentah-mentah.",
+      "opts": [
+        "off",
+        "down",
+        "out"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261216-039",
+      "level": "Menuju lancar",
+      "q": "She has a ___ of her own to hoe.",
+      "why": "Idiom a row to hoe = tugas berat yang harus dijalani.",
+      "opts": [
+        "line",
+        "field",
+        "row"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261216-040",
+      "level": "Menuju lancar",
+      "q": "The manager's remark was the writing on the ___.",
+      "why": "Idiom the writing on the wall = tanda-tanda kehancuran yang jelas.",
+      "opts": [
+        "wall",
+        "board",
+        "paper"
+      ],
+      "a": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "r20261216-a01",
+      "level": "Dasar",
+      "title": "The School Bus Is Late",
+      "body": [
+        "On Monday morning, the school bus is late. Twenty students wait under a big tree near the gate. Some of them sit on their bags.",
+        "At last, the bus arrives. The driver, Pak Anto, says sorry. One of the tires is flat, so he had to change it.",
+        "The students reach school twenty minutes late. Their teacher, Miss Yuni, understands. She smiles and starts the lesson with a short story about a slow turtle."
+      ],
+      "gloss": {
+        "late": "terlambat",
+        "wait": "menunggu",
+        "gate": "gerbang",
+        "tire": "ban",
+        "flat": "kempes",
+        "understands": "memahami",
+        "slow": "lambat"
+      },
+      "qs": [
+        {
+          "q": "Why is the bus late?",
+          "opts": [
+            "The driver is sick",
+            "The road is closed",
+            "One of the tires is flat"
+          ],
+          "a": 2
+        },
+        {
+          "q": "Where do the students wait?",
+          "opts": [
+            "Under a big tree near the gate",
+            "Inside the classroom",
+            "At the bus station"
+          ],
+          "a": 0
+        },
+        {
+          "q": "How does the teacher react when they arrive?",
+          "opts": [
+            "She sends them home",
+            "She understands and starts the lesson",
+            "She is angry and leaves"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "r20261216-a02",
+      "level": "Menengah",
+      "title": "The Bee Farm on the Hill",
+      "body": [
+        "Pak Ardi lives in a village in the Malang highlands. Five years ago, he started keeping bees on the hill behind his house with only two hives.",
+        "He did not know much at first. He watched videos on the internet and joined a group of beekeepers online. When the first harvest came, he only got three bottles of honey.",
+        "Today, Pak Ardi has forty hives and sells his honey to shops in the city. He also teaches his neighbors how to start, and six families in the village now have their own hives."
+      ],
+      "gloss": {
+        "highlands": "dataran tinggi",
+        "hives": "sarang lebah",
+        "harvest": "panen",
+        "honey": "madu",
+        "neighbors": "tetangga",
+        "beekeepers": "peternak lebah"
+      },
+      "qs": [
+        {
+          "q": "Where does Pak Ardi keep his bees?",
+          "opts": [
+            "In the city",
+            "Inside his kitchen",
+            "On the hill behind his house"
+          ],
+          "a": 2
+        },
+        {
+          "q": "How did he learn about keeping bees?",
+          "opts": [
+            "From a university course",
+            "From videos on the internet",
+            "From a book in the library"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What else does Pak Ardi do besides selling honey?",
+          "opts": [
+            "He sells beehives",
+            "He works in a shop",
+            "He teaches his neighbors"
+          ],
+          "a": 2
+        }
+      ]
+    }
+  ]
+}
