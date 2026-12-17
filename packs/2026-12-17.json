@@ -1,0 +1,583 @@
+{
+  "date": "2026-12-17",
+  "bank": [
+    {
+      "id": "r20261217-001",
+      "level": "Dasar",
+      "q": "A ___ drives a taxi.",
+      "why": "Driver = sopir; pilot = penerbang, sailor = pelaut.",
+      "opts": [
+        "driver",
+        "pilot",
+        "sailor"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261217-002",
+      "level": "Dasar",
+      "q": "We keep water in a ___.",
+      "why": "Air disimpan di botol (bottle).",
+      "opts": [
+        "plate",
+        "bottle",
+        "book"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261217-003",
+      "level": "Dasar",
+      "q": "The opposite of 'always' is ___.",
+      "why": "Lawan kata always (selalu) adalah never (tidak pernah).",
+      "opts": [
+        "often",
+        "sometimes",
+        "never"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261217-004",
+      "level": "Dasar",
+      "q": "My grandmother ___ a story every night.",
+      "why": "Subjek my grandmother memakai tells (present simple).",
+      "opts": [
+        "tells",
+        "tell",
+        "telling"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261217-005",
+      "level": "Dasar",
+      "q": "A ___ has wings and makes honey.",
+      "why": "Lebah (bee) bersayap dan menghasilkan madu.",
+      "opts": [
+        "ant",
+        "fly",
+        "bee"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261217-006",
+      "level": "Dasar",
+      "q": "We ___ our classroom every Friday.",
+      "why": "Subjek we memakai bentuk dasar: clean.",
+      "opts": [
+        "clean",
+        "cleans",
+        "cleaning"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261217-007",
+      "level": "Dasar",
+      "q": "___ do you go to school? - By bicycle.",
+      "why": "Jawaban berupa cara (by bicycle), jadi tanyanya How.",
+      "opts": [
+        "What",
+        "How",
+        "Who"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261217-008",
+      "level": "Dasar",
+      "q": "The boy is ___ his shoes.",
+      "why": "Setelah is, kata kerja memakai bentuk -ing: tying.",
+      "opts": [
+        "tie",
+        "ties",
+        "tying"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261217-009",
+      "level": "Dasar",
+      "q": "Fifty plus fifty is ___.",
+      "why": "50 + 50 = 100 (one hundred).",
+      "opts": [
+        "ninety",
+        "one hundred",
+        "ten hundred"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261217-010",
+      "level": "Dasar",
+      "q": "We write on the blackboard with ___.",
+      "why": "Papan tulis ditulisi dengan kapur (chalk).",
+      "opts": [
+        "pen",
+        "eraser",
+        "chalk"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261217-011",
+      "level": "Menengah",
+      "q": "We ___ our project last Friday.",
+      "why": "Last Friday = lampau: finished.",
+      "opts": [
+        "finished",
+        "finish",
+        "finishing"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261217-012",
+      "level": "Menengah",
+      "q": "This bag is ___ than my old one.",
+      "why": "Perbandingan dua tas: lighter + than.",
+      "opts": [
+        "light",
+        "lighter",
+        "lightest"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261217-013",
+      "level": "Menengah",
+      "q": "She ___ her homework before dinner.",
+      "why": "Past perfect: PR selesai lebih dulu sebelum makan malam.",
+      "opts": [
+        "had finished",
+        "has finished",
+        "finishes"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261217-014",
+      "level": "Menengah",
+      "q": "He enjoys ___ football on Sundays.",
+      "why": "Enjoy diikuti verb-ing.",
+      "opts": [
+        "play",
+        "playing",
+        "to play"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261217-015",
+      "level": "Menengah",
+      "q": "How ___ flour do we need for the cake?",
+      "why": "Flour tak terhitung, jadi pakai much.",
+      "opts": [
+        "many",
+        "few",
+        "much"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261217-016",
+      "level": "Menengah",
+      "q": "This is the ___ hotel in the city.",
+      "why": "Superlatif kata panjang: the most expensive.",
+      "opts": [
+        "most expensive",
+        "more expensive",
+        "expensive"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261217-017",
+      "level": "Menengah",
+      "q": "We ___ the match if we practice more.",
+      "why": "First conditional: if + present, will + verb.",
+      "opts": [
+        "would win",
+        "won",
+        "will win"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261217-018",
+      "level": "Menengah",
+      "q": "The house ___ in 1990.",
+      "why": "Pasif lampau: was + past participle.",
+      "opts": [
+        "was built",
+        "built",
+        "is building"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261217-019",
+      "level": "Menengah",
+      "q": "There ___ a few books on the table.",
+      "why": "A few books = jamak, jadi memakai are.",
+      "opts": [
+        "is",
+        "are",
+        "be"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261217-020",
+      "level": "Menengah",
+      "q": "The students ___ when the teacher entered.",
+      "why": "Kejadian lampau: stood up.",
+      "opts": [
+        "stand up",
+        "standing up",
+        "stood up"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261217-021",
+      "level": "Menengah atas",
+      "q": "The window ___ by the boys yesterday.",
+      "why": "Pasif lampau: was + past participle (broken).",
+      "opts": [
+        "broke",
+        "was broken",
+        "is breaking"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261217-022",
+      "level": "Menengah atas",
+      "q": "If she had taken the job, she ___ in Jakarta now.",
+      "why": "Mixed conditional: if + past perfect, would + verb (keadaan sekarang).",
+      "opts": [
+        "would have lived",
+        "lives",
+        "would be living"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261217-023",
+      "level": "Menengah atas",
+      "q": "She is too proud ___ apologize.",
+      "why": "Too + adjective + to + verb.",
+      "opts": [
+        "to",
+        "for",
+        "that"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261217-024",
+      "level": "Menengah atas",
+      "q": "___ from the top, the valley looks beautiful.",
+      "why": "Participle pasif: Seen from the top = kalau dilihat dari atas.",
+      "opts": [
+        "Seeing",
+        "Seen",
+        "See"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261217-025",
+      "level": "Menengah atas",
+      "q": "By the time you arrive, the film ___ .",
+      "why": "Future perfect: will have + past participle.",
+      "opts": [
+        "will have started",
+        "will start",
+        "has started"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261217-026",
+      "level": "Menengah atas",
+      "q": "Never ___ I seen such a storm.",
+      "why": "Inversi setelah Never di awal kalimat: Never have I seen.",
+      "opts": [
+        "did",
+        "have",
+        "had"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261217-027",
+      "level": "Menengah atas",
+      "q": "We object to ___ treated like children.",
+      "why": "Object to diikuti verb-ing; bentuk pasifnya being + past participle.",
+      "opts": [
+        "be",
+        "been",
+        "being"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261217-028",
+      "level": "Menengah atas",
+      "q": "The concert, ___ lasted three hours, was amazing.",
+      "why": "Klausa relatif non-defining untuk benda memakai which.",
+      "opts": [
+        "which",
+        "that",
+        "who"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261217-029",
+      "level": "Menengah atas",
+      "q": "Were she ___ the offer, she would be rich now.",
+      "why": "Were she to accept = If she accepted (inversi conditional 2).",
+      "opts": [
+        "accept",
+        "accepted",
+        "to accept"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261217-030",
+      "level": "Menengah atas",
+      "q": "No matter how ___ the task is, she never gives up.",
+      "why": "Setelah how diperlukan kata sifat: difficult.",
+      "opts": [
+        "difficult",
+        "difficulty",
+        "difficultly"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261217-031",
+      "level": "Menuju lancar",
+      "q": "The team won by the ___ of their teeth.",
+      "why": "Idiom by the skin of one's teeth = nyaris gagal.",
+      "opts": [
+        "hair",
+        "skin",
+        "bone"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261217-032",
+      "level": "Menuju lancar",
+      "q": "He has been playing second ___ to his brother for years.",
+      "why": "Idiom play second fiddle = berperan sebagai nomor dua.",
+      "opts": [
+        "violin",
+        "guitar",
+        "fiddle"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261217-033",
+      "level": "Menuju lancar",
+      "q": "The plan is still hanging in the ___.",
+      "why": "Idiom in the balance = belum pasti.",
+      "opts": [
+        "air",
+        "balance",
+        "scale"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261217-034",
+      "level": "Menuju lancar",
+      "q": "He was a ___ in shining armour for the whole village.",
+      "why": "Idiom knight in shining armour = penyelamat.",
+      "opts": [
+        "prince",
+        "soldier",
+        "knight"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261217-035",
+      "level": "Menuju lancar",
+      "q": "The two companies are ___ horns over the contract.",
+      "why": "Idiom lock horns = berdebat sengit.",
+      "opts": [
+        "locking",
+        "hitting",
+        "joining"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261217-036",
+      "level": "Menuju lancar",
+      "q": "She has been ___ the waters about the merger.",
+      "why": "Idiom test the waters = menjajaki keadaan dulu.",
+      "opts": [
+        "trying",
+        "testing",
+        "checking"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261217-037",
+      "level": "Menuju lancar",
+      "q": "The manager's decision was a ___ in the face for the team.",
+      "why": "Idiom a slap in the face = penghinaan/kejutan tidak menyenangkan.",
+      "opts": [
+        "slap",
+        "punch",
+        "hit"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261217-038",
+      "level": "Menuju lancar",
+      "q": "The deal is ___ in stone now.",
+      "why": "Idiom set in stone = sudah tidak bisa diubah.",
+      "opts": [
+        "hard",
+        "set",
+        "fixed"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261217-039",
+      "level": "Menuju lancar",
+      "q": "He decided to cut to the ___ and ask directly.",
+      "why": "Idiom cut to the chase = langsung ke inti masalah.",
+      "opts": [
+        "point",
+        "end",
+        "chase"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261217-040",
+      "level": "Menuju lancar",
+      "q": "The project has been put on ___ for months.",
+      "why": "Idiom put on ice = ditunda.",
+      "opts": [
+        "ice",
+        "hold",
+        "pause"
+      ],
+      "a": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "r20261217-a01",
+      "level": "Dasar",
+      "title": "The Kite That Flew Away",
+      "body": [
+        "On Sunday afternoon, Rio flies his kite in the field near his house. His father helps him hold the string. The kite is green and yellow.",
+        "Suddenly the wind becomes strong. The string breaks, and the kite flies away over the trees. Rio is sad. He and his father walk to look for it.",
+        "After twenty minutes, they see the kite in a neighbor's mango tree. The neighbor, Pak Soni, brings a long bamboo pole and helps them take it down. Rio smiles again."
+      ],
+      "gloss": {
+        "kite": "layang-layang",
+        "field": "lapangan",
+        "string": "benang",
+        "breaks": "putus",
+        "pole": "tongkat/galah",
+        "neighbor": "tetangga"
+      },
+      "qs": [
+        {
+          "q": "Where does Rio fly his kite?",
+          "opts": [
+            "At the beach",
+            "In the school yard",
+            "In the field near his house"
+          ],
+          "a": 2
+        },
+        {
+          "q": "What happens to the kite?",
+          "opts": [
+            "The string breaks and it flies away",
+            "It falls into the river",
+            "A dog takes it"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Where do they find the kite?",
+          "opts": [
+            "On the roof of the house",
+            "In a neighbor's mango tree",
+            "Inside the field"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "r20261217-a02",
+      "level": "Menengah",
+      "title": "The School's First Robotics Club",
+      "body": [
+        "Last year, SMA 5 in Semarang started its first robotics club. Twelve students joined, and a physics teacher, Mr. Adi, agreed to guide them.",
+        "The school did not have much money, so the students built their first robot from cheap parts and old toys. They wanted to make a small robot that could follow a black line. The first three versions did not work.",
+        "After four months, their robot finished the track without falling. They took it to a regional contest and won second place. This year, more than forty junior students want to join the club."
+      ],
+      "gloss": {
+        "robotics": "robotika",
+        "joined": "bergabung",
+        "guide": "membimbing",
+        "cheap": "murah",
+        "parts": "komponen",
+        "track": "lintasan",
+        "contest": "lomba",
+        "junior": "tingkat awal"
+      },
+      "qs": [
+        {
+          "q": "When was the robotics club started?",
+          "opts": [
+            "Five years ago",
+            "Last month",
+            "Last year"
+          ],
+          "a": 2
+        },
+        {
+          "q": "What did the students build?",
+          "opts": [
+            "A robot that could speak",
+            "A robot that could follow a black line",
+            "A small electric car"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What was the result at the regional contest?",
+          "opts": [
+            "They won first place",
+            "They did not join",
+            "They won second place"
+          ],
+          "a": 2
+        }
+      ]
+    }
+  ]
+}
