@@ -1,0 +1,583 @@
+{
+  "date": "2026-12-18",
+  "bank": [
+    {
+      "id": "r20261218-001",
+      "level": "Dasar",
+      "q": "A ___ works in a bank and counts money.",
+      "why": "Cashier = kasir, bekerja menghitung uang.",
+      "opts": [
+        "cashier",
+        "farmer",
+        "driver"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261218-002",
+      "level": "Dasar",
+      "q": "We drink milk from a ___.",
+      "why": "Minum susu dari cangkir (cup).",
+      "opts": [
+        "plate",
+        "cup",
+        "bowl"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261218-003",
+      "level": "Dasar",
+      "q": "The opposite of 'up' is ___.",
+      "why": "Lawan kata up (naik) adalah down (turun).",
+      "opts": [
+        "left",
+        "right",
+        "down"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261218-004",
+      "level": "Dasar",
+      "q": "My uncle ___ two cars.",
+      "why": "Subjek my uncle (orang ketiga tunggal) memakai has.",
+      "opts": [
+        "has",
+        "have",
+        "having"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261218-005",
+      "level": "Dasar",
+      "q": "A ___ has sharp teeth and lives in the sea.",
+      "why": "Hiu (shark) bergigi tajam dan hidup di laut.",
+      "opts": [
+        "sheep",
+        "cat",
+        "shark"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261218-006",
+      "level": "Dasar",
+      "q": "The students ___ a test every month.",
+      "why": "Subjek jamak memakai bentuk dasar: take.",
+      "opts": [
+        "take",
+        "takes",
+        "taking"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261218-007",
+      "level": "Dasar",
+      "q": "___ bag is this? - It is Rina's.",
+      "why": "Menanyakan pemilik: Whose.",
+      "opts": [
+        "Who",
+        "Whose",
+        "Which"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261218-008",
+      "level": "Dasar",
+      "q": "The cat is ___ the tree.",
+      "why": "Setelah is, kata kerja memakai bentuk -ing: climbing.",
+      "opts": [
+        "climb",
+        "climbs",
+        "climbing"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261218-009",
+      "level": "Dasar",
+      "q": "Thirty plus five is ___.",
+      "why": "30 + 5 = 35 (thirty-five).",
+      "opts": [
+        "twenty-five",
+        "thirty-five",
+        "forty"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261218-010",
+      "level": "Dasar",
+      "q": "We wash our clothes in a ___.",
+      "why": "Mencuci pakaian dengan mesin cuci (washing machine).",
+      "opts": [
+        "fridge",
+        "oven",
+        "washing machine"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261218-011",
+      "level": "Menengah",
+      "q": "Her room is the ___ in the house.",
+      "why": "Superlatif: the tidiest.",
+      "opts": [
+        "tidiest",
+        "tidier",
+        "tidy"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261218-012",
+      "level": "Menengah",
+      "q": "She has been waiting ___ half an hour.",
+      "why": "For + durasi (half an hour).",
+      "opts": [
+        "since",
+        "for",
+        "during"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261218-013",
+      "level": "Menengah",
+      "q": "The letter ___ yesterday morning.",
+      "why": "Yesterday = lampau: arrived.",
+      "opts": [
+        "arrived",
+        "arrives",
+        "arriving"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261218-014",
+      "level": "Menengah",
+      "q": "She is interested in ___ Japanese.",
+      "why": "Interested in diikuti verb-ing.",
+      "opts": [
+        "learn",
+        "learning",
+        "to learn"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261218-015",
+      "level": "Menengah",
+      "q": "There aren't ___ chairs in the room.",
+      "why": "Enough = cukup; dipakai setelah not untuk menyatakan kurang.",
+      "opts": [
+        "plenty",
+        "much",
+        "enough"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261218-016",
+      "level": "Menengah",
+      "q": "Can you tell me ___ platform the train leaves from?",
+      "why": "Which platform = peron yang mana (pilihan terbatas).",
+      "opts": [
+        "which",
+        "what",
+        "who"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261218-017",
+      "level": "Menengah",
+      "q": "If I ___ more money, I would buy a car.",
+      "why": "Second conditional: if + past simple, would + verb.",
+      "opts": [
+        "have",
+        "will have",
+        "had"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261218-018",
+      "level": "Menengah",
+      "q": "She was ___ the table when the guests arrived.",
+      "why": "Past continuous: sedang menata meja.",
+      "opts": [
+        "setting",
+        "set",
+        "sets"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261218-019",
+      "level": "Menengah",
+      "q": "He speaks English very ___.",
+      "why": "Setelah kata kerja speaks diperlukan kata keterangan: well.",
+      "opts": [
+        "good",
+        "well",
+        "nice"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261218-020",
+      "level": "Menengah",
+      "q": "This is the same bag ___ I lost last week.",
+      "why": "The same + noun + that (klausa relatif untuk benda).",
+      "opts": [
+        "who",
+        "what",
+        "that"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261218-021",
+      "level": "Menengah atas",
+      "q": "The money ___ from the safe last night.",
+      "why": "Pasif lampau: was + past participle (stolen).",
+      "opts": [
+        "stole",
+        "was stolen",
+        "is stealing"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261218-022",
+      "level": "Menengah atas",
+      "q": "If you had told me, I ___ you.",
+      "why": "Third conditional: if + past perfect, would have + participle.",
+      "opts": [
+        "would help",
+        "helped",
+        "would have helped"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261218-023",
+      "level": "Menengah atas",
+      "q": "___ it was raining, the ceremony continued.",
+      "why": "Although diikuti klausa (subject + verb); despite diikuti noun.",
+      "opts": [
+        "Although",
+        "Despite",
+        "Because"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261218-024",
+      "level": "Menengah atas",
+      "q": "By 2030, the city ___ a new airport.",
+      "why": "Future perfect: will have + past participle (selesai sebelum 2030).",
+      "opts": [
+        "will build",
+        "will have built",
+        "has built"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261218-025",
+      "level": "Menengah atas",
+      "q": "Not only did she finish first, ___ she also broke the record.",
+      "why": "Pasangan tetap not only ... but also.",
+      "opts": [
+        "but",
+        "and",
+        "so"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261218-026",
+      "level": "Menengah atas",
+      "q": "He got his car ___ last week.",
+      "why": "Get something done: got + object + past participle.",
+      "opts": [
+        "repair",
+        "repaired",
+        "repairing"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261218-027",
+      "level": "Menengah atas",
+      "q": "Never before ___ such a sight.",
+      "why": "Inversi setelah Never before di awal kalimat.",
+      "opts": [
+        "they had seen",
+        "they saw",
+        "had they seen"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261218-028",
+      "level": "Menengah atas",
+      "q": "I wish he ___ so loudly last night.",
+      "why": "Wish + past perfect untuk penyesalan tentang masa lampau.",
+      "opts": [
+        "hadn't spoken",
+        "didn't speak",
+        "doesn't speak"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261218-029",
+      "level": "Menengah atas",
+      "q": "We are considering ___ the house.",
+      "why": "Consider diikuti verb-ing.",
+      "opts": [
+        "to sell",
+        "sell",
+        "selling"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261218-030",
+      "level": "Menengah atas",
+      "q": "Unless she ___, we will go without her.",
+      "why": "Setelah unless untuk masa depan memakai present simple.",
+      "opts": [
+        "comes",
+        "will come",
+        "came"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261218-031",
+      "level": "Menuju lancar",
+      "q": "The company is trying to move the ___ on sales.",
+      "why": "Idiom move the needle = membuat perubahan yang berarti.",
+      "opts": [
+        "bar",
+        "needle",
+        "line"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261218-032",
+      "level": "Menuju lancar",
+      "q": "He has been running a tight ___ since he became manager.",
+      "why": "Idiom run a tight ship = mengelola dengan disiplin ketat.",
+      "opts": [
+        "boat",
+        "team",
+        "ship"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261218-033",
+      "level": "Menuju lancar",
+      "q": "The plan fell flat on its ___.",
+      "why": "Idiom fall flat on its face = gagal total.",
+      "opts": [
+        "back",
+        "face",
+        "side"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261218-034",
+      "level": "Menuju lancar",
+      "q": "They decided to split the ___ and settle the price.",
+      "why": "Idiom split the difference = mengambil jalan tengah.",
+      "opts": [
+        "cost",
+        "amount",
+        "difference"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261218-035",
+      "level": "Menuju lancar",
+      "q": "He was on the ___ of a dilemma.",
+      "why": "Idiom on the horns of a dilemma = harus memilih dua hal sama sulit.",
+      "opts": [
+        "horns",
+        "edges",
+        "points"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261218-036",
+      "level": "Menuju lancar",
+      "q": "The team won the match ___ the odds.",
+      "why": "Idiom against the odds = meski peluang kecil.",
+      "opts": [
+        "over",
+        "against",
+        "beyond"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261218-037",
+      "level": "Menuju lancar",
+      "q": "The offer is still ___ the table.",
+      "why": "Idiom on the table = masih tersedia untuk dipertimbangkan.",
+      "opts": [
+        "on",
+        "in",
+        "at"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261218-038",
+      "level": "Menuju lancar",
+      "q": "She passed the ___ to her assistant.",
+      "why": "Idiom pass the buck = melempar tanggung jawab.",
+      "opts": [
+        "job",
+        "buck",
+        "task"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261218-039",
+      "level": "Menuju lancar",
+      "q": "He has been cooling his ___ in the waiting room for an hour.",
+      "why": "Idiom cool one's heels = menunggu lama.",
+      "opts": [
+        "feet",
+        "hands",
+        "heels"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261218-040",
+      "level": "Menuju lancar",
+      "q": "A new policy is ___ the pipeline.",
+      "why": "Idiom in the pipeline = sedang disiapkan.",
+      "opts": [
+        "in",
+        "on",
+        "at"
+      ],
+      "a": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "r20261218-a01",
+      "level": "Dasar",
+      "title": "The Lost Library Book",
+      "body": [
+        "Sari borrows a library book about dolphins. She reads it every night before bed. The pictures are beautiful.",
+        "A week later, Sari cannot find the book. She looks under her bed and inside her bag, but it is not there. She is worried about the librarian.",
+        "Then her little brother comes into the room. He is holding the book. He took it to look at the dolphins. Sari returns it the next day, and the librarian only smiles."
+      ],
+      "gloss": {
+        "borrows": "meminjam",
+        "library": "perpustakaan",
+        "dolphins": "lumba-lumba",
+        "worried": "khawatir",
+        "librarian": "pustakawan",
+        "returns": "mengembalikan"
+      },
+      "qs": [
+        {
+          "q": "What is the book about?",
+          "opts": [
+            "Tigers",
+            "Cooking",
+            "Dolphins"
+          ],
+          "a": 2
+        },
+        {
+          "q": "Where does Sari look for the book?",
+          "opts": [
+            "Under her bed and inside her bag",
+            "In the kitchen and the garden",
+            "At school and in the car"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Who had the book?",
+          "opts": [
+            "The librarian",
+            "Her little brother",
+            "Her mother"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "r20261218-a02",
+      "level": "Menengah",
+      "title": "The Rainwater Tank at School",
+      "body": [
+        "For years, the school in a village near Kupang had a water problem. In the dry season, the taps were often empty, and the toilets could not be cleaned.",
+        "Last year, the student council proposed a simple idea: collect rainwater from the roofs. They wrote a letter to a local company, which agreed to pay for a large tank. The students and teachers worked together to build the base.",
+        "The tank was finished in two months. Now the rainwater is used for the garden and for flushing the toilets. The school still buys drinking water, but it spends much less than before."
+      ],
+      "gloss": {
+        "dry season": "musim kemarau",
+        "taps": "keran",
+        "council": "dewan (pengurus)",
+        "proposed": "mengusulkan",
+        "rainwater": "air hujan",
+        "tank": "tangki",
+        "flushing": "menyiram/membilas",
+        "spends": "menghabiskan"
+      },
+      "qs": [
+        {
+          "q": "What problem did the school have?",
+          "opts": [
+            "It had too many students",
+            "Its roof was broken",
+            "It did not have enough water"
+          ],
+          "a": 2
+        },
+        {
+          "q": "Who proposed the rainwater tank?",
+          "opts": [
+            "The local company",
+            "The student council",
+            "The village head"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What is the rainwater used for now?",
+          "opts": [
+            "Drinking and cooking",
+            "Washing cars",
+            "The garden and flushing the toilets"
+          ],
+          "a": 2
+        }
+      ]
+    }
+  ]
+}
