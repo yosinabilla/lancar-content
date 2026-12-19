@@ -1,0 +1,581 @@
+{
+  "date": "2026-12-19",
+  "bank": [
+    {
+      "id": "r20261219-001",
+      "level": "Dasar",
+      "q": "A ___ fixes broken pipes in the house.",
+      "why": "Plumber = tukang pipa; baker = pembuat roti, farmer = petani.",
+      "opts": [
+        "plumber",
+        "baker",
+        "farmer"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261219-002",
+      "level": "Dasar",
+      "q": "We eat soup from a ___.",
+      "why": "Sup dimakan dari mangkuk (bowl).",
+      "opts": [
+        "cup",
+        "bowl",
+        "plate"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261219-003",
+      "level": "Dasar",
+      "q": "The opposite of 'right' (kanan) is ___.",
+      "why": "Lawan kata right (kanan) adalah left (kiri).",
+      "opts": [
+        "front",
+        "back",
+        "left"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261219-004",
+      "level": "Dasar",
+      "q": "My cousin ___ to music every night.",
+      "why": "Subjek my cousin memakai listens (present simple).",
+      "opts": [
+        "listens",
+        "listen",
+        "listening"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261219-005",
+      "level": "Dasar",
+      "q": "A ___ lives in the sea and jumps out of the water.",
+      "why": "Lumba-lumba (dolphin) melompat keluar dari air.",
+      "opts": [
+        "cow",
+        "hen",
+        "dolphin"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261219-006",
+      "level": "Dasar",
+      "q": "They ___ the flag every Monday morning.",
+      "why": "Subjek jamak memakai bentuk dasar: raise.",
+      "opts": [
+        "raise",
+        "raises",
+        "raising"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261219-007",
+      "level": "Dasar",
+      "q": "___ are you doing? - I am reading.",
+      "why": "Menanyakan kegiatan: What are you doing?",
+      "opts": [
+        "Who",
+        "What",
+        "Where"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261219-008",
+      "level": "Dasar",
+      "q": "The girl is ___ a picture of a cat.",
+      "why": "Setelah is, kata kerja memakai bentuk -ing: drawing.",
+      "opts": [
+        "draw",
+        "draws",
+        "drawing"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261219-009",
+      "level": "Dasar",
+      "q": "Twenty plus twelve is ___.",
+      "why": "20 + 12 = 32 (thirty-two).",
+      "opts": [
+        "thirty",
+        "thirty-two",
+        "twenty-two"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261219-010",
+      "level": "Dasar",
+      "q": "We sleep in a ___.",
+      "why": "Kita tidur di kamar tidur (bedroom).",
+      "opts": [
+        "kitchen",
+        "garage",
+        "bedroom"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261219-011",
+      "level": "Menengah",
+      "q": "We ___ our grandparents every holiday.",
+      "why": "Subjek we memakai bentuk dasar: visit.",
+      "opts": [
+        "visit",
+        "visits",
+        "visiting"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261219-012",
+      "level": "Menengah",
+      "q": "Her dress is ___ than mine.",
+      "why": "Perbandingan dua gaun: prettier + than.",
+      "opts": [
+        "pretty",
+        "prettier",
+        "prettiest"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261219-013",
+      "level": "Menengah",
+      "q": "We ___ the results next week.",
+      "why": "Next week = masa depan: will receive.",
+      "opts": [
+        "will receive",
+        "would receive",
+        "received"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261219-014",
+      "level": "Menengah",
+      "q": "He is good ___ playing the guitar.",
+      "why": "Be good at + verb-ing.",
+      "opts": [
+        "in",
+        "at",
+        "on"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261219-015",
+      "level": "Menengah",
+      "q": "There is ___ milk than I thought.",
+      "why": "Milk tak terhitung, jadi pakai less.",
+      "opts": [
+        "fewer",
+        "few",
+        "less"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261219-016",
+      "level": "Menengah",
+      "q": "The teacher told us ___ late.",
+      "why": "Tell someone not to + verb.",
+      "opts": [
+        "not to be",
+        "to not be",
+        "don't be"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261219-017",
+      "level": "Menengah",
+      "q": "We ___ dinner at seven every evening.",
+      "why": "Subjek we memakai bentuk dasar: have.",
+      "opts": [
+        "has",
+        "having",
+        "have"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261219-018",
+      "level": "Menengah",
+      "q": "He was ___ his bike when it started to rain.",
+      "why": "Past continuous: sedang bersepeda saat hujan mulai.",
+      "opts": [
+        "riding",
+        "ride",
+        "rode"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261219-019",
+      "level": "Menengah",
+      "q": "It was ___ an interesting book that I read it twice.",
+      "why": "Such + a/an + adjective + noun + that ...",
+      "opts": [
+        "so",
+        "such",
+        "very"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261219-020",
+      "level": "Menengah",
+      "q": "He runs ___ than any other student.",
+      "why": "Perbandingan: faster + than.",
+      "opts": [
+        "fast",
+        "fastest",
+        "faster"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261219-021",
+      "level": "Menengah atas",
+      "q": "The road ___ next month.",
+      "why": "Future pasif: will be + past participle.",
+      "opts": [
+        "will widen",
+        "will be widened",
+        "is widening"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261219-022",
+      "level": "Menengah atas",
+      "q": "If only I ___ more time yesterday.",
+      "why": "If only + past perfect untuk penyesalan masa lampau.",
+      "opts": [
+        "had",
+        "have",
+        "had had"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261219-023",
+      "level": "Menengah atas",
+      "q": "The instructions were so confusing ___ nobody understood them.",
+      "why": "Pola so + adjective + that ...",
+      "opts": [
+        "that",
+        "which",
+        "as"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261219-024",
+      "level": "Menengah atas",
+      "q": "You should take an umbrella in case it ___ .",
+      "why": "In case + present simple untuk kemungkinan.",
+      "opts": [
+        "will rain",
+        "rains",
+        "rained"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261219-025",
+      "level": "Menengah atas",
+      "q": "He is supposed ___ at the airport at six.",
+      "why": "Be supposed to + verb dasar.",
+      "opts": [
+        "to be",
+        "being",
+        "be"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261219-026",
+      "level": "Menengah atas",
+      "q": "They are likely ___ the match.",
+      "why": "Be likely to + verb dasar.",
+      "opts": [
+        "winning",
+        "to win",
+        "win"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261219-027",
+      "level": "Menengah atas",
+      "q": "I used ___ in that house when I was a child.",
+      "why": "Used to + verb dasar untuk kebiasaan masa lampau.",
+      "opts": [
+        "living",
+        "live",
+        "to live"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261219-028",
+      "level": "Menengah atas",
+      "q": "The manager is believed ___ the decision already.",
+      "why": "Is believed + to have + participle untuk kejadian lampau.",
+      "opts": [
+        "to have made",
+        "to make",
+        "making"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261219-029",
+      "level": "Menengah atas",
+      "q": "The old man ___ smoke ten cigarettes a day.",
+      "why": "Used to + verb dasar; is used to diikuti verb-ing.",
+      "opts": [
+        "use to",
+        "is used to",
+        "used to"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261219-030",
+      "level": "Menengah atas",
+      "q": "By next month, he ___ here for a year.",
+      "why": "Future perfect continuous: will have been + verb-ing.",
+      "opts": [
+        "will have been working",
+        "will work",
+        "works"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261219-031",
+      "level": "Menuju lancar",
+      "q": "He has been racing the ___ to finish the report.",
+      "why": "Idiom race the clock = berpacu dengan waktu.",
+      "opts": [
+        "time",
+        "clock",
+        "watch"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261219-032",
+      "level": "Menuju lancar",
+      "q": "The company is in the ___ of the storm.",
+      "why": "Idiom in the eye of the storm = di tengah masalah tapi tampak tenang.",
+      "opts": [
+        "middle",
+        "center",
+        "eye"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261219-033",
+      "level": "Menuju lancar",
+      "q": "The two sides are still ___ swords.",
+      "why": "Idiom cross swords = berdebat/berselisih.",
+      "opts": [
+        "hitting",
+        "crossing",
+        "striking"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261219-034",
+      "level": "Menuju lancar",
+      "q": "He is a ___ in the works for the project.",
+      "why": "Idiom a spanner in the works = penghambat tak terduga.",
+      "opts": [
+        "hammer",
+        "nail",
+        "spanner"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261219-035",
+      "level": "Menuju lancar",
+      "q": "They are ___ the finishing touches to the plan.",
+      "why": "Idiom put the finishing touches = menyelesaikan detail terakhir.",
+      "opts": [
+        "putting",
+        "adding",
+        "making"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261219-036",
+      "level": "Menuju lancar",
+      "q": "She has been ___ her time waiting for an answer.",
+      "why": "Idiom bide one's time = menunggu saat yang tepat.",
+      "opts": [
+        "spending",
+        "biding",
+        "wasting"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261219-037",
+      "level": "Menuju lancar",
+      "q": "The negotiations are at a ___ end.",
+      "why": "Idiom at a dead end = tidak ada kemajuan.",
+      "opts": [
+        "dead",
+        "stop",
+        "final"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261219-038",
+      "level": "Menuju lancar",
+      "q": "She gave the project her ___ and soul.",
+      "why": "Idiom heart and soul = dengan sepenuh hati.",
+      "opts": [
+        "mind",
+        "heart",
+        "body"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261219-039",
+      "level": "Menuju lancar",
+      "q": "They are ___ at straws now.",
+      "why": "Idiom grasping at straws = mencoba segala cara yang sia-sia.",
+      "opts": [
+        "holding",
+        "catching",
+        "grasping"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261219-040",
+      "level": "Menuju lancar",
+      "q": "The plan has been ___ ground for months.",
+      "why": "Idiom gain ground = makin diterima/berkembang.",
+      "opts": [
+        "gaining",
+        "getting",
+        "taking"
+      ],
+      "a": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "r20261219-a01",
+      "level": "Dasar",
+      "title": "The New Kitten at Grandma's House",
+      "body": [
+        "Grandma's cat has three new kittens. They are very small and sleep most of the day.",
+        "Nina visits the house on Sunday. She chooses the smallest kitten, a grey one with white feet. She names it Belang.",
+        "Every day after school, Nina feeds Belang with warm milk. The kitten follows her everywhere and sleeps near her feet."
+      ],
+      "gloss": {
+        "kittens": "anak kucing",
+        "chooses": "memilih",
+        "smallest": "paling kecil",
+        "feeds": "memberi makan",
+        "warm": "hangat",
+        "follows": "mengikuti"
+      },
+      "qs": [
+        {
+          "q": "How many kittens does the cat have?",
+          "opts": [
+            "Two",
+            "Four",
+            "Three"
+          ],
+          "a": 2
+        },
+        {
+          "q": "Which kitten does Nina choose?",
+          "opts": [
+            "The smallest one",
+            "The biggest one",
+            "The black one"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What does Nina name the kitten?",
+          "opts": [
+            "Momo",
+            "Belang",
+            "Belang's sister"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "r20261219-a02",
+      "level": "Menengah",
+      "title": "The Fishing Village's Clean-Up Day",
+      "body": [
+        "The fishing village on the north coast of Java has a beautiful beach, but for years the sand was covered with plastic waste from the sea.",
+        "Two years ago, a group of fishermen's wives decided to act. Every Friday morning, they walked along the beach with sacks and collected the plastic. At first, only eight women joined.",
+        "Slowly, more people came. Last year, the group collected almost two tons of plastic and sold it to a recycling bank. With the money, they built a small reading room for the village children."
+      ],
+      "gloss": {
+        "fishing village": "kampung nelayan",
+        "coast": "pantai",
+        "waste": "sampah",
+        "sacks": "karung",
+        "recycling": "daur ulang",
+        "reading room": "ruang baca"
+      },
+      "qs": [
+        {
+          "q": "What problem did the village beach have?",
+          "opts": [
+            "It was too small for the boats",
+            "It had no trees",
+            "It was covered with plastic waste"
+          ],
+          "a": 2
+        },
+        {
+          "q": "When do the women collect the plastic?",
+          "opts": [
+            "Every Sunday afternoon",
+            "Every Friday morning",
+            "Once a month"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What did they do with the money from the plastic?",
+          "opts": [
+            "They bought new boats",
+            "They built a hotel",
+            "They built a small reading room"
+          ],
+          "a": 2
+        }
+      ]
+    }
+  ]
+}
