@@ -1,0 +1,581 @@
+{
+  "date": "2026-12-20",
+  "bank": [
+    {
+      "id": "r20261220-001",
+      "level": "Dasar",
+      "q": "A ___ sells flowers.",
+      "why": "Florist = penjual bunga.",
+      "opts": [
+        "florist",
+        "butcher",
+        "plumber"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261220-002",
+      "level": "Dasar",
+      "q": "We sit on a ___ in the living room.",
+      "why": "Duduk di sofa (sofa) di ruang tamu.",
+      "opts": [
+        "sink",
+        "sofa",
+        "oven"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261220-003",
+      "level": "Dasar",
+      "q": "The opposite of 'come' is ___.",
+      "why": "Lawan kata come (datang) adalah go (pergi).",
+      "opts": [
+        "sit",
+        "stay",
+        "go"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261220-004",
+      "level": "Dasar",
+      "q": "My brother ___ his hair before school.",
+      "why": "Subjek my brother memakai combs (present simple).",
+      "opts": [
+        "combs",
+        "comb",
+        "combing"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261220-005",
+      "level": "Dasar",
+      "q": "A ___ has a hard shell and walks sideways.",
+      "why": "Kepiting (crab) bercangkang keras dan berjalan menyamping.",
+      "opts": [
+        "bird",
+        "cat",
+        "crab"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261220-006",
+      "level": "Dasar",
+      "q": "The students ___ the national anthem every Monday.",
+      "why": "Subjek jamak memakai bentuk dasar: sing.",
+      "opts": [
+        "sing",
+        "sings",
+        "singing"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261220-007",
+      "level": "Dasar",
+      "q": "___ do you spell your name? - S-A-R-I.",
+      "why": "Menanyakan cara: How do you spell ...?",
+      "opts": [
+        "What",
+        "How",
+        "Who"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261220-008",
+      "level": "Dasar",
+      "q": "The cat is ___ on the mat.",
+      "why": "Setelah is, kata kerja memakai bentuk -ing: lying.",
+      "opts": [
+        "lie",
+        "lies",
+        "lying"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261220-009",
+      "level": "Dasar",
+      "q": "Sixty minus twenty is ___.",
+      "why": "60 - 20 = 40 (forty).",
+      "opts": [
+        "thirty",
+        "forty",
+        "fifty"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261220-010",
+      "level": "Dasar",
+      "q": "We keep our shoes near the ___.",
+      "why": "Sepatu diletakkan dekat pintu (door).",
+      "opts": [
+        "roof",
+        "wall",
+        "door"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261220-011",
+      "level": "Menengah",
+      "q": "We ___ our teacher's advice last week.",
+      "why": "Last week = lampau: followed.",
+      "opts": [
+        "followed",
+        "follow",
+        "following"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261220-012",
+      "level": "Menengah",
+      "q": "This book is ___ than the one I read last year.",
+      "why": "Perbandingan kata panjang: more useful + than.",
+      "opts": [
+        "useful",
+        "more useful",
+        "most useful"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261220-013",
+      "level": "Menengah",
+      "q": "The teacher ___ us a test tomorrow.",
+      "why": "Tomorrow = masa depan: will give.",
+      "opts": [
+        "will give",
+        "gives",
+        "gave"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261220-014",
+      "level": "Menengah",
+      "q": "The book belongs ___ Rina.",
+      "why": "Belong to = milik.",
+      "opts": [
+        "for",
+        "to",
+        "of"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261220-015",
+      "level": "Menengah",
+      "q": "He said he ___ help me.",
+      "why": "Reported speech: will berubah menjadi would.",
+      "opts": [
+        "will",
+        "can",
+        "would"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261220-016",
+      "level": "Menengah",
+      "q": "The room was ___ small that we could not sit.",
+      "why": "Pola so + adjective + that ...",
+      "opts": [
+        "so",
+        "too",
+        "very"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261220-017",
+      "level": "Menengah",
+      "q": "I ___ to the gym twice this week.",
+      "why": "Twice this week = pengalaman sampai sekarang: present perfect.",
+      "opts": [
+        "went",
+        "go",
+        "have been"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261220-018",
+      "level": "Menengah",
+      "q": "He is the tallest ___ the three boys.",
+      "why": "Superlatif dengan kelompok: the tallest of the three.",
+      "opts": [
+        "of",
+        "in",
+        "than"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261220-019",
+      "level": "Menengah",
+      "q": "We must leave now, ___ we will miss the train.",
+      "why": "Or = jika tidak (menyatakan akibat).",
+      "opts": [
+        "and",
+        "or",
+        "so"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261220-020",
+      "level": "Menengah",
+      "q": "The children were ___ in the pool when it started to rain.",
+      "why": "Past continuous: sedang berenang saat hujan mulai.",
+      "opts": [
+        "swim",
+        "swam",
+        "swimming"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261220-021",
+      "level": "Menengah atas",
+      "q": "The letters ___ tomorrow morning.",
+      "why": "Future pasif: will be + past participle.",
+      "opts": [
+        "will post",
+        "will be posted",
+        "are posting"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261220-022",
+      "level": "Menengah atas",
+      "q": "But for your help, I ___ .",
+      "why": "But for = kalau bukan karena; diikuti would have + participle.",
+      "opts": [
+        "would fail",
+        "failed",
+        "would have failed"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261220-023",
+      "level": "Menengah atas",
+      "q": "There is nothing ___ can be done.",
+      "why": "Setelah nothing (kata tak tentu) dipakai that, bukan which.",
+      "opts": [
+        "that",
+        "which",
+        "who"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261220-024",
+      "level": "Menengah atas",
+      "q": "The painting is said ___ in 1889.",
+      "why": "Is said + to have been + past participle.",
+      "opts": [
+        "to paint",
+        "to have been painted",
+        "painting"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261220-025",
+      "level": "Menengah atas",
+      "q": "We had better ___ now before it gets dark.",
+      "why": "Had better + verb dasar (tanpa to).",
+      "opts": [
+        "leave",
+        "to leave",
+        "leaving"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261220-026",
+      "level": "Menengah atas",
+      "q": "It is no good ___ about the past.",
+      "why": "It is no good diikuti verb-ing.",
+      "opts": [
+        "to complain",
+        "complaining",
+        "complain"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261220-027",
+      "level": "Menengah atas",
+      "q": "Were I in your position, I ___ accept the offer.",
+      "why": "Inversi conditional 2: Were I = If I were; hasilnya would + verb.",
+      "opts": [
+        "will",
+        "had",
+        "would"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261220-028",
+      "level": "Menengah atas",
+      "q": "So ___ was the storm that the roof flew off.",
+      "why": "Inversi dengan so + adjective: So strong was the storm that ...",
+      "opts": [
+        "strong",
+        "strongly",
+        "strength"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261220-029",
+      "level": "Menengah atas",
+      "q": "He was made ___ for the damage.",
+      "why": "Pasif dari make: be made to + verb.",
+      "opts": [
+        "pay",
+        "paying",
+        "to pay"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261220-030",
+      "level": "Menengah atas",
+      "q": "It is high time the government ___ action.",
+      "why": "It is high time + past simple.",
+      "opts": [
+        "took",
+        "takes",
+        "will take"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261220-031",
+      "level": "Menuju lancar",
+      "q": "The company is finally beginning to turn the ___.",
+      "why": "Idiom turn the corner = mulai membaik setelah masa sulit.",
+      "opts": [
+        "edge",
+        "corner",
+        "side"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261220-032",
+      "level": "Menuju lancar",
+      "q": "She has been ___ the pace in the team lately.",
+      "why": "Idiom set the pace = menentukan kecepatan/standar.",
+      "opts": [
+        "making",
+        "putting",
+        "setting"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261220-033",
+      "level": "Menuju lancar",
+      "q": "They are ___ the seeds of a new project.",
+      "why": "Idiom sow the seeds of = menanam benih (memulai sesuatu).",
+      "opts": [
+        "planting",
+        "sowing",
+        "growing"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261220-034",
+      "level": "Menuju lancar",
+      "q": "The team is ___ on all cylinders now.",
+      "why": "Idiom firing on all cylinders = bekerja sangat efektif.",
+      "opts": [
+        "running",
+        "working",
+        "firing"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261220-035",
+      "level": "Menuju lancar",
+      "q": "The new director is ___ the reins of the company.",
+      "why": "Idiom hold the reins = memegang kendali.",
+      "opts": [
+        "holding",
+        "taking",
+        "keeping"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261220-036",
+      "level": "Menuju lancar",
+      "q": "The small shop managed to ___ the storm of the crisis.",
+      "why": "Idiom weather the storm = bertahan melewati masa sulit.",
+      "opts": [
+        "pass",
+        "weather",
+        "survive"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261220-037",
+      "level": "Menuju lancar",
+      "q": "He has been ___ the peace between the two neighbors.",
+      "why": "Idiom keep the peace = menjaga ketenangan.",
+      "opts": [
+        "keeping",
+        "holding",
+        "making"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261220-038",
+      "level": "Menuju lancar",
+      "q": "The idea was ___ in the bud by the director.",
+      "why": "Idiom nip in the bud = menghentikan sebelum berkembang.",
+      "opts": [
+        "cut",
+        "nipped",
+        "stopped"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261220-039",
+      "level": "Menuju lancar",
+      "q": "The new evidence turned the ___ of the case.",
+      "why": "Idiom turn the tide = membalikkan keadaan.",
+      "opts": [
+        "wave",
+        "flow",
+        "tide"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261220-040",
+      "level": "Menuju lancar",
+      "q": "He has been ___ his weight around since the promotion.",
+      "why": "Idiom throw one's weight around = memamerkan kekuasaan.",
+      "opts": [
+        "throwing",
+        "pushing",
+        "putting"
+      ],
+      "a": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "r20261220-a01",
+      "level": "Dasar",
+      "title": "The Missing Lunch Box",
+      "body": [
+        "Dimas leaves home in a hurry on Tuesday. He forgets his lunch box on the kitchen table. His mother packed fried rice and an egg for him.",
+        "At break time, Dimas is hungry. He looks in his bag, but there is no lunch box. His friend Sari sees him and shares her bread.",
+        "The next day, Dimas puts the lunch box in his bag before breakfast. He does not want to forget it again."
+      ],
+      "gloss": {
+        "hurry": "tergesa-gesa",
+        "forgets": "lupa",
+        "packed": "membungkus/menyiapkan",
+        "hungry": "lapar",
+        "shares": "berbagi",
+        "bread": "roti"
+      },
+      "qs": [
+        {
+          "q": "What does Dimas forget?",
+          "opts": [
+            "His bag",
+            "His shoes",
+            "His lunch box"
+          ],
+          "a": 2
+        },
+        {
+          "q": "What is in the lunch box?",
+          "opts": [
+            "Fried rice and an egg",
+            "Bread and milk",
+            "Rice and chicken"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Who shares food with Dimas?",
+          "opts": [
+            "His teacher",
+            "His friend Sari",
+            "His mother"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "r20261220-a02",
+      "level": "Menengah",
+      "title": "The Solar Panels on the School Roof",
+      "body": [
+        "The primary school in a village in Sumba had a problem for years. Some classrooms had no electricity, so the fans did not work and the rooms were dark on cloudy days.",
+        "Last year, a former student of the school visited. He had become an engineer in Jakarta. He helped the school apply for a small grant and taught two teachers how to take care of the equipment.",
+        "In June, workers installed twelve solar panels on the roof. Now the lights and fans work every day. The students also have a new lesson: they learn how much energy the panels produce each week."
+      ],
+      "gloss": {
+        "roof": "atap",
+        "grant": "bantuan dana",
+        "equipment": "peralatan",
+        "installed": "memasang",
+        "solar panels": "panel surya",
+        "produce": "menghasilkan"
+      },
+      "qs": [
+        {
+          "q": "What was the school's electricity problem?",
+          "opts": [
+            "The roof was leaking",
+            "There were too few teachers",
+            "Some classrooms had no electricity"
+          ],
+          "a": 2
+        },
+        {
+          "q": "Who helped the school get the solar panels?",
+          "opts": [
+            "A company from Jakarta",
+            "A former student who became an engineer",
+            "The village head"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What changed after the panels were installed?",
+          "opts": [
+            "The school got new desks",
+            "The students stopped studying",
+            "The lights and fans now work"
+          ],
+          "a": 2
+        }
+      ]
+    }
+  ]
+}
