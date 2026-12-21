@@ -1,0 +1,581 @@
+{
+  "date": "2026-12-21",
+  "bank": [
+    {
+      "id": "r20261221-001",
+      "level": "Dasar",
+      "q": "We write in a ___.",
+      "why": "Menulis di buku tulis (notebook).",
+      "opts": [
+        "notebook",
+        "mirror",
+        "pillow"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261221-002",
+      "level": "Dasar",
+      "q": "The opposite of 'laugh' is ___.",
+      "why": "Lawan kata laugh (tertawa) adalah cry (menangis).",
+      "opts": [
+        "smile",
+        "cry",
+        "shout"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261221-003",
+      "level": "Dasar",
+      "q": "My aunt ___ in a hospital.",
+      "why": "Subjek my aunt memakai works (present simple).",
+      "opts": [
+        "work",
+        "working",
+        "works"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261221-004",
+      "level": "Dasar",
+      "q": "A ___ has a big mane and lives in Africa.",
+      "why": "Singa (lion) berjanggut lebat dan hidup di Afrika.",
+      "opts": [
+        "lion",
+        "sheep",
+        "duck"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261221-005",
+      "level": "Dasar",
+      "q": "We ___ our books to school every day.",
+      "why": "Subjek we memakai bentuk dasar: bring.",
+      "opts": [
+        "brings",
+        "bringing",
+        "bring"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261221-006",
+      "level": "Dasar",
+      "q": "___ much does this book cost?",
+      "why": "How much = berapa (untuk harga).",
+      "opts": [
+        "How",
+        "What",
+        "Who"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261221-007",
+      "level": "Dasar",
+      "q": "The boys are ___ a kite in the field.",
+      "why": "Setelah are, kata kerja memakai bentuk -ing: flying.",
+      "opts": [
+        "fly",
+        "flying",
+        "flies"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261221-008",
+      "level": "Dasar",
+      "q": "Forty plus ten is ___.",
+      "why": "40 + 10 = 50 (fifty).",
+      "opts": [
+        "forty",
+        "sixty",
+        "fifty"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261221-009",
+      "level": "Dasar",
+      "q": "We cook rice in a ___.",
+      "why": "Memasak nasi di panci (pot).",
+      "opts": [
+        "cup",
+        "pot",
+        "plate"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261221-010",
+      "level": "Dasar",
+      "q": "The opposite of 'sweet' is ___.",
+      "why": "Lawan kata sweet (manis) adalah bitter (pahit).",
+      "opts": [
+        "salty",
+        "spicy",
+        "bitter"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261221-011",
+      "level": "Menengah",
+      "q": "They ___ the mountain last year.",
+      "why": "Last year = lampau: climbed.",
+      "opts": [
+        "climbed",
+        "climb",
+        "climbing"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261221-012",
+      "level": "Menengah",
+      "q": "This street is ___ than that one.",
+      "why": "Perbandingan dua jalan: narrower + than.",
+      "opts": [
+        "narrow",
+        "narrower",
+        "narrowest"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261221-013",
+      "level": "Menengah",
+      "q": "I ___ here since morning.",
+      "why": "Since morning sampai sekarang: present perfect continuous.",
+      "opts": [
+        "have been waiting",
+        "wait",
+        "waited"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261221-014",
+      "level": "Menengah",
+      "q": "He ___ up smoking last year.",
+      "why": "Give up = berhenti; bentuk past dari give adalah gave.",
+      "opts": [
+        "give",
+        "gave",
+        "giving"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261221-015",
+      "level": "Menengah",
+      "q": "Please ___ off the lights before you leave.",
+      "why": "Kalimat perintah memakai bentuk dasar: turn.",
+      "opts": [
+        "turns",
+        "turning",
+        "turn"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261221-016",
+      "level": "Menengah",
+      "q": "She asked me to ___ after her cat.",
+      "why": "Look after = merawat; setelah to memakai bentuk dasar.",
+      "opts": [
+        "look",
+        "looks",
+        "looking"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261221-017",
+      "level": "Menengah",
+      "q": "We should ___ care of our health.",
+      "why": "Take care of = menjaga; setelah should memakai bentuk dasar.",
+      "opts": [
+        "takes",
+        "taking",
+        "take"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261221-018",
+      "level": "Menengah",
+      "q": "The meeting was ___ off because of the rain.",
+      "why": "Call off = membatalkan; bentuk pasif memakai past participle: called.",
+      "opts": [
+        "called",
+        "call",
+        "calling"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261221-019",
+      "level": "Menengah",
+      "q": "He ___ on well with his new classmates.",
+      "why": "Get on well = akur; subjek he memakai gets.",
+      "opts": [
+        "get",
+        "gets",
+        "getting"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261221-020",
+      "level": "Menengah",
+      "q": "I can't ___ out this word.",
+      "why": "Figure out = memahami; setelah can't memakai bentuk dasar.",
+      "opts": [
+        "figures",
+        "figuring",
+        "figure"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261221-021",
+      "level": "Menengah atas",
+      "q": "The bridge ___ by the end of next year.",
+      "why": "Future perfect pasif: will have been + past participle.",
+      "opts": [
+        "will be built",
+        "will have been built",
+        "has been built"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261221-022",
+      "level": "Menengah atas",
+      "q": "If he ___ the offer, he would be working abroad now.",
+      "why": "Mixed conditional: if + past perfect, would be + verb-ing (akibat sekarang).",
+      "opts": [
+        "accepted",
+        "accepts",
+        "had accepted"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261221-023",
+      "level": "Menengah atas",
+      "q": "There is little hope of ___ the match now.",
+      "why": "Hope of diikuti verb-ing.",
+      "opts": [
+        "winning",
+        "win",
+        "to win"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261221-024",
+      "level": "Menengah atas",
+      "q": "___ his age, he is remarkably fit.",
+      "why": "Considering = mengingat/menimbang (preposisi).",
+      "opts": [
+        "Considered",
+        "Considering",
+        "Consider"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261221-025",
+      "level": "Menengah atas",
+      "q": "The regulations require all visitors ___ an ID card.",
+      "why": "Require someone to + verb dasar.",
+      "opts": [
+        "to carry",
+        "carrying",
+        "carry"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261221-026",
+      "level": "Menengah atas",
+      "q": "Not a single student ___ the answer.",
+      "why": "Not a single + kata benda tunggal, tetapi maknanya jamak; di sini dipakai bentuk lampau knew.",
+      "opts": [
+        "know",
+        "knew",
+        "knows"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261221-027",
+      "level": "Menengah atas",
+      "q": "Only when everyone ___ silent did she begin to speak.",
+      "why": "Only when + past simple, lalu inversi di klausa utama.",
+      "opts": [
+        "falls",
+        "fall",
+        "fell"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261221-028",
+      "level": "Menengah atas",
+      "q": "The manager is ___ to have approved the plan.",
+      "why": "Pasif: is believed to have + past participle.",
+      "opts": [
+        "believed",
+        "believe",
+        "believing"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261221-029",
+      "level": "Menengah atas",
+      "q": "He is thought ___ the money from the office.",
+      "why": "Is thought + to have + past participle untuk kejadian lampau.",
+      "opts": [
+        "to take",
+        "taking",
+        "to have taken"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261221-030",
+      "level": "Menengah atas",
+      "q": "Should the alarm ___ , leave the building immediately.",
+      "why": "Inversi conditional 1: Should the alarm sound = If the alarm should sound.",
+      "opts": [
+        "sound",
+        "sounds",
+        "sounded"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261221-031",
+      "level": "Menuju lancar",
+      "q": "The plan went off the ___ after the funding was cut.",
+      "why": "Idiom go off the rails = menjadi kacau.",
+      "opts": [
+        "tracks",
+        "rails",
+        "road"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261221-032",
+      "level": "Menuju lancar",
+      "q": "The team has been ___ the gap in the last two matches.",
+      "why": "Idiom close the gap = memperkecil selisih.",
+      "opts": [
+        "filling",
+        "shutting",
+        "closing"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261221-033",
+      "level": "Menuju lancar",
+      "q": "The director is the one who is ___ the shots here.",
+      "why": "Idiom call the shots = yang menentukan keputusan.",
+      "opts": [
+        "taking",
+        "calling",
+        "making"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261221-034",
+      "level": "Menuju lancar",
+      "q": "They are ___ the barrel for new ideas.",
+      "why": "Idiom scrape the barrel = memakai apa saja karena kehabisan pilihan.",
+      "opts": [
+        "digging",
+        "looking",
+        "scraping"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261221-035",
+      "level": "Menuju lancar",
+      "q": "She has been ___ a fine line between honesty and rudeness.",
+      "why": "Idiom tread a fine line = berada di batas yang rawan.",
+      "opts": [
+        "treading",
+        "walking",
+        "drawing"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261221-036",
+      "level": "Menuju lancar",
+      "q": "He has been ___ waves since the announcement.",
+      "why": "Idiom make waves = menimbulkan kegemparan.",
+      "opts": [
+        "doing",
+        "making",
+        "causing"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261221-037",
+      "level": "Menuju lancar",
+      "q": "They are ___ close to the wind with that plan.",
+      "why": "Idiom sail close to the wind = berbuat hampir melanggar aturan.",
+      "opts": [
+        "sailing",
+        "going",
+        "moving"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261221-038",
+      "level": "Menuju lancar",
+      "q": "The new rule pulled the ___ from under the team.",
+      "why": "Idiom pull the rug from under = menghilangkan dukungan secara tiba-tiba.",
+      "opts": [
+        "floor",
+        "rug",
+        "carpet"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261221-039",
+      "level": "Menuju lancar",
+      "q": "She has been ___ her teeth about the delay.",
+      "why": "Idiom grit one's teeth = menahan diri dan bertahan.",
+      "opts": [
+        "grinding",
+        "clenching",
+        "gritting"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261221-040",
+      "level": "Menuju lancar",
+      "q": "They are ___ the line on the budget this year.",
+      "why": "Idiom toe the line = menaati aturan.",
+      "opts": [
+        "toeing",
+        "walking",
+        "keeping"
+      ],
+      "a": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "r20261221-a01",
+      "level": "Dasar",
+      "title": "The School Garden Competition",
+      "body": [
+        "Class Three joins a garden competition at school. They plant tomatoes in a small plot behind the library.",
+        "Every morning, two students water the plants. The others pull out the weeds. After six weeks, small green tomatoes appear.",
+        "On Friday, the judges visit the garden. Class Three wins second prize. They share the tomatoes with their teacher and eat them with salt."
+      ],
+      "gloss": {
+        "competition": "lomba",
+        "plot": "petak tanah",
+        "water": "menyiram",
+        "weeds": "rumput liar",
+        "judges": "juri",
+        "prize": "hadiah"
+      },
+      "qs": [
+        {
+          "q": "What does Class Three plant?",
+          "opts": [
+            "Carrots",
+            "Flowers",
+            "Tomatoes"
+          ],
+          "a": 2
+        },
+        {
+          "q": "Who waters the plants every morning?",
+          "opts": [
+            "Two students from the class",
+            "The teacher",
+            "The judges"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What prize does the class win?",
+          "opts": [
+            "First prize",
+            "Second prize",
+            "No prize"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "r20261221-a02",
+      "level": "Menengah",
+      "title": "The Bakso Seller's Dream",
+      "body": [
+        "Pak Slamet has sold bakso near the school gate for twenty-five years. He starts cooking at four in the morning and pushes his cart to the school before seven.",
+        "His customers are students, teachers, and neighbors. He keeps his prices low, so he earns only a little each day. But he saves a small amount every week.",
+        "Both of his children are now at university. Next year, Pak Slamet plans to open a small shop with tables and chairs, so his customers can sit down."
+      ],
+      "gloss": {
+        "cart": "gerobak",
+        "customers": "pelanggan",
+        "earns": "mendapat",
+        "saves": "menabung",
+        "amount": "jumlah",
+        "plans": "berencana"
+      },
+      "qs": [
+        {
+          "q": "What does Pak Slamet sell?",
+          "opts": [
+            "Fried rice",
+            "Coffee",
+            "Bakso"
+          ],
+          "a": 2
+        },
+        {
+          "q": "When does he start cooking?",
+          "opts": [
+            "At six in the morning",
+            "At four in the morning",
+            "At noon"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What does Pak Slamet plan to do next year?",
+          "opts": [
+            "Stop selling bakso",
+            "Move to another city",
+            "Open a small shop"
+          ],
+          "a": 2
+        }
+      ]
+    }
+  ]
+}
