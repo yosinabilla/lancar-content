@@ -1,0 +1,582 @@
+{
+  "date": "2026-12-22",
+  "bank": [
+    {
+      "id": "r20261222-001",
+      "level": "Dasar",
+      "q": "A ___ works in a factory.",
+      "why": "Worker = pekerja pabrik; doctor = dokter, farmer = petani.",
+      "opts": [
+        "worker",
+        "doctor",
+        "farmer"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261222-002",
+      "level": "Dasar",
+      "q": "We sleep with a ___ over us when it is cold.",
+      "why": "Saat dingin kita memakai selimut (blanket).",
+      "opts": [
+        "towel",
+        "blanket",
+        "curtain"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261222-003",
+      "level": "Dasar",
+      "q": "The opposite of 'give' is ___.",
+      "why": "Lawan kata give (memberi) adalah take (mengambil).",
+      "opts": [
+        "bring",
+        "send",
+        "take"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261222-004",
+      "level": "Dasar",
+      "q": "My grandfather ___ a walk every morning.",
+      "why": "Take a walk = berjalan-jalan; subjek tunggal memakai takes.",
+      "opts": [
+        "takes",
+        "take",
+        "taking"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261222-005",
+      "level": "Dasar",
+      "q": "A ___ has a bushy tail and lives in trees.",
+      "why": "Tupai (squirrel) berekor lebat dan hidup di pohon.",
+      "opts": [
+        "cow",
+        "fish",
+        "squirrel"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261222-006",
+      "level": "Dasar",
+      "q": "The children ___ their teacher a question.",
+      "why": "Kejadian lampau: asked.",
+      "opts": [
+        "asked",
+        "ask",
+        "asking"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261222-007",
+      "level": "Dasar",
+      "q": "___ is your name? - My name is Dina.",
+      "why": "Menanyakan nama: What is your name?",
+      "opts": [
+        "Who",
+        "What",
+        "Where"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261222-008",
+      "level": "Dasar",
+      "q": "The boy is ___ his homework.",
+      "why": "Setelah is, kata kerja memakai bentuk -ing: doing.",
+      "opts": [
+        "do",
+        "does",
+        "doing"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261222-009",
+      "level": "Dasar",
+      "q": "Fifteen plus fifteen is ___.",
+      "why": "15 + 15 = 30 (thirty).",
+      "opts": [
+        "twenty",
+        "thirty",
+        "forty"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261222-010",
+      "level": "Dasar",
+      "q": "We use a ___ to erase mistakes.",
+      "why": "Menghapus kesalahan dengan penghapus (eraser).",
+      "opts": [
+        "ruler",
+        "pen",
+        "eraser"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261222-011",
+      "level": "Menengah",
+      "q": "The team ___ hard for the match last week.",
+      "why": "Last week = lampau: trained.",
+      "opts": [
+        "trained",
+        "train",
+        "training"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261222-012",
+      "level": "Menengah",
+      "q": "This road is ___ than the other one.",
+      "why": "Perbandingan dua jalan: wider + than.",
+      "opts": [
+        "wide",
+        "wider",
+        "widest"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261222-013",
+      "level": "Menengah",
+      "q": "He has ___ three cups of coffee today.",
+      "why": "Present perfect memakai past participle: drunk.",
+      "opts": [
+        "drunk",
+        "drank",
+        "drink"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261222-014",
+      "level": "Menengah",
+      "q": "She is famous ___ her cakes.",
+      "why": "Be famous for = terkenal karena.",
+      "opts": [
+        "of",
+        "for",
+        "at"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261222-015",
+      "level": "Menengah",
+      "q": "I need ___ help with this exercise.",
+      "why": "Kalimat positif memakai some.",
+      "opts": [
+        "any",
+        "many",
+        "some"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261222-016",
+      "level": "Menengah",
+      "q": "Please ___ me your phone number.",
+      "why": "Kalimat perintah memakai bentuk dasar: give.",
+      "opts": [
+        "give",
+        "gives",
+        "giving"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261222-017",
+      "level": "Menengah",
+      "q": "He ___ to me about his holiday yesterday.",
+      "why": "Yesterday = lampau: talked.",
+      "opts": [
+        "talk",
+        "talking",
+        "talked"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261222-018",
+      "level": "Menengah",
+      "q": "The children ___ their homework before dinner.",
+      "why": "Subjek jamak memakai bentuk dasar: do.",
+      "opts": [
+        "do",
+        "does",
+        "doing"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261222-019",
+      "level": "Menengah",
+      "q": "She will come if you ___ her.",
+      "why": "First conditional: if + present simple.",
+      "opts": [
+        "invited",
+        "invite",
+        "will invite"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261222-020",
+      "level": "Menengah",
+      "q": "That is the ___ idea I have ever heard.",
+      "why": "Superlatif: the craziest.",
+      "opts": [
+        "crazy",
+        "crazier",
+        "craziest"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261222-021",
+      "level": "Menengah atas",
+      "q": "I would rather you ___ earlier yesterday.",
+      "why": "Would rather + past perfect untuk keinginan tentang masa lampau.",
+      "opts": [
+        "came",
+        "had come",
+        "come"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261222-022",
+      "level": "Menengah atas",
+      "q": "Everything ___ he said was true.",
+      "why": "Setelah everything dipakai that, bukan which.",
+      "opts": [
+        "which",
+        "what",
+        "that"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261222-023",
+      "level": "Menengah atas",
+      "q": "The committee approved ___ the budget.",
+      "why": "Approve diikuti verb-ing.",
+      "opts": [
+        "increasing",
+        "increase",
+        "to increase"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261222-024",
+      "level": "Menengah atas",
+      "q": "___ that he is young, he is very skilled.",
+      "why": "Given that = mengingat bahwa.",
+      "opts": [
+        "Giving",
+        "Given",
+        "Give"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261222-025",
+      "level": "Menengah atas",
+      "q": "He left early ___ miss the train.",
+      "why": "Bentuk negatif yang benar: so as not to + verb.",
+      "opts": [
+        "so as not to",
+        "so as to not",
+        "not to"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261222-026",
+      "level": "Menengah atas",
+      "q": "Were it not for you, I ___ here today.",
+      "why": "Inversi conditional: Were it not for = If it were not for; hasil would + verb.",
+      "opts": [
+        "will not be",
+        "would not be",
+        "am not"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261222-027",
+      "level": "Menengah atas",
+      "q": "The soldier is said ___ in the war.",
+      "why": "Is said + to have + past participle untuk kejadian lampau.",
+      "opts": [
+        "to fight",
+        "fighting",
+        "to have fought"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261222-028",
+      "level": "Menengah atas",
+      "q": "Whatever ___ , we will support your decision.",
+      "why": "Whatever + present simple untuk keadaan umum.",
+      "opts": [
+        "happens",
+        "happen",
+        "happened"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261222-029",
+      "level": "Menengah atas",
+      "q": "The plan was abandoned ___ the high cost.",
+      "why": "Owing to + kata benda = karena.",
+      "opts": [
+        "owing",
+        "because",
+        "owing to"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261222-030",
+      "level": "Menengah atas",
+      "q": "The guests ___ in the hall when the lights went out.",
+      "why": "Past continuous: sedang menunggu saat lampu mati.",
+      "opts": [
+        "were waiting",
+        "waited",
+        "wait"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261222-031",
+      "level": "Menuju lancar",
+      "q": "They are trying to pick up the ___ after the defeat.",
+      "why": "Idiom pick up the pieces = memulihkan keadaan setelah kegagalan.",
+      "opts": [
+        "parts",
+        "pieces",
+        "bits"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261222-032",
+      "level": "Menuju lancar",
+      "q": "The manager is just ___ the deckchairs instead of fixing the problem.",
+      "why": "Idiom rearranging the deckchairs = melakukan perubahan kosmetik yang tidak berguna.",
+      "opts": [
+        "moving",
+        "changing",
+        "rearranging"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261222-033",
+      "level": "Menuju lancar",
+      "q": "Many small shops are ___ the bandwagon and selling online.",
+      "why": "Idiom jump on the bandwagon = ikut tren yang sedang populer.",
+      "opts": [
+        "joining",
+        "jumping on",
+        "riding"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261222-034",
+      "level": "Menuju lancar",
+      "q": "The old machine finally kicked the ___.",
+      "why": "Idiom kick the bucket = mati/berhenti bekerja (informal).",
+      "opts": [
+        "basket",
+        "box",
+        "bucket"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261222-035",
+      "level": "Menuju lancar",
+      "q": "He has been ___ the candle at both ends all month.",
+      "why": "Idiom burn the candle at both ends = bekerja terlalu keras siang malam.",
+      "opts": [
+        "burning",
+        "lighting",
+        "holding"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261222-036",
+      "level": "Menuju lancar",
+      "q": "Her comment stirred up a ___ nest.",
+      "why": "Idiom stir up a hornet's nest = menimbulkan masalah besar.",
+      "opts": [
+        "bee's",
+        "hornet's",
+        "ant's"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261222-037",
+      "level": "Menuju lancar",
+      "q": "The speaker held the ___ for over an hour.",
+      "why": "Idiom hold the floor = berbicara panjang di depan orang banyak.",
+      "opts": [
+        "floor",
+        "stage",
+        "room"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261222-038",
+      "level": "Menuju lancar",
+      "q": "The director set the ___ straight about the rumours.",
+      "why": "Idiom set the record straight = meluruskan informasi yang salah.",
+      "opts": [
+        "story",
+        "record",
+        "fact"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261222-039",
+      "level": "Menuju lancar",
+      "q": "The neighbors passed the ___ around to help the family.",
+      "why": "Idiom pass the hat = mengumpulkan sumbangan.",
+      "opts": [
+        "cup",
+        "box",
+        "hat"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261222-040",
+      "level": "Menuju lancar",
+      "q": "The young runner took the ___ in the final lap.",
+      "why": "Idiom take the lead = memimpin/memimpin lomba.",
+      "opts": [
+        "lead",
+        "front",
+        "head"
+      ],
+      "a": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "r20261222-a01",
+      "level": "Dasar",
+      "title": "The Lost Umbrella",
+      "body": [
+        "It is raining hard on Monday morning. Ani takes her blue umbrella to school. She keeps it beside her bag all day.",
+        "On the bus home, Ani is tired. She gets off at her stop and forgets the umbrella under the seat. At home, she remembers it and feels sad.",
+        "The next morning, the bus driver, Pak Umar, waits at the stop. He gives the blue umbrella back to Ani. She says thank you many times."
+      ],
+      "gloss": {
+        "raining": "hujan",
+        "umbrella": "payung",
+        "beside": "di samping",
+        "forgets": "lupa",
+        "seat": "kursi",
+        "driver": "sopir"
+      },
+      "qs": [
+        {
+          "q": "What does Ani leave on the bus?",
+          "opts": [
+            "Her bag",
+            "Her shoes",
+            "Her umbrella"
+          ],
+          "a": 2
+        },
+        {
+          "q": "What is the weather like on Monday?",
+          "opts": [
+            "It is raining hard",
+            "It is very hot",
+            "It is snowing"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Who returns the umbrella to Ani?",
+          "opts": [
+            "Her teacher",
+            "The bus driver",
+            "Her mother"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "r20261222-a02",
+      "level": "Menengah",
+      "title": "The Village's First Internet Tower",
+      "body": [
+        "For years, the village of Oelbubuk in the hills of Timor had no phone signal. Students had to walk to the top of a hill to send a message.",
+        "Two years ago, a village cooperative collected small monthly payments from seventy families. With the money, they bought a small internet tower and paid a technician to install it.",
+        "Now the signal reaches most of the village. The school has started an evening computer class, and the farmers check the price of coffee before they sell. The cooperative plans to buy four more computers next year."
+      ],
+      "gloss": {
+        "signal": "sinyal",
+        "hills": "perbukitan",
+        "cooperative": "koperasi",
+        "payments": "iuran/pembayaran",
+        "technician": "teknisi",
+        "install": "memasang",
+        "reach": "menjangkau"
+      },
+      "qs": [
+        {
+          "q": "What did the village not have before?",
+          "opts": [
+            "A school",
+            "Clean water",
+            "A phone signal"
+          ],
+          "a": 2
+        },
+        {
+          "q": "Who paid for the internet tower?",
+          "opts": [
+            "The government",
+            "A village cooperative",
+            "A foreign company"
+          ],
+          "a": 1
+        },
+        {
+          "q": "How do the farmers benefit from the internet?",
+          "opts": [
+            "They can sell their land",
+            "They can buy new trucks",
+            "They can check coffee prices"
+          ],
+          "a": 2
+        }
+      ]
+    }
+  ]
+}
