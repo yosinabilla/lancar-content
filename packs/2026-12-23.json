@@ -1,0 +1,581 @@
+{
+  "date": "2026-12-23",
+  "bank": [
+    {
+      "id": "r20261223-001",
+      "level": "Dasar",
+      "q": "A ___ makes and repairs clothes.",
+      "why": "Tailor = penjahit; baker = pembuat roti.",
+      "opts": [
+        "tailor",
+        "baker",
+        "driver"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261223-002",
+      "level": "Dasar",
+      "q": "We carry our books in a ___.",
+      "why": "Buku dibawa di tas (bag).",
+      "opts": [
+        "cup",
+        "bag",
+        "plate"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261223-003",
+      "level": "Dasar",
+      "q": "The opposite of 'hard' (keras) is ___.",
+      "why": "Lawan kata hard (keras) adalah soft (lembut).",
+      "opts": [
+        "heavy",
+        "strong",
+        "soft"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261223-004",
+      "level": "Dasar",
+      "q": "My father ___ the grass every Sunday.",
+      "why": "Subjek my father memakai cuts (present simple).",
+      "opts": [
+        "cuts",
+        "cut",
+        "cutting"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261223-005",
+      "level": "Dasar",
+      "q": "A ___ has a horn on its nose.",
+      "why": "Badak (rhino) bertanduk di hidungnya.",
+      "opts": [
+        "sheep",
+        "hen",
+        "rhino"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261223-006",
+      "level": "Dasar",
+      "q": "He ___ the rubbish into the bin.",
+      "why": "Subjek he memakai puts (present simple).",
+      "opts": [
+        "puts",
+        "put",
+        "putting"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261223-007",
+      "level": "Dasar",
+      "q": "___ time do you have lunch? - At one.",
+      "why": "Menanyakan jam: What time.",
+      "opts": [
+        "Who",
+        "What",
+        "Where"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261223-008",
+      "level": "Dasar",
+      "q": "The teacher is ___ the door.",
+      "why": "Setelah is, kata kerja memakai bentuk -ing: opening.",
+      "opts": [
+        "open",
+        "opens",
+        "opening"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261223-009",
+      "level": "Dasar",
+      "q": "Seven times three is ___.",
+      "why": "7 x 3 = 21 (twenty-one).",
+      "opts": [
+        "twenty",
+        "twenty-one",
+        "twenty-two"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261223-010",
+      "level": "Dasar",
+      "q": "We use a ___ to keep our pencils.",
+      "why": "Pensil disimpan di kotak pensil (pencil case).",
+      "opts": [
+        "pillow",
+        "plate",
+        "pencil case"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261223-011",
+      "level": "Menengah",
+      "q": "We ___ the match on Saturday.",
+      "why": "Saturday yang sudah lewat = lampau: lost.",
+      "opts": [
+        "lost",
+        "lose",
+        "losing"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261223-012",
+      "level": "Menengah",
+      "q": "This room is ___ than the one upstairs.",
+      "why": "Perbandingan dua ruangan: darker + than.",
+      "opts": [
+        "dark",
+        "darker",
+        "darkest"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261223-013",
+      "level": "Menengah",
+      "q": "She has been studying ___ she came home.",
+      "why": "Since + klausa waktu (sejak pulang).",
+      "opts": [
+        "since",
+        "for",
+        "during"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261223-014",
+      "level": "Menengah",
+      "q": "She is proud ___ her brother.",
+      "why": "Proud of = bangga pada.",
+      "opts": [
+        "for",
+        "of",
+        "at"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261223-015",
+      "level": "Menengah",
+      "q": "There is ___ water in the bottle, so we must refill it.",
+      "why": "Water tak terhitung; little = sedikit (hampir tidak ada).",
+      "opts": [
+        "few",
+        "many",
+        "little"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261223-016",
+      "level": "Menengah",
+      "q": "Please ___ the door when you leave.",
+      "why": "Kalimat perintah memakai bentuk dasar: close.",
+      "opts": [
+        "close",
+        "closes",
+        "closing"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261223-017",
+      "level": "Menengah",
+      "q": "She ___ up the phone and called her mother.",
+      "why": "Pick up = mengangkat; kejadian lampau: picked.",
+      "opts": [
+        "pick",
+        "picking",
+        "picked"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261223-018",
+      "level": "Menengah",
+      "q": "The children ___ after the dog.",
+      "why": "Run after = mengejar; bentuk past: ran.",
+      "opts": [
+        "ran",
+        "run",
+        "running"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261223-019",
+      "level": "Menengah",
+      "q": "If you practice every day, you ___ better.",
+      "why": "First conditional: if + present, will + verb.",
+      "opts": [
+        "would get",
+        "will get",
+        "got"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261223-020",
+      "level": "Menengah",
+      "q": "He is the ___ of the two brothers.",
+      "why": "Perbandingan dua orang memakai comparative: taller.",
+      "opts": [
+        "tall",
+        "tallest",
+        "taller"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261223-021",
+      "level": "Menengah atas",
+      "q": "A decision ___ by the committee tomorrow.",
+      "why": "Future pasif: will be + past participle.",
+      "opts": [
+        "will make",
+        "will be made",
+        "is making"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261223-022",
+      "level": "Menengah atas",
+      "q": "If he ___ more careful, he wouldn't have crashed.",
+      "why": "Third conditional: if + past perfect, would have + participle.",
+      "opts": [
+        "was",
+        "is",
+        "had been"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261223-023",
+      "level": "Menengah atas",
+      "q": "The day ___ we met was rainy.",
+      "why": "The day when = hari ketika (klausa relatif waktu).",
+      "opts": [
+        "when",
+        "which",
+        "that"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261223-024",
+      "level": "Menengah atas",
+      "q": "I regret ___ so much money on clothes.",
+      "why": "Regret + verb-ing untuk penyesalan atas kejadian lampau.",
+      "opts": [
+        "to spend",
+        "spending",
+        "spend"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261223-025",
+      "level": "Menengah atas",
+      "q": "___ the fact that he was injured, he finished the race.",
+      "why": "Despite the fact that = meskipun (diikuti klausa penuh).",
+      "opts": [
+        "Despite",
+        "Although",
+        "Because"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261223-026",
+      "level": "Menengah atas",
+      "q": "Not once ___ he apologize for the delay.",
+      "why": "Inversi setelah Not once di awal kalimat: Not once did he apologize.",
+      "opts": [
+        "has",
+        "did",
+        "was"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261223-027",
+      "level": "Menengah atas",
+      "q": "The committee is expected ___ its decision today.",
+      "why": "Be expected to + verb dasar.",
+      "opts": [
+        "announcing",
+        "announce",
+        "to announce"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261223-028",
+      "level": "Menengah atas",
+      "q": "There is little chance of ___ the deadline.",
+      "why": "Chance of diikuti verb-ing.",
+      "opts": [
+        "meeting",
+        "meet",
+        "to meet"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261223-029",
+      "level": "Menengah atas",
+      "q": "He would sooner ___ at home than go out tonight.",
+      "why": "Would sooner + verb dasar (tanpa to).",
+      "opts": [
+        "to stay",
+        "staying",
+        "stay"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261223-030",
+      "level": "Menengah atas",
+      "q": "The news ___ us all by surprise.",
+      "why": "Take by surprise = mengejutkan; bentuk past: took.",
+      "opts": [
+        "took",
+        "take",
+        "taking"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261223-031",
+      "level": "Menuju lancar",
+      "q": "The new rule is meant to level the playing ___ .",
+      "why": "Idiom level the playing field = membuat persaingan adil.",
+      "opts": [
+        "ground",
+        "field",
+        "court"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261223-032",
+      "level": "Menuju lancar",
+      "q": "The patient is not out of the ___ yet.",
+      "why": "Idiom out of the woods = sudah lepas dari bahaya.",
+      "opts": [
+        "forest",
+        "trees",
+        "woods"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261223-033",
+      "level": "Menuju lancar",
+      "q": "He is always crying ___ about small problems.",
+      "why": "Idiom cry wolf = berpura-pura minta tolong sehingga tidak dipercaya lagi.",
+      "opts": [
+        "dog",
+        "wolf",
+        "cat"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261223-034",
+      "level": "Menuju lancar",
+      "q": "The runner hit the ___ at kilometre thirty.",
+      "why": "Idiom hit the wall = kehabisan tenaga tiba-tiba.",
+      "opts": [
+        "fence",
+        "road",
+        "wall"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261223-035",
+      "level": "Menuju lancar",
+      "q": "The manager jumped ___ when the deal was signed.",
+      "why": "Idiom jump ship = meninggalkan pekerjaan/tim.",
+      "opts": [
+        "ship",
+        "boat",
+        "train"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261223-036",
+      "level": "Menuju lancar",
+      "q": "His constant complaining really gets my ___.",
+      "why": "Idiom get someone's goat = membuat seseorang kesal.",
+      "opts": [
+        "sheep",
+        "goat",
+        "cow"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261223-037",
+      "level": "Menuju lancar",
+      "q": "By ignoring the warnings, he was digging his own ___.",
+      "why": "Idiom dig one's own grave = mencelakakan diri sendiri.",
+      "opts": [
+        "grave",
+        "hole",
+        "pit"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261223-038",
+      "level": "Menuju lancar",
+      "q": "The company is hedging its ___ by opening two new markets.",
+      "why": "Idiom hedge one's bets = mengurangi risiko dengan beberapa pilihan.",
+      "opts": [
+        "risks",
+        "bets",
+        "options"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261223-039",
+      "level": "Menuju lancar",
+      "q": "The team finally waved the white ___ .",
+      "why": "Idiom wave the white flag = menyerah.",
+      "opts": [
+        "cloth",
+        "paper",
+        "flag"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261223-040",
+      "level": "Menuju lancar",
+      "q": "She took the ___ between her teeth and finished the project.",
+      "why": "Idiom take the bit between one's teeth = bertindak tegas dan cepat.",
+      "opts": [
+        "bit",
+        "rope",
+        "stick"
+      ],
+      "a": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "r20261223-a01",
+      "level": "Dasar",
+      "title": "The Class Photo",
+      "body": [
+        "On Friday, Class Two takes a photo together. Everyone must wear a white shirt.",
+        "Andi comes to school in a blue shirt. He forgot about the photo. He feels worried.",
+        "His teacher, Miss Rina, finds a white shirt in the lost-and-found box. Andi puts it on, and the photo is taken. He smiles in the front row."
+      ],
+      "gloss": {
+        "photo": "foto",
+        "wear": "memakai",
+        "forgot": "lupa",
+        "worried": "khawatir",
+        "lost-and-found": "barang temuan",
+        "front row": "barisan depan"
+      },
+      "qs": [
+        {
+          "q": "What day is the class photo?",
+          "opts": [
+            "On Monday",
+            "On Sunday",
+            "On Friday"
+          ],
+          "a": 2
+        },
+        {
+          "q": "What does Andi forget to wear?",
+          "opts": [
+            "A white shirt",
+            "Black shoes",
+            "A tie"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Who gives Andi a shirt?",
+          "opts": [
+            "His mother",
+            "His teacher",
+            "His friend"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "r20261223-a02",
+      "level": "Menengah",
+      "title": "The Repair Café in Bandung",
+      "body": [
+        "Every Sunday morning, people come to a small café in Bandung carrying broken lamps, fans, kettles, and torn clothes. They do not come for coffee.",
+        "The café is a repair café, started two years ago by three friends who were tired of seeing usable things thrown away. Volunteers with different skills fix the items for free, and the owners only pay for spare parts.",
+        "Last year, the volunteers repaired more than four hundred items. Now twenty volunteers help, and two other towns have asked them how to start their own repair café."
+      ],
+      "gloss": {
+        "repair": "memperbaiki",
+        "kettles": "ketel",
+        "torn": "robek",
+        "thrown away": "dibuang",
+        "volunteers": "relawan",
+        "spare parts": "suku cadang"
+      },
+      "qs": [
+        {
+          "q": "What do people bring to the repair café?",
+          "opts": [
+            "Food and drinks",
+            "Books to sell",
+            "Broken things like lamps and fans"
+          ],
+          "a": 2
+        },
+        {
+          "q": "Who fixes the items?",
+          "opts": [
+            "The café owner",
+            "Volunteers with different skills",
+            "The city government"
+          ],
+          "a": 1
+        },
+        {
+          "q": "When is the repair café open for repairs?",
+          "opts": [
+            "Every Friday evening",
+            "Once a month",
+            "Every Sunday morning"
+          ],
+          "a": 2
+        }
+      ]
+    }
+  ]
+}
