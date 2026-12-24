@@ -1,0 +1,580 @@
+{
+  "date": "2026-12-24",
+  "bank": [
+    {
+      "id": "r20261224-001",
+      "level": "Dasar",
+      "q": "A ___ works in a library.",
+      "why": "Librarian = pustakawan.",
+      "opts": [
+        "librarian",
+        "farmer",
+        "pilot"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261224-002",
+      "level": "Dasar",
+      "q": "We keep the room cool with a ___.",
+      "why": "Ruangan didinginkan dengan kipas (fan).",
+      "opts": [
+        "lamp",
+        "fan",
+        "clock"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261224-003",
+      "level": "Dasar",
+      "q": "The opposite of 'brave' is ___.",
+      "why": "Lawan kata brave (berani) adalah afraid (takut).",
+      "opts": [
+        "angry",
+        "happy",
+        "afraid"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261224-004",
+      "level": "Dasar",
+      "q": "My sister ___ the violin in the school band.",
+      "why": "Subjek my sister memakai plays.",
+      "opts": [
+        "plays",
+        "play",
+        "playing"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261224-005",
+      "level": "Dasar",
+      "q": "A ___ sleeps during the day and hunts at night.",
+      "why": "Burung hantu (owl) tidur siang dan berburu malam.",
+      "opts": [
+        "hen",
+        "duck",
+        "owl"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261224-006",
+      "level": "Dasar",
+      "q": "The baby ___ when he is hungry.",
+      "why": "Subjek the baby memakai cries.",
+      "opts": [
+        "cries",
+        "cry",
+        "crying"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261224-007",
+      "level": "Dasar",
+      "q": "___ you like ice cream? - Yes, I do.",
+      "why": "Subjek you memakai Do pada pertanyaan present simple.",
+      "opts": [
+        "Does",
+        "Do",
+        "Are"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261224-008",
+      "level": "Dasar",
+      "q": "The dog is ___ in the garden.",
+      "why": "Setelah is, kata kerja memakai bentuk -ing: running.",
+      "opts": [
+        "run",
+        "runs",
+        "running"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261224-009",
+      "level": "Dasar",
+      "q": "Eight times two is ___.",
+      "why": "8 x 2 = 16 (sixteen).",
+      "opts": [
+        "fourteen",
+        "sixteen",
+        "eighteen"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261224-010",
+      "level": "Dasar",
+      "q": "We use a ___ to wash the dishes.",
+      "why": "Mencuci piring dengan spons (sponge).",
+      "opts": [
+        "comb",
+        "pillow",
+        "sponge"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261224-011",
+      "level": "Menengah",
+      "q": "They ___ a new restaurant last month.",
+      "why": "Last month = lampau: opened.",
+      "opts": [
+        "opened",
+        "open",
+        "opening"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261224-012",
+      "level": "Menengah",
+      "q": "This box is ___ than that one.",
+      "why": "Perbandingan dua kotak: bigger + than.",
+      "opts": [
+        "big",
+        "bigger",
+        "biggest"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261224-013",
+      "level": "Menengah",
+      "q": "He ___ his keys while he was running.",
+      "why": "Kejadian lampau: dropped.",
+      "opts": [
+        "dropped",
+        "drop",
+        "dropping"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261224-014",
+      "level": "Menengah",
+      "q": "I am sorry ___ the mistake.",
+      "why": "Sorry for + hal yang disesali.",
+      "opts": [
+        "of",
+        "for",
+        "at"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261224-015",
+      "level": "Menengah",
+      "q": "She has ___ money than her sister.",
+      "why": "Perbandingan jumlah: more + kata benda.",
+      "opts": [
+        "most",
+        "much",
+        "more"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261224-016",
+      "level": "Menengah",
+      "q": "Please ___ your name here.",
+      "why": "Kalimat perintah memakai bentuk dasar: sign.",
+      "opts": [
+        "sign",
+        "signs",
+        "signing"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261224-017",
+      "level": "Menengah",
+      "q": "He ___ up the word in the dictionary.",
+      "why": "Look up = mencari arti; bentuk past: looked.",
+      "opts": [
+        "look",
+        "looking",
+        "looked"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261224-018",
+      "level": "Menengah",
+      "q": "The teacher ___ out the papers to the students.",
+      "why": "Hand out = membagikan; bentuk past: handed.",
+      "opts": [
+        "handed",
+        "hand",
+        "handing"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261224-019",
+      "level": "Menengah",
+      "q": "If you ___ hard, you will succeed.",
+      "why": "First conditional: if + present simple.",
+      "opts": [
+        "worked",
+        "work",
+        "will work"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261224-020",
+      "level": "Menengah",
+      "q": "That was the ___ day of my life.",
+      "why": "Superlatif: the happiest.",
+      "opts": [
+        "happy",
+        "happier",
+        "happiest"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261224-021",
+      "level": "Menengah atas",
+      "q": "The new library ___ next year.",
+      "why": "Future pasif: will be + past participle.",
+      "opts": [
+        "will open",
+        "will be opened",
+        "is opening"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261224-022",
+      "level": "Menengah atas",
+      "q": "If she ___ the email, she would have replied.",
+      "why": "Third conditional: if + past perfect, would have + participle.",
+      "opts": [
+        "saw",
+        "sees",
+        "had seen"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261224-023",
+      "level": "Menengah atas",
+      "q": "___ he said surprised everyone.",
+      "why": "What he said = apa yang dia katakan (klausa subjek).",
+      "opts": [
+        "What",
+        "That",
+        "Which"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261224-024",
+      "level": "Menengah atas",
+      "q": "They prevented him from ___ the room.",
+      "why": "Prevent someone from + verb-ing.",
+      "opts": [
+        "enter",
+        "entering",
+        "to enter"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261224-025",
+      "level": "Menengah atas",
+      "q": "Had I ___ the truth, I would have acted differently.",
+      "why": "Inversi conditional 3: Had I known = If I had known.",
+      "opts": [
+        "known",
+        "know",
+        "knew"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261224-026",
+      "level": "Menengah atas",
+      "q": "Not only ___ he late, but he also forgot the file.",
+      "why": "Inversi setelah Not only: Not only was he late.",
+      "opts": [
+        "did",
+        "was",
+        "had"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261224-027",
+      "level": "Menengah atas",
+      "q": "The old man is difficult ___ .",
+      "why": "Difficult to please = sulit dibuat senang.",
+      "opts": [
+        "pleasing",
+        "please",
+        "to please"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261224-028",
+      "level": "Menengah atas",
+      "q": "By the time you read this, I ___ .",
+      "why": "Future perfect: will have + past participle.",
+      "opts": [
+        "will have left",
+        "will leave",
+        "have left"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261224-029",
+      "level": "Menengah atas",
+      "q": "There were so many people ___ we could not enter.",
+      "why": "Pola so many + noun + that ...",
+      "opts": [
+        "which",
+        "as",
+        "that"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261224-030",
+      "level": "Menengah atas",
+      "q": "He would rather ___ than apologize.",
+      "why": "Would rather + verb dasar.",
+      "opts": [
+        "resign",
+        "to resign",
+        "resigning"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261224-031",
+      "level": "Menuju lancar",
+      "q": "She did the lion's ___ of the work.",
+      "why": "Idiom the lion's share = bagian terbesar.",
+      "opts": [
+        "part",
+        "share",
+        "piece"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261224-032",
+      "level": "Menuju lancar",
+      "q": "The plan is still on the drawing ___ .",
+      "why": "Idiom on the drawing board = masih dalam perencanaan.",
+      "opts": [
+        "table",
+        "desk",
+        "board"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261224-033",
+      "level": "Menuju lancar",
+      "q": "After two good years, the company is finally in the ___ .",
+      "why": "In the black = untung; in the red = merugi.",
+      "opts": [
+        "red",
+        "black",
+        "blue"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261224-034",
+      "level": "Menuju lancar",
+      "q": "The team is on a ___ after three straight wins.",
+      "why": "Idiom on a roll = sedang berturut-turut berhasil.",
+      "opts": [
+        "spin",
+        "turn",
+        "roll"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261224-035",
+      "level": "Menuju lancar",
+      "q": "The good news was music to my ___ .",
+      "why": "Idiom music to one's ears = kabar yang sangat menyenangkan.",
+      "opts": [
+        "ears",
+        "eyes",
+        "hands"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261224-036",
+      "level": "Menuju lancar",
+      "q": "He has a green ___ when it comes to gardening.",
+      "why": "Idiom a green thumb = pandai bercocok tanam.",
+      "opts": [
+        "finger",
+        "thumb",
+        "hand"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261224-037",
+      "level": "Menuju lancar",
+      "q": "She is in the ___ of her career.",
+      "why": "Idiom in the prime of = di masa puncak.",
+      "opts": [
+        "prime",
+        "best",
+        "top"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261224-038",
+      "level": "Menuju lancar",
+      "q": "The situation went from bad to ___ .",
+      "why": "Idiom from bad to worse = makin buruk.",
+      "opts": [
+        "bad",
+        "worse",
+        "worst"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261224-039",
+      "level": "Menuju lancar",
+      "q": "She was over the ___ when she heard the news.",
+      "why": "Idiom over the moon = sangat bahagia.",
+      "opts": [
+        "sun",
+        "sky",
+        "moon"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261224-040",
+      "level": "Menuju lancar",
+      "q": "The two managers are at ___ over the budget.",
+      "why": "Idiom at loggerheads = berselisih keras.",
+      "opts": [
+        "loggerheads",
+        "heads",
+        "odds"
+      ],
+      "a": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "r20261224-a01",
+      "level": "Dasar",
+      "title": "The Rainy Season Snack Stall",
+      "body": [
+        "Every afternoon in the rainy season, Bu Tuti opens her small snack stall near the school gate. She sells fried bananas and hot tea.",
+        "When the rain starts, students wait under the plastic tent beside her stall. Bu Tuti gives them warm tea while they wait for the rain to stop.",
+        "Her stall is always busy in December. The students say her fried bananas are the best in the village."
+      ],
+      "gloss": {
+        "rainy season": "musim hujan",
+        "stall": "warung",
+        "tent": "tenda",
+        "warm": "hangat",
+        "busy": "ramai"
+      },
+      "qs": [
+        {
+          "q": "What does Bu Tuti sell?",
+          "opts": [
+            "Rice and soup",
+            "Bread and milk",
+            "Fried bananas and hot tea"
+          ],
+          "a": 2
+        },
+        {
+          "q": "When does it rain?",
+          "opts": [
+            "Every afternoon",
+            "Every morning",
+            "Only at night"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Where do the students wait for the rain to stop?",
+          "opts": [
+            "Inside the classroom",
+            "Under the plastic tent",
+            "At the bus stop"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "r20261224-a02",
+      "level": "Menengah",
+      "title": "The Library on Wheels",
+      "body": [
+        "Pak Iwan lives in a village in West Java. In 2019, he noticed that many children in the hills had no books at home and no way to reach the town library.",
+        "He bought an old motorbike and built two wooden boxes for the back. Every Tuesday, he fills the boxes with storybooks and rides from village to village.",
+        "Today, about three hundred children borrow books from him each month. Two teachers now help him, and a book publisher in Jakarta sends him new books twice a year."
+      ],
+      "gloss": {
+        "wheels": "roda",
+        "hills": "perbukitan",
+        "reach": "menjangkau",
+        "publisher": "penerbit",
+        "borrow": "meminjam",
+        "twice a year": "dua kali setahun"
+      },
+      "qs": [
+        {
+          "q": "What does Pak Iwan bring to the villages?",
+          "opts": [
+            "Food",
+            "Medicine",
+            "Books"
+          ],
+          "a": 2
+        },
+        {
+          "q": "How does he travel between villages?",
+          "opts": [
+            "By bus",
+            "By motorbike",
+            "On foot"
+          ],
+          "a": 1
+        },
+        {
+          "q": "How many children borrow books each month?",
+          "opts": [
+            "About thirty",
+            "About three thousand",
+            "About three hundred"
+          ],
+          "a": 2
+        }
+      ]
+    }
+  ]
+}
