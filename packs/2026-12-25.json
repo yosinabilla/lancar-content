@@ -1,0 +1,580 @@
+{
+  "date": "2026-12-25",
+  "bank": [
+    {
+      "id": "r20261225-001",
+      "level": "Dasar",
+      "q": "A ___ makes shoes.",
+      "why": "Shoemaker = pembuat sepatu.",
+      "opts": [
+        "shoemaker",
+        "baker",
+        "nurse"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261225-002",
+      "level": "Dasar",
+      "q": "We put our rubbish in the ___.",
+      "why": "Sampah dibuang ke tempat sampah (bin).",
+      "opts": [
+        "cup",
+        "bin",
+        "box"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261225-003",
+      "level": "Dasar",
+      "q": "The opposite of 'lend' is ___.",
+      "why": "Lawan kata lend (meminjamkan) adalah borrow (meminjam).",
+      "opts": [
+        "give",
+        "buy",
+        "borrow"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261225-004",
+      "level": "Dasar",
+      "q": "My grandmother ___ flowers in her garden.",
+      "why": "Subjek my grandmother memakai grows.",
+      "opts": [
+        "grows",
+        "grow",
+        "growing"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261225-005",
+      "level": "Dasar",
+      "q": "A ___ has a bushy tail and howls at night.",
+      "why": "Serigala (wolf) berekor lebat dan melolong malam.",
+      "opts": [
+        "sheep",
+        "hen",
+        "wolf"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261225-006",
+      "level": "Dasar",
+      "q": "The students ___ their uniforms every Monday.",
+      "why": "Subjek jamak memakai bentuk dasar: wear.",
+      "opts": [
+        "wear",
+        "wears",
+        "wearing"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261225-007",
+      "level": "Dasar",
+      "q": "___ is the weather like today? - It is cloudy.",
+      "why": "What is the weather like = bagaimana cuacanya.",
+      "opts": [
+        "Who",
+        "What",
+        "Where"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261225-008",
+      "level": "Dasar",
+      "q": "My mother is ___ a cake in the kitchen.",
+      "why": "Setelah is, kata kerja memakai bentuk -ing: baking.",
+      "opts": [
+        "bake",
+        "bakes",
+        "baking"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261225-009",
+      "level": "Dasar",
+      "q": "Six times three is ___.",
+      "why": "6 x 3 = 18 (eighteen).",
+      "opts": [
+        "sixteen",
+        "eighteen",
+        "twenty"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261225-010",
+      "level": "Dasar",
+      "q": "We use a ___ to clean our teeth.",
+      "why": "Menyikat gigi dengan sikat gigi (toothbrush).",
+      "opts": [
+        "comb",
+        "spoon",
+        "toothbrush"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261225-011",
+      "level": "Menengah",
+      "q": "We ___ the concert last night.",
+      "why": "Last night = lampau: enjoyed.",
+      "opts": [
+        "enjoyed",
+        "enjoy",
+        "enjoying"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261225-012",
+      "level": "Menengah",
+      "q": "This jacket is ___ than mine.",
+      "why": "Perbandingan dua jaket: warmer + than.",
+      "opts": [
+        "warm",
+        "warmer",
+        "warmest"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261225-013",
+      "level": "Menengah",
+      "q": "They have ___ married for ten years.",
+      "why": "Present perfect: have been + past participle.",
+      "opts": [
+        "been",
+        "be",
+        "being"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261225-014",
+      "level": "Menengah",
+      "q": "She is angry ___ her brother.",
+      "why": "Angry with (orang) = marah pada seseorang.",
+      "opts": [
+        "of",
+        "with",
+        "at"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261225-015",
+      "level": "Menengah",
+      "q": "He spends ___ money on books.",
+      "why": "Money tak terhitung; a lot of bisa untuk keduanya.",
+      "opts": [
+        "many",
+        "few",
+        "a lot of"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261225-016",
+      "level": "Menengah",
+      "q": "Please ___ quiet during the test.",
+      "why": "Kalimat perintah memakai bentuk dasar: be.",
+      "opts": [
+        "be",
+        "is",
+        "are"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261225-017",
+      "level": "Menengah",
+      "q": "He ___ off the bus at the wrong stop.",
+      "why": "Get off = turun; bentuk past: got.",
+      "opts": [
+        "get",
+        "getting",
+        "got"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261225-018",
+      "level": "Menengah",
+      "q": "The teacher ___ the lesson with a story.",
+      "why": "Bentuk past dari begin adalah began.",
+      "opts": [
+        "began",
+        "begin",
+        "beginning"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261225-019",
+      "level": "Menengah",
+      "q": "I will wait until he ___ .",
+      "why": "Setelah until untuk masa depan memakai present simple.",
+      "opts": [
+        "will come",
+        "comes",
+        "came"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261225-020",
+      "level": "Menengah",
+      "q": "This is the ___ restaurant in town.",
+      "why": "Superlatif kata panjang: the most popular.",
+      "opts": [
+        "more popular",
+        "popular",
+        "most popular"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261225-021",
+      "level": "Menengah atas",
+      "q": "If he had studied medicine, he ___ a doctor now.",
+      "why": "Mixed conditional: if + past perfect, would + verb (akibat sekarang).",
+      "opts": [
+        "would have been",
+        "would be",
+        "is"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261225-022",
+      "level": "Menengah atas",
+      "q": "It was his silence ___ hurt her most.",
+      "why": "Pola cleft sentence: It was his silence that ...",
+      "opts": [
+        "whose",
+        "what",
+        "that"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261225-023",
+      "level": "Menengah atas",
+      "q": "The manager is responsible for ___ the team.",
+      "why": "Responsible for diikuti verb-ing.",
+      "opts": [
+        "leading",
+        "lead",
+        "to lead"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261225-024",
+      "level": "Menengah atas",
+      "q": "Not until the end of the year ___ the results.",
+      "why": "Inversi setelah Not until di awal kalimat.",
+      "opts": [
+        "we will know",
+        "will we know",
+        "we knew"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261225-025",
+      "level": "Menengah atas",
+      "q": "The results are expected ___ tomorrow.",
+      "why": "Be expected + to be + past participle.",
+      "opts": [
+        "to be announced",
+        "announcing",
+        "announce"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261225-026",
+      "level": "Menengah atas",
+      "q": "By Friday, she ___ the report.",
+      "why": "Future perfect: will have + past participle.",
+      "opts": [
+        "finishes",
+        "will have finished",
+        "has finished"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261225-027",
+      "level": "Menengah atas",
+      "q": "He admitted ___ the mistake.",
+      "why": "Admit diikuti verb-ing.",
+      "opts": [
+        "to make",
+        "make",
+        "making"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261225-028",
+      "level": "Menengah atas",
+      "q": "The students are made ___ their phones at the door.",
+      "why": "Pasif dari make + object + verb: be made to + verb (to muncul kembali).",
+      "opts": [
+        "to leave",
+        "leave",
+        "leaving"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261225-029",
+      "level": "Menengah atas",
+      "q": "He objected to ___ the meeting on a Sunday.",
+      "why": "Object to diikuti verb-ing (holding).",
+      "opts": [
+        "hold",
+        "held",
+        "holding"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261225-030",
+      "level": "Menengah atas",
+      "q": "The film was so long ___ we left early.",
+      "why": "Pola so + adjective + that ...",
+      "opts": [
+        "that",
+        "than",
+        "when"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261225-031",
+      "level": "Menuju lancar",
+      "q": "He has been racking his ___ trying to solve the puzzle.",
+      "why": "Idiom rack one's brains = berpikir keras.",
+      "opts": [
+        "head",
+        "brains",
+        "hand"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261225-032",
+      "level": "Menuju lancar",
+      "q": "She was pulling the ___ over his eyes with that story.",
+      "why": "Idiom pull the wool over someone's eyes = menipu.",
+      "opts": [
+        "cloth",
+        "silk",
+        "wool"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261225-033",
+      "level": "Menuju lancar",
+      "q": "He spilled the ___ about the surprise party.",
+      "why": "Idiom spill the beans = membocorkan rahasia.",
+      "opts": [
+        "rice",
+        "beans",
+        "salt"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261225-034",
+      "level": "Menuju lancar",
+      "q": "He got the ___ after missing three deadlines.",
+      "why": "Idiom get the sack = dipecat.",
+      "opts": [
+        "bag",
+        "box",
+        "sack"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261225-035",
+      "level": "Menuju lancar",
+      "q": "The staff were kept in the ___ about the merger.",
+      "why": "Idiom keep someone in the dark = merahasiakan sesuatu.",
+      "opts": [
+        "dark",
+        "night",
+        "black"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261225-036",
+      "level": "Menuju lancar",
+      "q": "The manager was in the ___ seat during the interview.",
+      "why": "Idiom in the hot seat = dalam posisi yang ditekan/diperiksa.",
+      "opts": [
+        "warm",
+        "hot",
+        "hard"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261225-037",
+      "level": "Menuju lancar",
+      "q": "The apology let him off the ___ .",
+      "why": "Idiom off the hook = lepas dari tanggung jawab/masalah.",
+      "opts": [
+        "hook",
+        "rope",
+        "line"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261225-038",
+      "level": "Menuju lancar",
+      "q": "The team has been moving the ___ again this season.",
+      "why": "Idiom move the goalposts = mengubah aturan di tengah jalan.",
+      "opts": [
+        "goals",
+        "goalposts",
+        "posts"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261225-039",
+      "level": "Menuju lancar",
+      "q": "She turned the ___ on her opponent in the final set.",
+      "why": "Idiom turn the tables = membalikkan keadaan.",
+      "opts": [
+        "chairs",
+        "desks",
+        "tables"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261225-040",
+      "level": "Menuju lancar",
+      "q": "He has been ___ his options before deciding.",
+      "why": "Idiom weigh one's options = menimbang pilihan.",
+      "opts": [
+        "weighing",
+        "measuring",
+        "counting"
+      ],
+      "a": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "r20261225-a01",
+      "level": "Dasar",
+      "title": "The Broken Fan",
+      "body": [
+        "It is a very hot Sunday in Surabaya. The family sits in the living room with the fan on.",
+        "Suddenly the fan stops. The room becomes hot and everyone sweats. Andi's father takes the fan apart and finds a lot of dust inside.",
+        "He cleans the dust and puts the fan back together. Soon it turns again. The whole family claps and Andi brings cold water for his father."
+      ],
+      "gloss": {
+        "fan": "kipas angin",
+        "sweats": "berkeringat",
+        "takes apart": "membongkar",
+        "dust": "debu",
+        "claps": "bertepuk tangan"
+      },
+      "qs": [
+        {
+          "q": "Why does the family need the fan?",
+          "opts": [
+            "The room is dark",
+            "The food is warm",
+            "The day is very hot"
+          ],
+          "a": 2
+        },
+        {
+          "q": "Who fixes the fan?",
+          "opts": [
+            "Andi's father",
+            "Andi's mother",
+            "A technician"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What was wrong with the fan?",
+          "opts": [
+            "It had no plug",
+            "It was full of dust",
+            "It was too old to use"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "r20261225-a02",
+      "level": "Menengah",
+      "title": "The Women Who Grow Seaweed",
+      "body": [
+        "In a village on the coast of South Sulawesi, most families depend on seaweed. The women plant it in shallow water and dry it in the sun before selling it.",
+        "Three years ago, the price fell and many families lost money. A group of twelve women decided to work together. They rented a small warehouse, dried the seaweed properly, and contacted factories directly.",
+        "Now they sell about two tons every month at a better price. They also pay for a teacher to come twice a week, so their children can learn English after school."
+      ],
+      "gloss": {
+        "coast": "pantai",
+        "seaweed": "rumput laut",
+        "shallow": "dangkal",
+        "warehouse": "gudang",
+        "directly": "langsung",
+        "price": "harga"
+      },
+      "qs": [
+        {
+          "q": "What do the women grow?",
+          "opts": [
+            "Rice",
+            "Coffee",
+            "Seaweed"
+          ],
+          "a": 2
+        },
+        {
+          "q": "Why did they form a group?",
+          "opts": [
+            "The village had no boats",
+            "The price of seaweed fell",
+            "The factory closed"
+          ],
+          "a": 1
+        },
+        {
+          "q": "How do they sell their seaweed now?",
+          "opts": [
+            "At the village market",
+            "To tourists on the beach",
+            "Directly to factories"
+          ],
+          "a": 2
+        }
+      ]
+    }
+  ]
+}
