@@ -1,0 +1,580 @@
+{
+  "date": "2026-12-26",
+  "bank": [
+    {
+      "id": "r20261226-001",
+      "level": "Dasar",
+      "q": "My sister ___ a new bag yesterday.",
+      "why": "Yesterday = lampau: bought.",
+      "opts": [
+        "bought",
+        "buy",
+        "buys"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261226-002",
+      "level": "Dasar",
+      "q": "There ___ two cats under the table.",
+      "why": "Dua kucing (jamak) memakai are.",
+      "opts": [
+        "is",
+        "are",
+        "was"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261226-003",
+      "level": "Dasar",
+      "q": "A ___ flies people to another city.",
+      "why": "Pilot menerbangkan pesawat.",
+      "opts": [
+        "chef",
+        "farmer",
+        "pilot"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261226-004",
+      "level": "Dasar",
+      "q": "We brush our ___ before bed.",
+      "why": "Bentuk jamak dari tooth adalah teeth.",
+      "opts": [
+        "teeth",
+        "tooth",
+        "tooths"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261226-005",
+      "level": "Dasar",
+      "q": "She ___ not like coffee.",
+      "why": "Kalimat negatif subjek she: does not.",
+      "opts": [
+        "do",
+        "is",
+        "does"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261226-006",
+      "level": "Dasar",
+      "q": "My uncle is my father's ___ .",
+      "why": "Paman adalah saudara laki-laki ayah (brother).",
+      "opts": [
+        "brother",
+        "cousin",
+        "niece"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261226-007",
+      "level": "Dasar",
+      "q": "We buy medicine at the ___ .",
+      "why": "Obat dibeli di apotek (pharmacy).",
+      "opts": [
+        "bakery",
+        "pharmacy",
+        "library"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261226-008",
+      "level": "Dasar",
+      "q": "___ you help me, please?",
+      "why": "Meminta bantuan: Can you help me?",
+      "opts": [
+        "Are",
+        "Do",
+        "Can"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261226-009",
+      "level": "Dasar",
+      "q": "He is ___ his homework now.",
+      "why": "Do homework, bukan make homework.",
+      "opts": [
+        "making",
+        "doing",
+        "taking"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261226-010",
+      "level": "Dasar",
+      "q": "The book is ___ the shelf.",
+      "why": "Buku di atas rak: on the shelf.",
+      "opts": [
+        "in",
+        "at",
+        "on"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261226-011",
+      "level": "Menengah",
+      "q": "She has lived here ___ 2019.",
+      "why": "Since dipakai dengan titik waktu (2019).",
+      "opts": [
+        "since",
+        "for",
+        "from"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261226-012",
+      "level": "Menengah",
+      "q": "He is the man ___ car was stolen.",
+      "why": "Whose menunjukkan kepemilikan (mobilnya).",
+      "opts": [
+        "who",
+        "whose",
+        "which"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261226-013",
+      "level": "Menengah",
+      "q": "I'd rather ___ at home tonight.",
+      "why": "Would rather diikuti bentuk dasar (stay).",
+      "opts": [
+        "stay",
+        "staying",
+        "to stay"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261226-014",
+      "level": "Menengah",
+      "q": "The film ___ at eight o'clock.",
+      "why": "Jadwal tetap, subjek tunggal: starts.",
+      "opts": [
+        "start",
+        "starts",
+        "is start"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261226-015",
+      "level": "Menengah",
+      "q": "We were tired, ___ we finished the work.",
+      "why": "Dua hal berlawanan digabung dengan but.",
+      "opts": [
+        "so",
+        "because",
+        "but"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261226-016",
+      "level": "Menengah",
+      "q": "She asked me ___ I was hungry.",
+      "why": "Pertanyaan tidak langsung memakai if.",
+      "opts": [
+        "if",
+        "that",
+        "what"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261226-017",
+      "level": "Menengah",
+      "q": "He has ___ finished his dinner.",
+      "why": "Kalimat positif present perfect: already.",
+      "opts": [
+        "yet",
+        "still",
+        "already"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261226-018",
+      "level": "Menengah",
+      "q": "They ___ to Bali last year.",
+      "why": "Last year = lampau: went.",
+      "opts": [
+        "went",
+        "go",
+        "have gone"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261226-019",
+      "level": "Menengah",
+      "q": "My phone is ___ than yours.",
+      "why": "Perbandingan tidak beraturan: good - better.",
+      "opts": [
+        "good",
+        "better",
+        "best"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261226-020",
+      "level": "Menengah",
+      "q": "We must ___ the rules.",
+      "why": "Setelah must memakai bentuk dasar: follow.",
+      "opts": [
+        "follows",
+        "following",
+        "follow"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261226-021",
+      "level": "Menengah atas",
+      "q": "Hardly ___ the room when the phone rang.",
+      "why": "Inversi setelah hardly di awal: had he entered.",
+      "opts": [
+        "he had entered",
+        "had he entered",
+        "did he enter"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261226-022",
+      "level": "Menengah atas",
+      "q": "The proposal ___ by the committee yesterday.",
+      "why": "Pasif lampau: was + past participle.",
+      "opts": [
+        "rejected",
+        "has rejected",
+        "was rejected"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261226-023",
+      "level": "Menengah atas",
+      "q": "She would rather you ___ nothing about it.",
+      "why": "Would rather + subjek + bentuk lampau (said).",
+      "opts": [
+        "said",
+        "say",
+        "says"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261226-024",
+      "level": "Menengah atas",
+      "q": "It is essential that every member ___ present.",
+      "why": "Subjunctive setelah it is essential that: be.",
+      "opts": [
+        "was",
+        "be",
+        "will be"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261226-025",
+      "level": "Menengah atas",
+      "q": "The more you practise, ___ you become.",
+      "why": "Pola the more ... the better ...",
+      "opts": [
+        "the better",
+        "the best",
+        "better"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261226-026",
+      "level": "Menengah atas",
+      "q": "He denied ___ the window.",
+      "why": "Deny diikuti verb-ing.",
+      "opts": [
+        "to break",
+        "breaking",
+        "break"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261226-027",
+      "level": "Menengah atas",
+      "q": "Only after the meeting ___ the news.",
+      "why": "Inversi setelah only after: did we hear.",
+      "opts": [
+        "we heard",
+        "we did hear",
+        "did we hear"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261226-028",
+      "level": "Menengah atas",
+      "q": "The house ___ roof is red belongs to my aunt.",
+      "why": "Whose + benda milik (roof).",
+      "opts": [
+        "whose",
+        "which",
+        "of which"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261226-029",
+      "level": "Menengah atas",
+      "q": "Despite ___ hard, he failed the test.",
+      "why": "Despite diikuti verb-ing.",
+      "opts": [
+        "to work",
+        "work",
+        "working"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261226-030",
+      "level": "Menengah atas",
+      "q": "Not only ___ late, but he also forgot the file.",
+      "why": "Inversi setelah not only: was he.",
+      "opts": [
+        "was he",
+        "he was",
+        "did he"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261226-031",
+      "level": "Menuju lancar",
+      "q": "The plan is still up in the ___ .",
+      "why": "Idiom up in the air = belum pasti.",
+      "opts": [
+        "sky",
+        "air",
+        "cloud"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261226-032",
+      "level": "Menuju lancar",
+      "q": "He let the cat out of the ___ .",
+      "why": "Idiom let the cat out of the bag = membocorkan rahasia.",
+      "opts": [
+        "box",
+        "cup",
+        "bag"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261226-033",
+      "level": "Menuju lancar",
+      "q": "She has a lot on her ___ at work.",
+      "why": "Idiom have a lot on one's plate = banyak pekerjaan.",
+      "opts": [
+        "table",
+        "plate",
+        "dish"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261226-034",
+      "level": "Menuju lancar",
+      "q": "After midnight they decided to call it a ___ .",
+      "why": "Idiom call it a day = berhenti bekerja untuk hari itu.",
+      "opts": [
+        "night",
+        "time",
+        "day"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261226-035",
+      "level": "Menuju lancar",
+      "q": "If he thinks I will agree, he is barking up the wrong ___ .",
+      "why": "Idiom bark up the wrong tree = salah sasaran.",
+      "opts": [
+        "tree",
+        "dog",
+        "wall"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261226-036",
+      "level": "Menuju lancar",
+      "q": "The news came out of the ___ .",
+      "why": "Idiom out of the blue = tiba-tiba.",
+      "opts": [
+        "green",
+        "blue",
+        "red"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261226-037",
+      "level": "Menuju lancar",
+      "q": "She kept her ___ crossed during the interview.",
+      "why": "Idiom keep one's fingers crossed = berharap.",
+      "opts": [
+        "fingers",
+        "hands",
+        "arms"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261226-038",
+      "level": "Menuju lancar",
+      "q": "The test was a piece of ___ for her.",
+      "why": "Idiom a piece of cake = sangat mudah.",
+      "opts": [
+        "pie",
+        "cake",
+        "bread"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261226-039",
+      "level": "Menuju lancar",
+      "q": "He has been under the ___ since his father died.",
+      "why": "Idiom under the weather = kurang sehat.",
+      "opts": [
+        "rain",
+        "storm",
+        "weather"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261226-040",
+      "level": "Menuju lancar",
+      "q": "We are all in the same ___ on this project.",
+      "why": "Idiom in the same boat = senasib.",
+      "opts": [
+        "boat",
+        "ship",
+        "car"
+      ],
+      "a": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "r20261226-a01",
+      "level": "Dasar",
+      "title": "The Kite Festival",
+      "body": [
+        "Every August, the wind in Sanur is strong and steady. That is why the village holds a kite festival on the beach.",
+        "Rina and her brother make their own kite from bamboo and paper. They work for a week. On the day of the festival, more than a hundred kites fly above the sea. Some kites are bigger than a car.",
+        "Rina's kite wins third prize. She does not get a big trophy, but she gets a new roll of string and a wide smile."
+      ],
+      "gloss": {
+        "kite": "layang-layang",
+        "steady": "stabil, tetap",
+        "bamboo": "bambu",
+        "trophy": "piala",
+        "roll of string": "gulungan tali"
+      },
+      "qs": [
+        {
+          "q": "Why does the village hold the festival in August?",
+          "opts": [
+            "The beach is empty then",
+            "School is closed for a year",
+            "The wind is strong and steady"
+          ],
+          "a": 2
+        },
+        {
+          "q": "What do Rina and her brother make the kite from?",
+          "opts": [
+            "Bamboo and paper",
+            "Plastic and glass",
+            "Cloth and wood"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What does Rina get for third prize?",
+          "opts": [
+            "A big trophy",
+            "A new roll of string",
+            "A new kite from the village"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "r20261226-a02",
+      "level": "Menengah",
+      "title": "The Phone Repair Shop on Jalan Kaliurang",
+      "body": [
+        "When Bayu opened a small phone repair shop five years ago, most of his customers were students from the nearby campus. They came with cracked screens and dead batteries.",
+        "Bayu learned repair skills from videos and from a friend who worked in a bigger city. At first he broke two screens for every ten he fixed. Now he fixes about fifteen phones a day and trains two young assistants.",
+        "His newest service is different: he teaches customers how to keep a phone alive longer, with a cheap battery replacement and a simple case. He says the best repair is the one you never need."
+      ],
+      "gloss": {
+        "repair": "perbaikan, memperbaiki",
+        "cracked": "retak",
+        "batteries": "baterai",
+        "assistants": "asisten, pembantu",
+        "replacement": "penggantian",
+        "cheap": "murah"
+      },
+      "qs": [
+        {
+          "q": "Who were most of Bayu's first customers?",
+          "opts": [
+            "Tourists from abroad",
+            "Workers in a big factory",
+            "Students from a nearby campus"
+          ],
+          "a": 2
+        },
+        {
+          "q": "How did Bayu learn to repair phones?",
+          "opts": [
+            "At a government school",
+            "From videos and a friend",
+            "From his father's shop"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What does Bayu say about repair?",
+          "opts": [
+            "Only new phones are worth keeping",
+            "Repair is always cheaper than buying",
+            "The best repair is one you never need"
+          ],
+          "a": 2
+        }
+      ]
+    }
+  ]
+}
