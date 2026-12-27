@@ -1,0 +1,581 @@
+{
+  "date": "2026-12-27",
+  "bank": [
+    {
+      "id": "r20261227-001",
+      "level": "Dasar",
+      "q": "There is a cat ___ the roof.",
+      "why": "Kucing di atas atap: on the roof.",
+      "opts": [
+        "on",
+        "in",
+        "at"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261227-002",
+      "level": "Dasar",
+      "q": "A ___ cuts hair.",
+      "why": "Tukang cukur = barber.",
+      "opts": [
+        "baker",
+        "barber",
+        "driver"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261227-003",
+      "level": "Dasar",
+      "q": "We say 'thank you' when someone ___ us.",
+      "why": "Someone dianggap tunggal: helps.",
+      "opts": [
+        "help",
+        "helping",
+        "helps"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261227-004",
+      "level": "Dasar",
+      "q": "I am hungry. I want to ___ something.",
+      "why": "Setelah to memakai bentuk dasar: eat.",
+      "opts": [
+        "eat",
+        "eats",
+        "eating"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261227-005",
+      "level": "Dasar",
+      "q": "She ___ two brothers.",
+      "why": "Subjek she memakai has.",
+      "opts": [
+        "have",
+        "having",
+        "has"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261227-006",
+      "level": "Dasar",
+      "q": "We sleep at ___ .",
+      "why": "Kita tidur pada malam hari (at night).",
+      "opts": [
+        "night",
+        "noon",
+        "morning"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261227-007",
+      "level": "Dasar",
+      "q": "He ___ football with his friends every Sunday.",
+      "why": "Kebiasaan dengan subjek he: plays.",
+      "opts": [
+        "play",
+        "plays",
+        "played"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261227-008",
+      "level": "Dasar",
+      "q": "The children are ___ in the pool.",
+      "why": "Setelah are memakai verb-ing: swimming.",
+      "opts": [
+        "swim",
+        "swims",
+        "swimming"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261227-009",
+      "level": "Dasar",
+      "q": "Five plus five is ___ .",
+      "why": "5 + 5 = 10 (ten).",
+      "opts": [
+        "five",
+        "ten",
+        "fifteen"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261227-010",
+      "level": "Dasar",
+      "q": "It is cold. Please ___ the window.",
+      "why": "Kalimat perintah memakai bentuk dasar: close.",
+      "opts": [
+        "opens",
+        "opening",
+        "close"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261227-011",
+      "level": "Menengah",
+      "q": "She has been waiting ___ two hours.",
+      "why": "For dipakai dengan durasi (two hours).",
+      "opts": [
+        "for",
+        "since",
+        "during"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261227-012",
+      "level": "Menengah",
+      "q": "I wish I ___ more time.",
+      "why": "Wish tentang sekarang memakai bentuk lampau: had.",
+      "opts": [
+        "have",
+        "had",
+        "will have"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261227-013",
+      "level": "Menengah",
+      "q": "He asked me where I ___ from.",
+      "why": "Pertanyaan tidak langsung mengikuti bentuk lampau: came.",
+      "opts": [
+        "came",
+        "come",
+        "am coming"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261227-014",
+      "level": "Menengah",
+      "q": "You should ___ a doctor.",
+      "why": "Setelah should memakai bentuk dasar: see.",
+      "opts": [
+        "sees",
+        "see",
+        "saw"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261227-015",
+      "level": "Menengah",
+      "q": "This soup ___ delicious.",
+      "why": "Subjek this soup tunggal: tastes.",
+      "opts": [
+        "taste",
+        "tasting",
+        "tastes"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261227-016",
+      "level": "Menengah",
+      "q": "We arrived ___ the airport at six.",
+      "why": "Arrive at untuk tempat tertentu seperti bandara.",
+      "opts": [
+        "at",
+        "in",
+        "on"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261227-017",
+      "level": "Menengah",
+      "q": "She is the girl ___ helped me.",
+      "why": "Kata ganti relatif untuk orang sebagai subjek: who.",
+      "opts": [
+        "which",
+        "whose",
+        "who"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261227-018",
+      "level": "Menengah",
+      "q": "Neither of the answers ___ correct.",
+      "why": "Neither dianggap tunggal: is.",
+      "opts": [
+        "is",
+        "are",
+        "were"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261227-019",
+      "level": "Menengah",
+      "q": "The train ___ at 7.15 tomorrow.",
+      "why": "Jadwal resmi memakai present simple: leaves.",
+      "opts": [
+        "leave",
+        "leaves",
+        "leaving"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261227-020",
+      "level": "Menengah",
+      "q": "She is interested ___ art.",
+      "why": "Interested in + bidang.",
+      "opts": [
+        "on",
+        "at",
+        "in"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261227-021",
+      "level": "Menengah atas",
+      "q": "The manager had the report ___ by Friday.",
+      "why": "Causative have + object + past participle: finished.",
+      "opts": [
+        "finish",
+        "finished",
+        "finishing"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261227-022",
+      "level": "Menengah atas",
+      "q": "Were it not for her help, we ___ failed.",
+      "why": "Conditional tanpa if: Were it not for ..., would have + past participle.",
+      "opts": [
+        "had",
+        "will have",
+        "would have"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261227-023",
+      "level": "Menengah atas",
+      "q": "Scarcely had she sat down ___ the bell rang.",
+      "why": "Pola scarcely ... when ...",
+      "opts": [
+        "when",
+        "than",
+        "then"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261227-024",
+      "level": "Menengah atas",
+      "q": "He is the only one of the students who ___ the answer.",
+      "why": "Who mengacu pada one (tunggal): knows.",
+      "opts": [
+        "know",
+        "knows",
+        "knowing"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261227-025",
+      "level": "Menengah atas",
+      "q": "I would appreciate it if you ___ the file by Monday.",
+      "why": "Permintaan sopan: I would appreciate it if you could ...",
+      "opts": [
+        "could send",
+        "can send",
+        "will send"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261227-026",
+      "level": "Menengah atas",
+      "q": "The building, ___ in 1920, is still in use.",
+      "why": "Reduced relative clause pasif: built in 1920.",
+      "opts": [
+        "building",
+        "built",
+        "being built"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261227-027",
+      "level": "Menengah atas",
+      "q": "Should you need help, ___ me.",
+      "why": "Klausa utama memakai bentuk perintah: call.",
+      "opts": [
+        "calling",
+        "to call",
+        "call"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261227-028",
+      "level": "Menengah atas",
+      "q": "He speaks English ___ than his sister.",
+      "why": "Perbandingan adverb: more fluently than.",
+      "opts": [
+        "more fluently",
+        "most fluently",
+        "fluent"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261227-029",
+      "level": "Menengah atas",
+      "q": "It was not until midnight ___ he arrived.",
+      "why": "Pola not until ... that ...",
+      "opts": [
+        "when",
+        "which",
+        "that"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261227-030",
+      "level": "Menengah atas",
+      "q": "She suggested ___ the meeting earlier.",
+      "why": "Suggest diikuti verb-ing.",
+      "opts": [
+        "starting",
+        "to start",
+        "start"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261227-031",
+      "level": "Menuju lancar",
+      "q": "He is a Jack of all ___ .",
+      "why": "Idiom Jack of all trades = serba bisa sedikit-sedikit.",
+      "opts": [
+        "jobs",
+        "trades",
+        "skills"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261227-032",
+      "level": "Menuju lancar",
+      "q": "That is the last ___ .",
+      "why": "Idiom the last straw = hal terakhir yang membuat sabar habis.",
+      "opts": [
+        "stick",
+        "wood",
+        "straw"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261227-033",
+      "level": "Menuju lancar",
+      "q": "He has an ___ to grind with the manager.",
+      "why": "Idiom have an axe to grind = punya dendam/kepentingan pribadi.",
+      "opts": [
+        "knife",
+        "axe",
+        "tool"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261227-034",
+      "level": "Menuju lancar",
+      "q": "They were at each other's ___ all evening.",
+      "why": "Idiom at each other's throats = bertengkar terus.",
+      "opts": [
+        "necks",
+        "heads",
+        "throats"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261227-035",
+      "level": "Menuju lancar",
+      "q": "The repair cost an arm and a ___ .",
+      "why": "Idiom cost an arm and a leg = sangat mahal.",
+      "opts": [
+        "leg",
+        "foot",
+        "hand"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261227-036",
+      "level": "Menuju lancar",
+      "q": "He has always been the black ___ of the family.",
+      "why": "Idiom the black sheep = yang dianggap menyimpang di keluarga.",
+      "opts": [
+        "goat",
+        "sheep",
+        "cow"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261227-037",
+      "level": "Menuju lancar",
+      "q": "She stayed as cool as a ___ during the interview.",
+      "why": "Idiom as cool as a cucumber = sangat tenang.",
+      "opts": [
+        "cucumber",
+        "potato",
+        "tomato"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261227-038",
+      "level": "Menuju lancar",
+      "q": "They are getting cold ___ about the move.",
+      "why": "Idiom get cold feet = jadi ragu/mundur.",
+      "opts": [
+        "hands",
+        "feet",
+        "legs"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261227-039",
+      "level": "Menuju lancar",
+      "q": "After the third delay, the plan went down the ___ .",
+      "why": "Idiom go down the drain = gagal total.",
+      "opts": [
+        "tube",
+        "pipe",
+        "drain"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261227-040",
+      "level": "Menuju lancar",
+      "q": "He hit the nail on the ___ with that answer.",
+      "why": "Idiom hit the nail on the head = tepat sekali.",
+      "opts": [
+        "head",
+        "top",
+        "point"
+      ],
+      "a": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "r20261227-a01",
+      "level": "Dasar",
+      "title": "A Morning at the Fish Market",
+      "body": [
+        "The fish market in Muara Baru opens at four in the morning. Buyers come with lamps and baskets before the sun is up.",
+        "Sari helps her mother sell fish there. They arrive at half past three to get a good place near the gate. The best fish are sold before six.",
+        "At seven, Sari eats rice with fried fish and goes to school. She says the market is noisy and cold, but she likes the smell of the sea."
+      ],
+      "gloss": {
+        "market": "pasar",
+        "buyers": "pembeli",
+        "baskets": "keranjang",
+        "gate": "gerbang",
+        "noisy": "berisik",
+        "smell": "bau, aroma"
+      },
+      "qs": [
+        {
+          "q": "When does the market open?",
+          "opts": [
+            "At six in the morning",
+            "At half past three in the afternoon",
+            "At four in the morning"
+          ],
+          "a": 2
+        },
+        {
+          "q": "Why do Sari and her mother arrive early?",
+          "opts": [
+            "To get a good place near the gate",
+            "To buy lamps for the house",
+            "To meet the teacher"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What does Sari like about the market?",
+          "opts": [
+            "The quiet streets",
+            "The smell of the sea",
+            "The cold rice"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "r20261227-a02",
+      "level": "Menengah",
+      "title": "Learning to Drive at Forty",
+      "body": [
+        "When Dimas turned forty, he decided to learn to drive. His friends laughed: most of them had driven since they were eighteen.",
+        "The first month was hard. He stalled the car at every traffic light, and his instructor told him to relax his shoulders. He practised for two hours every Sunday in an empty car park.",
+        "Five months later he passed the test on his second try. Now he drives his mother to the clinic every week. He says the hardest part was not the car but the fear of being watched."
+      ],
+      "gloss": {
+        "stalled": "mogok (mesin mati)",
+        "instructor": "instruktur, pengajar",
+        "car park": "tempat parkir",
+        "passed the test": "lulus ujian",
+        "clinic": "klinik",
+        "watched": "diamati, diperhatikan"
+      },
+      "qs": [
+        {
+          "q": "How old was Dimas when he started learning to drive?",
+          "opts": [
+            "Eighteen",
+            "Twenty-five",
+            "Forty"
+          ],
+          "a": 2
+        },
+        {
+          "q": "Where did he practise?",
+          "opts": [
+            "On the main road",
+            "In an empty car park",
+            "At the clinic"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What did Dimas say was the hardest part?",
+          "opts": [
+            "Paying for the lessons",
+            "Remembering the traffic signs",
+            "The fear of being watched"
+          ],
+          "a": 2
+        }
+      ]
+    }
+  ]
+}
