@@ -1,0 +1,580 @@
+{
+  "date": "2026-12-28",
+  "bank": [
+    {
+      "id": "r20261228-001",
+      "level": "Dasar",
+      "q": "My brother ___ his bike to school.",
+      "why": "Subjek my brother tunggal: rides.",
+      "opts": [
+        "rides",
+        "ride",
+        "riding"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261228-002",
+      "level": "Dasar",
+      "q": "We eat lunch at ___ .",
+      "why": "Makan siang pada tengah hari (at noon).",
+      "opts": [
+        "evening",
+        "noon",
+        "night"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261228-003",
+      "level": "Dasar",
+      "q": "A ___ takes care of sick people in hospital.",
+      "why": "Perawat (nurse) merawat orang sakit.",
+      "opts": [
+        "farmer",
+        "pilot",
+        "nurse"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261228-004",
+      "level": "Dasar",
+      "q": "I ___ a letter to my friend last week.",
+      "why": "Last week = lampau: wrote.",
+      "opts": [
+        "wrote",
+        "write",
+        "writing"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261228-005",
+      "level": "Dasar",
+      "q": "She is afraid ___ dogs.",
+      "why": "Afraid of = takut akan.",
+      "opts": [
+        "with",
+        "at",
+        "of"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261228-006",
+      "level": "Dasar",
+      "q": "The cat is sleeping ___ the chair.",
+      "why": "Kucing tidur di bawah kursi: under.",
+      "opts": [
+        "under",
+        "between",
+        "among"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261228-007",
+      "level": "Dasar",
+      "q": "We have ___ apple in the fridge.",
+      "why": "Apple dimulai dengan bunyi vokal: an.",
+      "opts": [
+        "a",
+        "an",
+        "the"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261228-008",
+      "level": "Dasar",
+      "q": "He ___ his hands before eating.",
+      "why": "Subjek he: washes.",
+      "opts": [
+        "wash",
+        "washing",
+        "washes"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261228-009",
+      "level": "Dasar",
+      "q": "Please sit ___ .",
+      "why": "Sit down = duduk.",
+      "opts": [
+        "up",
+        "down",
+        "off"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261228-010",
+      "level": "Dasar",
+      "q": "This is my mother's bag. ___ bag is new.",
+      "why": "Untuk ibu (perempuan): Her.",
+      "opts": [
+        "His",
+        "Their",
+        "Her"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261228-011",
+      "level": "Menengah",
+      "q": "She ___ in Jakarta for five years before she moved.",
+      "why": "Kejadian lampau sebelum pindah: lived.",
+      "opts": [
+        "lived",
+        "lives",
+        "living"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261228-012",
+      "level": "Menengah",
+      "q": "The homework ___ finished before dinner.",
+      "why": "Pasif dengan must: must be + past participle.",
+      "opts": [
+        "must",
+        "must be",
+        "is must"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261228-013",
+      "level": "Menengah",
+      "q": "I have ___ seen that film.",
+      "why": "Pengalaman negatif: never.",
+      "opts": [
+        "never",
+        "ever",
+        "yet"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261228-014",
+      "level": "Menengah",
+      "q": "He told me ___ he was tired.",
+      "why": "Kalimat tidak langsung berupa pernyataan memakai that.",
+      "opts": [
+        "what",
+        "that",
+        "which"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261228-015",
+      "level": "Menengah",
+      "q": "We ___ go now, or we will be late.",
+      "why": "Saran kuat: had better + bentuk dasar.",
+      "opts": [
+        "would better",
+        "have better",
+        "had better"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261228-016",
+      "level": "Menengah",
+      "q": "She is looking forward to ___ you.",
+      "why": "Look forward to diikuti verb-ing.",
+      "opts": [
+        "seeing",
+        "see",
+        "saw"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261228-017",
+      "level": "Menengah",
+      "q": "The shop ___ at nine every day.",
+      "why": "Kebiasaan, subjek tunggal: opens.",
+      "opts": [
+        "open",
+        "opening",
+        "opens"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261228-018",
+      "level": "Menengah",
+      "q": "I do not know ___ he will come.",
+      "why": "Menanyakan kemungkinan: whether.",
+      "opts": [
+        "whether",
+        "that",
+        "what"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261228-019",
+      "level": "Menengah",
+      "q": "There are ___ people here than yesterday.",
+      "why": "Benda terhitung jamak memakai fewer.",
+      "opts": [
+        "less",
+        "fewer",
+        "few"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261228-020",
+      "level": "Menengah",
+      "q": "He is taller ___ me.",
+      "why": "Perbandingan memakai than.",
+      "opts": [
+        "then",
+        "as",
+        "than"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261228-021",
+      "level": "Menengah atas",
+      "q": "The proposal was turned ___ by the board.",
+      "why": "Phrasal verb turn down = menolak.",
+      "opts": [
+        "off",
+        "down",
+        "away"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261228-022",
+      "level": "Menengah atas",
+      "q": "It is high time we ___ .",
+      "why": "It is high time + bentuk lampau (left).",
+      "opts": [
+        "leave",
+        "will leave",
+        "left"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261228-023",
+      "level": "Menengah atas",
+      "q": "She made ___ clear that she disagreed.",
+      "why": "Pola make it clear that ...",
+      "opts": [
+        "it",
+        "that",
+        "this"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261228-024",
+      "level": "Menengah atas",
+      "q": "Hardly ever ___ such dedication.",
+      "why": "Inversi setelah hardly ever: do we see.",
+      "opts": [
+        "we see",
+        "do we see",
+        "we do see"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261228-025",
+      "level": "Menengah atas",
+      "q": "The more carefully you drive, ___ likely you are to crash.",
+      "why": "Pola the more ... the less ...",
+      "opts": [
+        "the less",
+        "the least",
+        "less"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261228-026",
+      "level": "Menengah atas",
+      "q": "He is believed ___ the country.",
+      "why": "Is believed + to have + past participle (kejadian sebelumnya).",
+      "opts": [
+        "leaving",
+        "to have left",
+        "leave"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261228-027",
+      "level": "Menengah atas",
+      "q": "Only if you apologize ___ forgiven.",
+      "why": "Inversi pada klausa utama setelah only if: will you be.",
+      "opts": [
+        "you will be",
+        "you are",
+        "will you be"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261228-028",
+      "level": "Menengah atas",
+      "q": "The report needs to be ___ by Friday.",
+      "why": "Pasif setelah need to be: submitted.",
+      "opts": [
+        "submitted",
+        "submit",
+        "submitting"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261228-029",
+      "level": "Menengah atas",
+      "q": "I would rather ___ the truth.",
+      "why": "Would rather + bentuk dasar: know.",
+      "opts": [
+        "to know",
+        "knowing",
+        "know"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261228-030",
+      "level": "Menengah atas",
+      "q": "Such was his anger ___ he could not speak.",
+      "why": "Pola such ... that ...",
+      "opts": [
+        "that",
+        "which",
+        "as"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261228-031",
+      "level": "Menuju lancar",
+      "q": "He is sitting on the ___ about whether to accept the offer.",
+      "why": "Idiom sit on the fence = belum memilih pihak.",
+      "opts": [
+        "wall",
+        "fence",
+        "roof"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261228-032",
+      "level": "Menuju lancar",
+      "q": "They kept the plan under ___ until launch day.",
+      "why": "Idiom keep something under wraps = merahasiakan.",
+      "opts": [
+        "wrap",
+        "wrapping",
+        "wraps"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261228-033",
+      "level": "Menuju lancar",
+      "q": "Everyone expected the quiet new player to be a dark ___ .",
+      "why": "Idiom a dark horse = yang tidak diduga bisa menang.",
+      "opts": [
+        "dog",
+        "horse",
+        "cat"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261228-034",
+      "level": "Menuju lancar",
+      "q": "The new intern is still wet behind the ___ .",
+      "why": "Idiom wet behind the ears = masih belum berpengalaman.",
+      "opts": [
+        "nose",
+        "hands",
+        "ears"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261228-035",
+      "level": "Menuju lancar",
+      "q": "She gave him the cold ___ at the party.",
+      "why": "Idiom give someone the cold shoulder = mengabaikan.",
+      "opts": [
+        "shoulder",
+        "arm",
+        "hand"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261228-036",
+      "level": "Menuju lancar",
+      "q": "After the mistake, he is in hot ___ with the director.",
+      "why": "Idiom in hot water = dalam masalah.",
+      "opts": [
+        "soup",
+        "water",
+        "tea"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261228-037",
+      "level": "Menuju lancar",
+      "q": "The proposal has been put on the ___ burner for now.",
+      "why": "Idiom on the back burner = ditunda dulu.",
+      "opts": [
+        "back",
+        "front",
+        "side"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261228-038",
+      "level": "Menuju lancar",
+      "q": "His explanation does not ___ up with the facts.",
+      "why": "Idiom add up = masuk akal/cocok.",
+      "opts": [
+        "match",
+        "add",
+        "put"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261228-039",
+      "level": "Menuju lancar",
+      "q": "She has a finger in every ___ in this company.",
+      "why": "Idiom have a finger in every pie = ikut campur di banyak hal.",
+      "opts": [
+        "cake",
+        "bowl",
+        "pie"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261228-040",
+      "level": "Menuju lancar",
+      "q": "He got off on the wrong ___ with his new boss.",
+      "why": "Idiom get off on the wrong foot = awal yang salah.",
+      "opts": [
+        "foot",
+        "leg",
+        "side"
+      ],
+      "a": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "r20261228-a01",
+      "level": "Dasar",
+      "title": "A Small Library in the Village",
+      "body": [
+        "Pak Hasan has a small library in his garage. It has about four hundred books, most of them given by neighbours in the city.",
+        "The library opens every afternoon from three to six. Children come after school to read stories and do their homework. There is one long table, six chairs, and a fan that makes a soft noise.",
+        "Pak Hasan does not ask for money. He only asks the children to write one sentence about each book they finish. Last year they wrote more than a thousand sentences."
+      ],
+      "gloss": {
+        "library": "perpustakaan",
+        "garage": "garasi",
+        "neighbours": "tetangga",
+        "homework": "pekerjaan rumah",
+        "sentence": "kalimat"
+      },
+      "qs": [
+        {
+          "q": "Where is Pak Hasan's library?",
+          "opts": [
+            "In the school yard",
+            "In the village office",
+            "In his garage"
+          ],
+          "a": 2
+        },
+        {
+          "q": "When does the library open?",
+          "opts": [
+            "Every afternoon from three to six",
+            "Every morning from six to nine",
+            "Only on Sundays"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What does Pak Hasan ask the children to do?",
+          "opts": [
+            "Pay a small fee each month",
+            "Write one sentence about each book",
+            "Buy a new book every week"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "r20261228-a02",
+      "level": "Menengah",
+      "title": "Why the Night Bus Is Full Again",
+      "body": [
+        "Two years ago, few people in this town took the night bus. The seats were old, the bus was often late, and the ticket office closed at nine.",
+        "Last year a new company took over the route. It added four buses, put a light in every seat, and opened an online booking page. The most important change was the price: a night ticket now costs less than a daytime one.",
+        "Now the bus leaves full at eleven every night, mostly with workers and students who travel to the city. The company plans to add two more buses next year."
+      ],
+      "gloss": {
+        "route": "rute, jalur",
+        "took over": "mengambil alih",
+        "booking": "pemesanan",
+        "fare": "tarif",
+        "daytime": "siang hari",
+        "plans": "merencanakan"
+      },
+      "qs": [
+        {
+          "q": "What happened to the night bus last year?",
+          "opts": [
+            "The route was closed completely",
+            "The ticket office moved to the city",
+            "A new company took over the route"
+          ],
+          "a": 2
+        },
+        {
+          "q": "What was the most important change?",
+          "opts": [
+            "The buses became older",
+            "A night ticket now costs less",
+            "The journey became longer"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Who mostly uses the night bus now?",
+          "opts": [
+            "Tourists and farmers",
+            "Children and teachers",
+            "Workers and students"
+          ],
+          "a": 2
+        }
+      ]
+    }
+  ]
+}
