@@ -1,0 +1,580 @@
+{
+  "date": "2026-12-29",
+  "bank": [
+    {
+      "id": "r20261229-001",
+      "level": "Dasar",
+      "q": "My cat likes to ___ on my bed.",
+      "why": "Setelah to memakai bentuk dasar: sleep.",
+      "opts": [
+        "sleep",
+        "sleeps",
+        "sleeping"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261229-002",
+      "level": "Dasar",
+      "q": "We wash our ___ with soap.",
+      "why": "Kedua tangan, jadi bentuk jamak: hands.",
+      "opts": [
+        "hand",
+        "hands",
+        "handies"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261229-003",
+      "level": "Dasar",
+      "q": "A ___ works in a restaurant kitchen.",
+      "why": "Koki (chef) bekerja di dapur restoran.",
+      "opts": [
+        "driver",
+        "doctor",
+        "chef"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261229-004",
+      "level": "Dasar",
+      "q": "It is dark. Please turn ___ the light.",
+      "why": "Menyalakan lampu: turn on.",
+      "opts": [
+        "on",
+        "off",
+        "out"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261229-005",
+      "level": "Dasar",
+      "q": "I ___ my homework every evening.",
+      "why": "Subjek I memakai bentuk dasar: do.",
+      "opts": [
+        "does",
+        "doing",
+        "do"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261229-006",
+      "level": "Dasar",
+      "q": "She has a ___ on her finger.",
+      "why": "Cincin dipakai di jari: ring.",
+      "opts": [
+        "ring",
+        "bell",
+        "cup"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261229-007",
+      "level": "Dasar",
+      "q": "The opposite of 'wet' is ___ .",
+      "why": "Lawan wet (basah) adalah dry (kering).",
+      "opts": [
+        "cold",
+        "dry",
+        "hard"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261229-008",
+      "level": "Dasar",
+      "q": "There ___ a book on the desk.",
+      "why": "Satu buku (tunggal): is.",
+      "opts": [
+        "are",
+        "were",
+        "is"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261229-009",
+      "level": "Dasar",
+      "q": "We go to the ___ to watch a film.",
+      "why": "Menonton film di bioskop (cinema).",
+      "opts": [
+        "market",
+        "cinema",
+        "school"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261229-010",
+      "level": "Dasar",
+      "q": "He is my best ___ .",
+      "why": "Satu orang: friend.",
+      "opts": [
+        "friends",
+        "friendly",
+        "friend"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261229-011",
+      "level": "Menengah",
+      "q": "He ___ his keys, so he could not open the door.",
+      "why": "Kejadian lampau: lost.",
+      "opts": [
+        "lost",
+        "loses",
+        "losing"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261229-012",
+      "level": "Menengah",
+      "q": "The room ___ every morning.",
+      "why": "Pasif present: is cleaned.",
+      "opts": [
+        "cleans",
+        "is cleaned",
+        "cleaning"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261229-013",
+      "level": "Menengah",
+      "q": "I have been to Bali ___ .",
+      "why": "Frekuensi: twice (dua kali).",
+      "opts": [
+        "twice",
+        "two time",
+        "second"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261229-014",
+      "level": "Menengah",
+      "q": "She ___ me she would come.",
+      "why": "Tell + orang: told me.",
+      "opts": [
+        "said",
+        "told",
+        "talked"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261229-015",
+      "level": "Menengah",
+      "q": "We arrived ___ time for the film.",
+      "why": "Tepat waktu = in time.",
+      "opts": [
+        "on",
+        "at",
+        "in"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261229-016",
+      "level": "Menengah",
+      "q": "He runs ___ than his brother.",
+      "why": "Perbandingan adverb: faster than.",
+      "opts": [
+        "faster",
+        "fastest",
+        "fast"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261229-017",
+      "level": "Menengah",
+      "q": "Do you know ___ the station is?",
+      "why": "Menanyakan tempat: where.",
+      "opts": [
+        "which",
+        "what",
+        "where"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261229-018",
+      "level": "Menengah",
+      "q": "The bag is too heavy ___ carry.",
+      "why": "Too + adjective + to + verb.",
+      "opts": [
+        "to",
+        "for",
+        "that"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261229-019",
+      "level": "Menengah",
+      "q": "I am looking ___ my glasses.",
+      "why": "Look for = mencari.",
+      "opts": [
+        "after",
+        "for",
+        "at"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261229-020",
+      "level": "Menengah",
+      "q": "She has ___ finished her work.",
+      "why": "Baru saja selesai: just.",
+      "opts": [
+        "yet",
+        "still",
+        "just"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261229-021",
+      "level": "Menengah atas",
+      "q": "The contract ___ signed tomorrow.",
+      "why": "Pasif masa depan: will be + past participle.",
+      "opts": [
+        "will",
+        "will be",
+        "is"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261229-022",
+      "level": "Menengah atas",
+      "q": "Not only did she finish first, ___ she also helped others.",
+      "why": "Pola not only ... but also ...",
+      "opts": [
+        "and",
+        "so",
+        "but"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261229-023",
+      "level": "Menengah atas",
+      "q": "He resented ___ told what to do.",
+      "why": "Resent diikuti verb-ing pasif: being told.",
+      "opts": [
+        "being",
+        "to be",
+        "be"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261229-024",
+      "level": "Menengah atas",
+      "q": "The news ___ surprising.",
+      "why": "News dianggap tunggal: was.",
+      "opts": [
+        "were",
+        "was",
+        "be"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261229-025",
+      "level": "Menengah atas",
+      "q": "If she ___ harder, she would have passed.",
+      "why": "Conditional type 3: if + had + past participle.",
+      "opts": [
+        "had worked",
+        "worked",
+        "would work"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261229-026",
+      "level": "Menengah atas",
+      "q": "He is said ___ very rich.",
+      "why": "Is said + to + bentuk dasar: to be.",
+      "opts": [
+        "being",
+        "to be",
+        "be"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261229-027",
+      "level": "Menengah atas",
+      "q": "The sooner we leave, ___ .",
+      "why": "Pola the sooner ... the better.",
+      "opts": [
+        "the best",
+        "better",
+        "the better"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261229-028",
+      "level": "Menengah atas",
+      "q": "On the wall ___ two old photos.",
+      "why": "Inversi dengan subjek jamak: hang.",
+      "opts": [
+        "hang",
+        "hangs",
+        "hanging"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261229-029",
+      "level": "Menengah atas",
+      "q": "I wish she ___ so loudly.",
+      "why": "Wish tentang kebiasaan yang mengganggu: wouldn't + verb.",
+      "opts": [
+        "won't talk",
+        "doesn't talk",
+        "wouldn't talk"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261229-030",
+      "level": "Menengah atas",
+      "q": "There is little ___ can be done.",
+      "why": "Setelah little (benda) memakai that.",
+      "opts": [
+        "that",
+        "what",
+        "which"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261229-031",
+      "level": "Menuju lancar",
+      "q": "Watch him closely; he is a snake in the ___ .",
+      "why": "Idiom a snake in the grass = orang berbahaya yang menyamar sebagai teman.",
+      "opts": [
+        "field",
+        "grass",
+        "garden"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261229-032",
+      "level": "Menuju lancar",
+      "q": "She had butterflies in her ___ before the exam.",
+      "why": "Idiom butterflies in one's stomach = gugup.",
+      "opts": [
+        "hand",
+        "head",
+        "stomach"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261229-033",
+      "level": "Menuju lancar",
+      "q": "The early bird catches the ___ .",
+      "why": "Idiom the early bird catches the worm = yang cepat bertindak lebih beruntung.",
+      "opts": [
+        "fish",
+        "worm",
+        "bird"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261229-034",
+      "level": "Menuju lancar",
+      "q": "She is the apple of her father's ___ .",
+      "why": "Idiom the apple of one's eye = anak/murid kesayangan.",
+      "opts": [
+        "heart",
+        "hand",
+        "eye"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261229-035",
+      "level": "Menuju lancar",
+      "q": "Let sleeping dogs ___ .",
+      "why": "Idiom let sleeping dogs lie = jangan membangkitkan masalah lama.",
+      "opts": [
+        "lie",
+        "lay",
+        "sleep"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261229-036",
+      "level": "Menuju lancar",
+      "q": "He turned out to be a wolf in sheep's ___ .",
+      "why": "Idiom a wolf in sheep's clothing = orang jahat yang tampak baik.",
+      "opts": [
+        "clothes",
+        "clothing",
+        "coat"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261229-037",
+      "level": "Menuju lancar",
+      "q": "That argument is water under the ___ now.",
+      "why": "Idiom water under the bridge = masalah lama yang sudah lewat.",
+      "opts": [
+        "bridge",
+        "boat",
+        "river"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261229-038",
+      "level": "Menuju lancar",
+      "q": "He made a mountain out of a ___ .",
+      "why": "Idiom make a mountain out of a molehill = membesar-besarkan masalah kecil.",
+      "opts": [
+        "hill",
+        "molehill",
+        "stone"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261229-039",
+      "level": "Menuju lancar",
+      "q": "Her grandmother is the salt of the ___ .",
+      "why": "Idiom the salt of the earth = orang yang sangat baik dan sederhana.",
+      "opts": [
+        "ground",
+        "land",
+        "earth"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261229-040",
+      "level": "Menuju lancar",
+      "q": "During the harvest he is as busy as a ___ .",
+      "why": "Idiom as busy as a bee = sangat sibuk.",
+      "opts": [
+        "bee",
+        "ant",
+        "fly"
+      ],
+      "a": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "r20261229-a01",
+      "level": "Dasar",
+      "title": "The Rainy Season in Our Kampung",
+      "body": [
+        "In January the rain comes every afternoon. The street in front of our house becomes a small river for two hours.",
+        "My mother puts sandbags near the door. My brother and I take off our shoes and walk to the shop with our trousers rolled up. The water is warm, not cold.",
+        "When the rain stops, the neighbours come out with brooms. They clean the drain together and laugh a lot. My father says the rain is a problem, but the cleaning is a party."
+      ],
+      "gloss": {
+        "rainy season": "musim hujan",
+        "sandbags": "karung pasir",
+        "rolled up": "digulung ke atas",
+        "neighbours": "tetangga",
+        "drain": "selokan"
+      },
+      "qs": [
+        {
+          "q": "When does the rain come in January?",
+          "opts": [
+            "Every morning",
+            "Only at night",
+            "Every afternoon"
+          ],
+          "a": 2
+        },
+        {
+          "q": "What does the mother put near the door?",
+          "opts": [
+            "Sandbags",
+            "Old newspapers",
+            "A big table"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What do the neighbours do after the rain stops?",
+          "opts": [
+            "They stay inside and sleep",
+            "They clean the drain together",
+            "They go to the market"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "r20261229-a02",
+      "level": "Menengah",
+      "title": "The Woman Who Fixes Old Radios",
+      "body": [
+        "In a narrow shop near the station, Bu Tuti repairs old radios. Most of her customers are older men who cannot throw away a radio their parents bought.",
+        "She learned the work from her late husband. At first she only cleaned the cases and changed the cables. After two years she could read the small diagrams and replace the broken parts herself.",
+        "A new radio costs less than her repair, she admits. But her customers are not paying for sound only. They want the object that remembers their house."
+      ],
+      "gloss": {
+        "narrow": "sempit",
+        "late husband": "almarhum suami",
+        "cables": "kabel",
+        "diagrams": "diagram, skema",
+        "replace": "mengganti",
+        "admits": "mengakui"
+      },
+      "qs": [
+        {
+          "q": "Where is Bu Tuti's shop?",
+          "opts": [
+            "Inside the market",
+            "Next to a school",
+            "Near the station"
+          ],
+          "a": 2
+        },
+        {
+          "q": "Who taught her the work at first?",
+          "opts": [
+            "A school teacher",
+            "Her late husband",
+            "The radio factory"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Why do her customers pay for the repairs?",
+          "opts": [
+            "A repair is always cheaper than a new radio",
+            "They cannot find new radios anywhere",
+            "They want the object that remembers their house"
+          ],
+          "a": 2
+        }
+      ]
+    }
+  ]
+}
