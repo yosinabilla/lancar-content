@@ -1,0 +1,580 @@
+{
+  "date": "2026-12-30",
+  "bank": [
+    {
+      "id": "r20261230-001",
+      "level": "Dasar",
+      "q": "My mother ___ rice in the kitchen.",
+      "why": "Subjek my mother tunggal: cooks.",
+      "opts": [
+        "cooks",
+        "cook",
+        "cooking"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261230-002",
+      "level": "Dasar",
+      "q": "He has two ___ , a boy and a girl.",
+      "why": "Bentuk jamak dari child adalah children.",
+      "opts": [
+        "childs",
+        "children",
+        "child"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261230-003",
+      "level": "Dasar",
+      "q": "I go to school ___ foot.",
+      "why": "Berjalan kaki = on foot.",
+      "opts": [
+        "by",
+        "with",
+        "on"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261230-004",
+      "level": "Dasar",
+      "q": "She is reading a ___ .",
+      "why": "Satu buku: a book.",
+      "opts": [
+        "book",
+        "books",
+        "bookes"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261230-005",
+      "level": "Dasar",
+      "q": "We must ___ our hands before eating.",
+      "why": "Setelah must memakai bentuk dasar: wash.",
+      "opts": [
+        "washes",
+        "washing",
+        "wash"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261230-006",
+      "level": "Dasar",
+      "q": "The bus is ___ than the car.",
+      "why": "Perbandingan dua benda: bigger + than.",
+      "opts": [
+        "bigger",
+        "big",
+        "biggest"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261230-007",
+      "level": "Dasar",
+      "q": "The teacher is writing ___ the blackboard.",
+      "why": "Menulis di papan tulis: on the blackboard.",
+      "opts": [
+        "in",
+        "on",
+        "at"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261230-008",
+      "level": "Dasar",
+      "q": "I have ___ orange in my bag.",
+      "why": "Orange dimulai bunyi vokal: an.",
+      "opts": [
+        "a",
+        "the",
+        "an"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261230-009",
+      "level": "Dasar",
+      "q": "Please ___ the door.",
+      "why": "Kalimat perintah memakai bentuk dasar: open.",
+      "opts": [
+        "opens",
+        "open",
+        "opening"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261230-010",
+      "level": "Dasar",
+      "q": "My shoes are ___ . I need new ones.",
+      "why": "Tanpa perbandingan, cukup old.",
+      "opts": [
+        "older",
+        "oldest",
+        "old"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261230-011",
+      "level": "Menengah",
+      "q": "He has been ill ___ Monday.",
+      "why": "Since dipakai dengan titik waktu (Monday).",
+      "opts": [
+        "since",
+        "for",
+        "from"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261230-012",
+      "level": "Menengah",
+      "q": "The letter was written ___ my sister.",
+      "why": "Pelaku pada kalimat pasif memakai by.",
+      "opts": [
+        "from",
+        "by",
+        "with"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261230-013",
+      "level": "Menengah",
+      "q": "I am not sure ___ to do next.",
+      "why": "Pertanyaan tidak langsung dengan to + verb: what to do.",
+      "opts": [
+        "what",
+        "that",
+        "which"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261230-014",
+      "level": "Menengah",
+      "q": "They ___ each other since childhood.",
+      "why": "Present perfect dengan since: have known.",
+      "opts": [
+        "know",
+        "have known",
+        "knew"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261230-015",
+      "level": "Menengah",
+      "q": "We ___ the museum last Sunday.",
+      "why": "Last Sunday = lampau: visited.",
+      "opts": [
+        "visit",
+        "visiting",
+        "visited"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261230-016",
+      "level": "Menengah",
+      "q": "He asked me to ___ the window.",
+      "why": "Ask + orang + to + bentuk dasar: close.",
+      "opts": [
+        "close",
+        "closes",
+        "closing"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261230-017",
+      "level": "Menengah",
+      "q": "The exam was ___ difficult than we expected.",
+      "why": "Perbandingan kata sifat panjang: more difficult than.",
+      "opts": [
+        "most",
+        "much",
+        "more"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261230-018",
+      "level": "Menengah",
+      "q": "I will call you when I ___ home.",
+      "why": "Setelah when untuk masa depan memakai present simple: get.",
+      "opts": [
+        "get",
+        "will get",
+        "got"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261230-019",
+      "level": "Menengah",
+      "q": "There is ___ milk in the fridge.",
+      "why": "Milk tak terhitung memakai some.",
+      "opts": [
+        "many",
+        "some",
+        "few"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261230-020",
+      "level": "Menengah",
+      "q": "She works ___ a hospital in Bandung.",
+      "why": "Bekerja di dalam gedung: in a hospital.",
+      "opts": [
+        "on",
+        "under",
+        "in"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261230-021",
+      "level": "Menengah atas",
+      "q": "Please submit the form ___ Friday at the latest.",
+      "why": "Batas waktu = by + titik waktu.",
+      "opts": [
+        "until",
+        "by",
+        "within"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261230-022",
+      "level": "Menengah atas",
+      "q": "Not until he apologised ___ she speak to him.",
+      "why": "Inversi setelah not until: did she speak.",
+      "opts": [
+        "would",
+        "was",
+        "did"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261230-023",
+      "level": "Menengah atas",
+      "q": "He is regarded ___ the best player in the team.",
+      "why": "Regarded as = dianggap sebagai.",
+      "opts": [
+        "as",
+        "like",
+        "for"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261230-024",
+      "level": "Menengah atas",
+      "q": "Had I known, I ___ differently.",
+      "why": "Conditional type 3 tanpa if: had I known, would have acted.",
+      "opts": [
+        "would act",
+        "would have acted",
+        "had acted"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261230-025",
+      "level": "Menengah atas",
+      "q": "The novel, ___ was published in 1999, won a prize.",
+      "why": "Kata ganti relatif untuk benda: which.",
+      "opts": [
+        "which",
+        "what",
+        "whose"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261230-026",
+      "level": "Menengah atas",
+      "q": "She spends a lot of money ___ clothes.",
+      "why": "Spend money on something.",
+      "opts": [
+        "in",
+        "on",
+        "at"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261230-027",
+      "level": "Menengah atas",
+      "q": "There being no further questions, the meeting ___ .",
+      "why": "Kalimat pasif: was closed.",
+      "opts": [
+        "closed",
+        "closing",
+        "was closed"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261230-028",
+      "level": "Menengah atas",
+      "q": "He rarely ___ his temper.",
+      "why": "Subjek he: loses.",
+      "opts": [
+        "loses",
+        "lose",
+        "losing"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261230-029",
+      "level": "Menengah atas",
+      "q": "He objected to ___ the meeting postponed.",
+      "why": "Object to diikuti verb-ing: having.",
+      "opts": [
+        "have",
+        "has",
+        "having"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261230-030",
+      "level": "Menengah atas",
+      "q": "Little did she realise ___ she was being recorded.",
+      "why": "Pola little did ... realise that ...",
+      "opts": [
+        "that",
+        "what",
+        "which"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261230-031",
+      "level": "Menuju lancar",
+      "q": "After the apology he is back in the manager's good ___ .",
+      "why": "Idiom in someone's good books = disukai/disetujui orang itu.",
+      "opts": [
+        "pages",
+        "books",
+        "notes"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261230-032",
+      "level": "Menuju lancar",
+      "q": "The two runners were neck and ___ at the finish.",
+      "why": "Idiom neck and neck = sama kuat, sangat dekat.",
+      "opts": [
+        "throat",
+        "head",
+        "neck"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261230-033",
+      "level": "Menuju lancar",
+      "q": "The city gave the builders the green ___ to start.",
+      "why": "Idiom give the green light = memberi izin.",
+      "opts": [
+        "lamp",
+        "light",
+        "signal"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261230-034",
+      "level": "Menuju lancar",
+      "q": "She was on cloud ___ after passing the exam.",
+      "why": "Idiom on cloud nine = sangat bahagia.",
+      "opts": [
+        "ten",
+        "seven",
+        "nine"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261230-035",
+      "level": "Menuju lancar",
+      "q": "Their new café is the ___ of the town.",
+      "why": "Idiom the talk of the town = bahan pembicaraan semua orang.",
+      "opts": [
+        "talk",
+        "speech",
+        "chat"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261230-036",
+      "level": "Menuju lancar",
+      "q": "The staff went the extra ___ to help the guests.",
+      "why": "Idiom go the extra mile = berusaha lebih dari yang diminta.",
+      "opts": [
+        "step",
+        "mile",
+        "distance"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261230-037",
+      "level": "Menuju lancar",
+      "q": "He still has a chip on his ___ about the lost final.",
+      "why": "Idiom a chip on one's shoulder = rasa kesal yang terus dipendam.",
+      "opts": [
+        "shoulder",
+        "arm",
+        "head"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261230-038",
+      "level": "Menuju lancar",
+      "q": "That donation is only a drop in the ___ .",
+      "why": "Idiom a drop in the ocean = jumlah kecil yang tidak seberapa.",
+      "opts": [
+        "bucket",
+        "ocean",
+        "sea"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261230-039",
+      "level": "Menuju lancar",
+      "q": "After the last warning he is on thin ___ with the landlord.",
+      "why": "Idiom on thin ice = dalam posisi berisiko.",
+      "opts": [
+        "water",
+        "snow",
+        "ice"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261230-040",
+      "level": "Menuju lancar",
+      "q": "He finally came ___ about the missing money.",
+      "why": "Idiom come clean = mengaku terus terang.",
+      "opts": [
+        "clean",
+        "clear",
+        "honest"
+      ],
+      "a": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "r20261230-a01",
+      "level": "Dasar",
+      "title": "My First Day at the New School",
+      "body": [
+        "Last Monday I moved to a new school. My old school was near the sea, but this one is in the middle of the city.",
+        "I arrived at seven. The gate was already full of students. I did not know anyone, so I stood near the flag pole and held my bag. Then a girl named Nia asked me to sit with her in class.",
+        "At lunch she showed me the canteen and the library. I still miss my old friends, but the first day was not as bad as I feared."
+      ],
+      "gloss": {
+        "gate": "gerbang",
+        "flag pole": "tiang bendera",
+        "canteen": "kantin",
+        "feared": "takutkan, khawatirkan",
+        "miss": "merindukan"
+      },
+      "qs": [
+        {
+          "q": "Where was the writer's old school?",
+          "opts": [
+            "In the middle of the city",
+            "Next to the library",
+            "Near the sea"
+          ],
+          "a": 2
+        },
+        {
+          "q": "What did the writer do before class?",
+          "opts": [
+            "Stood near the flag pole",
+            "Bought food in the canteen",
+            "Read a book in the library"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Who asked the writer to sit together?",
+          "opts": [
+            "The teacher",
+            "A girl named Nia",
+            "The gate guard"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "r20261230-a02",
+      "level": "Menengah",
+      "title": "The Village That Built Its Own Internet",
+      "body": [
+        "For years the village of Cipta Giri had no signal. To send a message, people had to walk to the main road, three kilometres away.",
+        "In 2023 a group of young villagers built a small tower from steel pipes and old antennas. A teacher helped them connect it to a fibre line at the district office. The work took four months and cost less than a used motorcycle.",
+        "Now about ninety families share the connection and pay a small monthly fee. The money pays a technician and keeps the tower painted. The village head says the next plan is a computer room for the school."
+      ],
+      "gloss": {
+        "signal": "sinyal",
+        "steel pipes": "pipa besi",
+        "antennas": "antena",
+        "fibre line": "jaringan serat optik",
+        "monthly fee": "biaya bulanan",
+        "technician": "teknisi"
+      },
+      "qs": [
+        {
+          "q": "Why did people have to walk to the main road?",
+          "opts": [
+            "The road was closed every day",
+            "The district office was closed",
+            "There was no signal in the village"
+          ],
+          "a": 2
+        },
+        {
+          "q": "What did the villagers build the tower from?",
+          "opts": [
+            "Wood and glass",
+            "Steel pipes and old antennas",
+            "Bricks and cement"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What is the village's next plan?",
+          "opts": [
+            "A second used motorcycle",
+            "A new road to the district office",
+            "A computer room for the school"
+          ],
+          "a": 2
+        }
+      ]
+    }
+  ]
+}
