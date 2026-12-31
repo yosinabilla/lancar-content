@@ -1,0 +1,579 @@
+{
+  "date": "2026-12-31",
+  "bank": [
+    {
+      "id": "r20261231-001",
+      "level": "Dasar",
+      "q": "My father reads the ___ every morning.",
+      "why": "Koran dibaca setiap pagi: newspaper.",
+      "opts": [
+        "newspaper",
+        "plate",
+        "bottle"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261231-002",
+      "level": "Dasar",
+      "q": "The opposite of 'young' is ___ .",
+      "why": "Lawan young (muda) adalah old (tua).",
+      "opts": [
+        "new",
+        "old",
+        "early"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261231-003",
+      "level": "Dasar",
+      "q": "We keep the food cold in the ___ .",
+      "why": "Makanan didinginkan di kulkas (fridge).",
+      "opts": [
+        "oven",
+        "cupboard",
+        "fridge"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261231-004",
+      "level": "Dasar",
+      "q": "He ___ to work by bus.",
+      "why": "Subjek he: goes.",
+      "opts": [
+        "goes",
+        "go",
+        "going"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261231-005",
+      "level": "Dasar",
+      "q": "A ___ has four legs and gives us wool.",
+      "why": "Domba (sheep) menghasilkan wol.",
+      "opts": [
+        "dog",
+        "duck",
+        "sheep"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261231-006",
+      "level": "Dasar",
+      "q": "I am ___ than my brother.",
+      "why": "Perbandingan dua orang: taller + than.",
+      "opts": [
+        "taller",
+        "tall",
+        "tallest"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261231-007",
+      "level": "Dasar",
+      "q": "She ___ her breakfast at six.",
+      "why": "Subjek she: eats.",
+      "opts": [
+        "eat",
+        "eats",
+        "eating"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261231-008",
+      "level": "Dasar",
+      "q": "We have four ___ in the afternoon at school.",
+      "why": "Empat kelas, jadi jamak: classes.",
+      "opts": [
+        "class",
+        "classing",
+        "classes"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261231-009",
+      "level": "Dasar",
+      "q": "The baby is crying. He wants some ___ .",
+      "why": "Bayi menangis minta susu (milk).",
+      "opts": [
+        "bread",
+        "milk",
+        "rice"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261231-010",
+      "level": "Dasar",
+      "q": "___ is the capital of Indonesia?",
+      "why": "Menanyakan benda/hal: What is the capital ...?",
+      "opts": [
+        "Who",
+        "When",
+        "What"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261231-011",
+      "level": "Menengah",
+      "q": "He has just ___ a new job.",
+      "why": "Present perfect: has + past participle (started).",
+      "opts": [
+        "started",
+        "start",
+        "starting"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261231-012",
+      "level": "Menengah",
+      "q": "She is very proud ___ her son.",
+      "why": "Proud of = bangga akan.",
+      "opts": [
+        "for",
+        "of",
+        "with"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261231-013",
+      "level": "Menengah",
+      "q": "We have lived in this house ___ 2010.",
+      "why": "Since dipakai dengan titik waktu (2010).",
+      "opts": [
+        "since",
+        "for",
+        "from"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261231-014",
+      "level": "Menengah",
+      "q": "The film was ___ boring that I slept.",
+      "why": "Pola so + adjective + that ...",
+      "opts": [
+        "such",
+        "so",
+        "too"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261231-015",
+      "level": "Menengah",
+      "q": "He ___ to the gym every Tuesday.",
+      "why": "Kebiasaan dengan subjek he: goes.",
+      "opts": [
+        "go",
+        "went",
+        "goes"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261231-016",
+      "level": "Menengah",
+      "q": "The meeting has been ___ until next week.",
+      "why": "Pasif present perfect: has been postponed.",
+      "opts": [
+        "postponed",
+        "postpone",
+        "postponing"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261231-017",
+      "level": "Menengah",
+      "q": "She bought ___ shoes yesterday.",
+      "why": "Sepasang sepatu = a pair of shoes.",
+      "opts": [
+        "a couple of",
+        "a set of",
+        "a pair of"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261231-018",
+      "level": "Menengah",
+      "q": "He asked me ___ I had finished.",
+      "why": "Pertanyaan tidak langsung ya/tidak memakai if.",
+      "opts": [
+        "if",
+        "that",
+        "what"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261231-019",
+      "level": "Menengah",
+      "q": "The price has ___ since last year.",
+      "why": "Present perfect: has gone up.",
+      "opts": [
+        "go up",
+        "gone up",
+        "went up"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261231-020",
+      "level": "Menengah",
+      "q": "Neither of us ___ ready.",
+      "why": "Neither dianggap tunggal: is.",
+      "opts": [
+        "are",
+        "were",
+        "is"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261231-021",
+      "level": "Menengah atas",
+      "q": "No sooner had the bell rung ___ the students left.",
+      "why": "Pola no sooner ... than ...",
+      "opts": [
+        "then",
+        "than",
+        "when"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261231-022",
+      "level": "Menengah atas",
+      "q": "The proposal is worth ___ carefully.",
+      "why": "Worth diikuti verb-ing.",
+      "opts": [
+        "to consider",
+        "consider",
+        "considering"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261231-023",
+      "level": "Menengah atas",
+      "q": "He was so absorbed in his work ___ he forgot lunch.",
+      "why": "Pola so + adjective + that ...",
+      "opts": [
+        "that",
+        "which",
+        "as"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261231-024",
+      "level": "Menengah atas",
+      "q": "Seldom ___ such patience in a young teacher.",
+      "why": "Inversi setelah seldom: have we seen.",
+      "opts": [
+        "we have seen",
+        "have we seen",
+        "did we saw"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261231-025",
+      "level": "Menengah atas",
+      "q": "The decision ___ tomorrow morning.",
+      "why": "Pasif masa depan: will be made.",
+      "opts": [
+        "will be made",
+        "will make",
+        "is making"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261231-026",
+      "level": "Menengah atas",
+      "q": "It is no good ___ to change his mind.",
+      "why": "No good diikuti verb-ing.",
+      "opts": [
+        "to try",
+        "trying",
+        "try"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261231-027",
+      "level": "Menengah atas",
+      "q": "She would sooner ___ than argue.",
+      "why": "Would sooner + bentuk dasar: leave.",
+      "opts": [
+        "leaving",
+        "to leave",
+        "leave"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261231-028",
+      "level": "Menengah atas",
+      "q": "The plan, ___ we discussed, needs approval.",
+      "why": "Kata ganti relatif untuk benda: which.",
+      "opts": [
+        "which",
+        "what",
+        "whose"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261231-029",
+      "level": "Menengah atas",
+      "q": "Not a single word ___ said about it.",
+      "why": "Subjek not a single word dianggap tunggal: was.",
+      "opts": [
+        "were",
+        "is",
+        "was"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261231-030",
+      "level": "Menengah atas",
+      "q": "He managed ___ the exam despite the noise.",
+      "why": "Manage diikuti to + verb.",
+      "opts": [
+        "to pass",
+        "passing",
+        "pass"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261231-031",
+      "level": "Menuju lancar",
+      "q": "He is the spitting ___ of his father.",
+      "why": "Idiom the spitting image of = sangat mirip.",
+      "opts": [
+        "picture",
+        "image",
+        "photo"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261231-032",
+      "level": "Menuju lancar",
+      "q": "The new app was a ___ in the pan.",
+      "why": "Idiom a flash in the pan = sukses sesaat.",
+      "opts": [
+        "pop",
+        "spark",
+        "flash"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261231-033",
+      "level": "Menuju lancar",
+      "q": "She wears her heart on her ___ .",
+      "why": "Idiom wear your heart on your sleeve = terbuka soal perasaan.",
+      "opts": [
+        "collar",
+        "sleeve",
+        "shirt"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261231-034",
+      "level": "Menuju lancar",
+      "q": "The rumour spread like ___ .",
+      "why": "Idiom spread like wildfire = menyebar sangat cepat.",
+      "opts": [
+        "fire",
+        "flame",
+        "wildfire"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261231-035",
+      "level": "Menuju lancar",
+      "q": "As the youngest, he got the ___ end of the stick.",
+      "why": "Idiom the short end of the stick = pihak yang dirugikan.",
+      "opts": [
+        "short",
+        "thin",
+        "small"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261231-036",
+      "level": "Menuju lancar",
+      "q": "He is as stubborn as a ___ .",
+      "why": "Idiom as stubborn as a mule = sangat keras kepala.",
+      "opts": [
+        "donkey",
+        "mule",
+        "horse"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261231-037",
+      "level": "Menuju lancar",
+      "q": "She is in the ___ of her life at thirty.",
+      "why": "Idiom in the prime of life = masa paling kuat.",
+      "opts": [
+        "prime",
+        "top",
+        "best"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20261231-038",
+      "level": "Menuju lancar",
+      "q": "The new design is a carbon ___ of the old one.",
+      "why": "Idiom a carbon copy = salinan yang sama persis.",
+      "opts": [
+        "paper",
+        "copy",
+        "print"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20261231-039",
+      "level": "Menuju lancar",
+      "q": "He always looks on the bright ___ .",
+      "why": "Idiom look on the bright side = melihat sisi baiknya.",
+      "opts": [
+        "part",
+        "end",
+        "side"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20261231-040",
+      "level": "Menuju lancar",
+      "q": "Our neighbour has a ___ of gold.",
+      "why": "Idiom a heart of gold = sangat baik hati.",
+      "opts": [
+        "heart",
+        "mind",
+        "hand"
+      ],
+      "a": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "r20261231-a01",
+      "level": "Dasar",
+      "title": "New Year's Eve at the Beach",
+      "body": [
+        "On the last night of the year, my family goes to the beach near our town. We arrive at eight and put a mat on the sand.",
+        "My mother brings rice, fried chicken, and a big bottle of tea. My cousins bring a guitar. We sing old songs and wait for midnight. Some people light small fires and cook fish.",
+        "At twelve we shout 'Happy New Year' and watch the fireworks over the water. Then we go home, tired and happy, and sleep until ten."
+      ],
+      "gloss": {
+        "mat": "tikar",
+        "sand": "pasir",
+        "cousins": "sepupu",
+        "midnight": "tengah malam",
+        "fireworks": "kembang api"
+      },
+      "qs": [
+        {
+          "q": "When does the family arrive at the beach?",
+          "opts": [
+            "At twelve at night",
+            "At ten in the morning",
+            "At eight in the evening"
+          ],
+          "a": 2
+        },
+        {
+          "q": "What does the mother bring?",
+          "opts": [
+            "Rice, fried chicken, and tea",
+            "A guitar and a mat",
+            "Fish and small fires"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What happens at twelve?",
+          "opts": [
+            "They go home to sleep",
+            "They shout and watch fireworks",
+            "They cook rice on the sand"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "r20261231-a02",
+      "level": "Menengah",
+      "title": "The Cost of a Very Cheap Shirt",
+      "body": [
+        "The shirt costs forty thousand rupiah. It hangs near the door of a shop in the market, next to a pile of others just like it.",
+        "A shopkeeper explains that the price is low because the cloth is thin and the sewing is quick. The shirt will last perhaps six months before the seams open. The cotton was grown far away, spun in one country, and sewn in another.",
+        "Cheap clothes are not a problem by themselves. The problem, the shopkeeper says, is buying four of them each year and throwing all four away."
+      ],
+      "gloss": {
+        "seams": "jahitan (sambungan kain)",
+        "spun": "dipintal",
+        "cloth": "kain",
+        "shopkeeper": "penjaga toko",
+        "by themselves": "dengan sendirinya"
+      },
+      "qs": [
+        {
+          "q": "Why is the shirt so cheap?",
+          "opts": [
+            "The shop is closing down",
+            "It was made in the same market",
+            "The cloth is thin and the sewing is quick"
+          ],
+          "a": 2
+        },
+        {
+          "q": "How long will the shirt probably last?",
+          "opts": [
+            "About six years",
+            "About six months",
+            "Only one week"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What does the shopkeeper say is the real problem?",
+          "opts": [
+            "Growing cotton far away",
+            "Working in a market",
+            "Buying four cheap shirts a year and throwing them away"
+          ],
+          "a": 2
+        }
+      ]
+    }
+  ]
+}
