@@ -1,0 +1,580 @@
+{
+  "date": "2027-01-01",
+  "bank": [
+    {
+      "id": "r20270101-001",
+      "level": "Dasar",
+      "q": "The new year begins ___ January.",
+      "why": "Bulan memakai in: in January.",
+      "opts": [
+        "in",
+        "on",
+        "at"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20270101-002",
+      "level": "Dasar",
+      "q": "We ___ a big dinner last night.",
+      "why": "Last night = lampau: had.",
+      "opts": [
+        "have",
+        "had",
+        "having"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20270101-003",
+      "level": "Dasar",
+      "q": "A ___ drives a bus.",
+      "why": "Pengemudi bus = driver.",
+      "opts": [
+        "chef",
+        "farmer",
+        "driver"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20270101-004",
+      "level": "Dasar",
+      "q": "My hands are cold. I need ___ .",
+      "why": "Tangan dingin perlu sarung tangan (gloves).",
+      "opts": [
+        "gloves",
+        "plates",
+        "books"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20270101-005",
+      "level": "Dasar",
+      "q": "She ___ to music every evening.",
+      "why": "Subjek she: listens.",
+      "opts": [
+        "listen",
+        "listening",
+        "listens"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20270101-006",
+      "level": "Dasar",
+      "q": "How ___ water do you drink?",
+      "why": "Water tak terhitung memakai much.",
+      "opts": [
+        "much",
+        "many",
+        "few"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20270101-007",
+      "level": "Dasar",
+      "q": "There ___ some milk on the table.",
+      "why": "Milk tak terhitung dianggap tunggal: is.",
+      "opts": [
+        "are",
+        "is",
+        "were"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20270101-008",
+      "level": "Dasar",
+      "q": "He is ___ engineer.",
+      "why": "Engineer dimulai bunyi vokal: an.",
+      "opts": [
+        "a",
+        "the",
+        "an"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20270101-009",
+      "level": "Dasar",
+      "q": "We clean the house ___ Saturday.",
+      "why": "Hari memakai on: on Saturday.",
+      "opts": [
+        "in",
+        "on",
+        "at"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20270101-010",
+      "level": "Dasar",
+      "q": "My father is ___ TV now.",
+      "why": "Setelah is memakai verb-ing: watching.",
+      "opts": [
+        "watch",
+        "watches",
+        "watching"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20270101-011",
+      "level": "Menengah",
+      "q": "She has been learning English ___ three years.",
+      "why": "For dipakai dengan durasi (three years).",
+      "opts": [
+        "for",
+        "since",
+        "during"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20270101-012",
+      "level": "Menengah",
+      "q": "The letter ___ tomorrow.",
+      "why": "Pasif masa depan: will be sent.",
+      "opts": [
+        "will send",
+        "will be sent",
+        "sends"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20270101-013",
+      "level": "Menengah",
+      "q": "I do not mind ___ early.",
+      "why": "Mind diikuti verb-ing.",
+      "opts": [
+        "getting up",
+        "get up",
+        "got up"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20270101-014",
+      "level": "Menengah",
+      "q": "We need ___ information before deciding.",
+      "why": "Information tak terhitung: more.",
+      "opts": [
+        "many",
+        "more",
+        "few"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20270101-015",
+      "level": "Menengah",
+      "q": "She arrived ___ the office at nine.",
+      "why": "Arrive at untuk tempat tertentu.",
+      "opts": [
+        "in",
+        "on",
+        "at"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20270101-016",
+      "level": "Menengah",
+      "q": "The movie was ___ I expected.",
+      "why": "Perbandingan: better than.",
+      "opts": [
+        "better than",
+        "better that",
+        "more good than"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20270101-017",
+      "level": "Menengah",
+      "q": "They ___ married next month.",
+      "why": "Rencana masa depan: are getting married.",
+      "opts": [
+        "are get",
+        "get",
+        "are getting"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20270101-018",
+      "level": "Menengah",
+      "q": "He is the boy ___ bag was found.",
+      "why": "Whose menunjukkan kepemilikan.",
+      "opts": [
+        "whose",
+        "who",
+        "which"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20270101-019",
+      "level": "Menengah",
+      "q": "I have ___ my keys somewhere.",
+      "why": "Present perfect: have lost.",
+      "opts": [
+        "lose",
+        "lost",
+        "losing"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20270101-020",
+      "level": "Menengah",
+      "q": "The room was ___ dark to see anything.",
+      "why": "Pola too + adjective + to + verb.",
+      "opts": [
+        "so",
+        "very",
+        "too"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20270101-021",
+      "level": "Menengah atas",
+      "q": "The manager insisted that the report ___ by Friday.",
+      "why": "Subjunctive setelah insist that: be finished.",
+      "opts": [
+        "will finished",
+        "be finished",
+        "will finish"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20270101-022",
+      "level": "Menengah atas",
+      "q": "Only when she left ___ how much he needed her.",
+      "why": "Inversi setelah only when: did he realise.",
+      "opts": [
+        "he realised",
+        "he did realise",
+        "did he realise"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20270101-023",
+      "level": "Menengah atas",
+      "q": "The film ___ to have been lost.",
+      "why": "Pasif: is believed to have been lost.",
+      "opts": [
+        "is believed",
+        "believes",
+        "believed"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20270101-024",
+      "level": "Menengah atas",
+      "q": "He apologised for ___ late.",
+      "why": "Apologise for diikuti verb-ing.",
+      "opts": [
+        "to be",
+        "being",
+        "be"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20270101-025",
+      "level": "Menengah atas",
+      "q": "Were it not for the rain, the match ___ .",
+      "why": "Were it not for = kondisi sekarang tidak nyata: would continue.",
+      "opts": [
+        "would continue",
+        "would have continued",
+        "will continue"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20270101-026",
+      "level": "Menengah atas",
+      "q": "She is not only talented ___ hardworking.",
+      "why": "Pola not only ... but also ...",
+      "opts": [
+        "and also",
+        "but also",
+        "but"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20270101-027",
+      "level": "Menengah atas",
+      "q": "The house ___ we stayed was very old.",
+      "why": "Kata penghubung tempat: where.",
+      "opts": [
+        "which",
+        "what",
+        "where"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20270101-028",
+      "level": "Menengah atas",
+      "q": "He would rather his son ___ medicine.",
+      "why": "Would rather + subjek + bentuk lampau: studied.",
+      "opts": [
+        "studied",
+        "study",
+        "studies"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20270101-029",
+      "level": "Menengah atas",
+      "q": "It was the first time she ___ a plane.",
+      "why": "Pola it was the first time + past perfect.",
+      "opts": [
+        "took",
+        "has taken",
+        "had taken"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20270101-030",
+      "level": "Menengah atas",
+      "q": "The company aims ___ costs by ten percent.",
+      "why": "Aim diikuti to + verb.",
+      "opts": [
+        "to cut",
+        "cutting",
+        "cut"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20270101-031",
+      "level": "Menuju lancar",
+      "q": "The only ___ in the ointment is the price.",
+      "why": "Idiom a fly in the ointment = satu hal kecil yang merusak semuanya.",
+      "opts": [
+        "ant",
+        "fly",
+        "bee"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20270101-032",
+      "level": "Menuju lancar",
+      "q": "The parents are up in ___ about the new school rule.",
+      "why": "Idiom up in arms = sangat marah dan protes.",
+      "opts": [
+        "hands",
+        "heads",
+        "arms"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20270101-033",
+      "level": "Menuju lancar",
+      "q": "In that meeting he was like a bull in a ___ shop.",
+      "why": "Idiom a bull in a china shop = orang yang ceroboh di situasi sensitif.",
+      "opts": [
+        "glass",
+        "china",
+        "coffee"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20270101-034",
+      "level": "Menuju lancar",
+      "q": "The negotiations became a cat-and-___ game.",
+      "why": "Idiom a cat-and-mouse game = saling menguji dan mengelabui.",
+      "opts": [
+        "dog",
+        "rat",
+        "mouse"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20270101-035",
+      "level": "Menuju lancar",
+      "q": "She learned the ___ of the trade from her uncle.",
+      "why": "Idiom the tricks of the trade = cara khusus dalam suatu pekerjaan.",
+      "opts": [
+        "tricks",
+        "games",
+        "skills"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20270101-036",
+      "level": "Menuju lancar",
+      "q": "The guard caught him ___ -handed.",
+      "why": "Idiom caught red-handed = tertangkap saat melakukan.",
+      "opts": [
+        "blue",
+        "red",
+        "green"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20270101-037",
+      "level": "Menuju lancar",
+      "q": "Nobody believed his cock-and-___ story.",
+      "why": "Idiom a cock-and-bull story = cerita bohong yang tidak masuk akal.",
+      "opts": [
+        "bull",
+        "hen",
+        "horse"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20270101-038",
+      "level": "Menuju lancar",
+      "q": "During the final match we were on the ___ of our seats.",
+      "why": "Idiom on the edge of your seat = sangat tegang menantikan.",
+      "opts": [
+        "tip",
+        "edge",
+        "side"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20270101-039",
+      "level": "Menuju lancar",
+      "q": "The manager wanted a ___ -and-white answer, not a maybe.",
+      "why": "Idiom black-and-white = jelas, tidak abu-abu.",
+      "opts": [
+        "white",
+        "grey",
+        "black"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20270101-040",
+      "level": "Menuju lancar",
+      "q": "The little girl was the ___ of the show.",
+      "why": "Idiom the star of the show = yang paling menonjol.",
+      "opts": [
+        "star",
+        "moon",
+        "sun"
+      ],
+      "a": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "r20270101-a01",
+      "level": "Dasar",
+      "title": "The First Morning of the New Year",
+      "body": [
+        "On the first morning of the year, our house is quiet. Everyone slept late after the long night.",
+        "I wake up at nine and find my father already in the kitchen. He is making coffee and cutting fruit. My mother is still asleep, and my little sister is on the sofa with a blanket.",
+        "We eat together at ten, outside on the small terrace. The street is empty and the air is cool. My father says this slow morning is his favourite part of the holiday."
+      ],
+      "gloss": {
+        "quiet": "sunyi, tenang",
+        "slept late": "tidur sampai larut pagi",
+        "blanket": "selimut",
+        "terrace": "teras",
+        "empty": "kosong"
+      },
+      "qs": [
+        {
+          "q": "Why is the house quiet in the morning?",
+          "opts": [
+            "The family went to the market",
+            "The neighbours were noisy",
+            "Everyone slept late after the long night"
+          ],
+          "a": 2
+        },
+        {
+          "q": "What is the father doing in the kitchen?",
+          "opts": [
+            "Making coffee and cutting fruit",
+            "Washing the car",
+            "Reading the newspaper"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Where does the family eat?",
+          "opts": [
+            "In the kitchen",
+            "Outside on the small terrace",
+            "At a restaurant"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "r20270101-a02",
+      "level": "Menengah",
+      "title": "Why the Market Sells Fewer Fireworks",
+      "body": [
+        "Ten years ago, the week before New Year was the busiest time at Pak Ilham's stall. He sold boxes of fireworks to families who came by motorbike.",
+        "Now he sells perhaps a third of that. The city banned large fireworks in 2021, and many parents say the noise frightens their children and their dogs. Others simply prefer to watch the official show at the park.",
+        "Pak Ilham is not upset. He now sells lamps, batteries and small toys, and December is still his best month. The children, he says, still come with their parents."
+      ],
+      "gloss": {
+        "stall": "lapak, kios",
+        "fireworks": "kembang api",
+        "banned": "melarang",
+        "frightens": "menakuti",
+        "prefer": "lebih suka",
+        "batteries": "baterai"
+      },
+      "qs": [
+        {
+          "q": "Who bought fireworks from Pak Ilham ten years ago?",
+          "opts": [
+            "Tourists from the park",
+            "Children from the city office",
+            "Families who came by motorbike"
+          ],
+          "a": 2
+        },
+        {
+          "q": "Why do many parents dislike fireworks now?",
+          "opts": [
+            "The fireworks are too expensive to buy",
+            "The noise frightens children and dogs",
+            "The fireworks are made in another country"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What does Pak Ilham sell now?",
+          "opts": [
+            "Only fireworks for the park",
+            "Food and drinks for tourists",
+            "Lamps, batteries and small toys"
+          ],
+          "a": 2
+        }
+      ]
+    }
+  ]
+}
