@@ -1,0 +1,579 @@
+{
+  "date": "2027-01-02",
+  "bank": [
+    {
+      "id": "r20270102-001",
+      "level": "Dasar",
+      "q": "We ___ our clothes on Sunday.",
+      "why": "Subjek we memakai bentuk dasar: wash.",
+      "opts": [
+        "wash",
+        "washes",
+        "washing"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20270102-002",
+      "level": "Dasar",
+      "q": "A ___ has wings and can fly.",
+      "why": "Burung punya sayap dan bisa terbang.",
+      "opts": [
+        "table",
+        "bird",
+        "chair"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20270102-003",
+      "level": "Dasar",
+      "q": "He ___ his bike to the shop yesterday.",
+      "why": "Yesterday = lampau: rode.",
+      "opts": [
+        "ride",
+        "riding",
+        "rode"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20270102-004",
+      "level": "Dasar",
+      "q": "I have ___ uncle in Surabaya.",
+      "why": "Uncle dimulai bunyi vokal: an.",
+      "opts": [
+        "an",
+        "a",
+        "the"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20270102-005",
+      "level": "Dasar",
+      "q": "The children are playing ___ the yard.",
+      "why": "Di dalam halaman: in the yard.",
+      "opts": [
+        "on",
+        "at",
+        "in"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20270102-006",
+      "level": "Dasar",
+      "q": "She ___ a beautiful song last night.",
+      "why": "Last night = lampau: sang.",
+      "opts": [
+        "sang",
+        "sing",
+        "singing"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20270102-007",
+      "level": "Dasar",
+      "q": "We must ___ our homework tonight.",
+      "why": "Setelah must memakai bentuk dasar: finish.",
+      "opts": [
+        "finishes",
+        "finish",
+        "finishing"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20270102-008",
+      "level": "Dasar",
+      "q": "___ much does this cost?",
+      "why": "Menanyakan harga: How much does this cost?",
+      "opts": [
+        "What",
+        "Which",
+        "How"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20270102-009",
+      "level": "Dasar",
+      "q": "My shoes are too small. I need a bigger ___ .",
+      "why": "Sepasang sepatu: a pair.",
+      "opts": [
+        "pairs",
+        "pair",
+        "paring"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20270102-010",
+      "level": "Dasar",
+      "q": "He is ___ than his father.",
+      "why": "Perbandingan: stronger than.",
+      "opts": [
+        "strong",
+        "strongest",
+        "stronger"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20270102-011",
+      "level": "Menengah",
+      "q": "She has known him ___ childhood.",
+      "why": "Since dipakai dengan titik awal (childhood).",
+      "opts": [
+        "since",
+        "for",
+        "from"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20270102-012",
+      "level": "Menengah",
+      "q": "The window ___ by the storm last night.",
+      "why": "Pasif lampau: was broken.",
+      "opts": [
+        "broke",
+        "was broken",
+        "breaks"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20270102-013",
+      "level": "Menengah",
+      "q": "He told me to ___ the truth.",
+      "why": "Tell the truth (bukan say the truth).",
+      "opts": [
+        "tell",
+        "say",
+        "speak"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20270102-014",
+      "level": "Menengah",
+      "q": "We have ___ time than we thought.",
+      "why": "Time tak terhitung memakai less.",
+      "opts": [
+        "least",
+        "less",
+        "fewer"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20270102-015",
+      "level": "Menengah",
+      "q": "She was born ___ 1990.",
+      "why": "Tahun memakai in: in 1990.",
+      "opts": [
+        "on",
+        "at",
+        "in"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20270102-016",
+      "level": "Menengah",
+      "q": "He is looking forward to ___ a holiday.",
+      "why": "Look forward to diikuti verb-ing.",
+      "opts": [
+        "having",
+        "have",
+        "has"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20270102-017",
+      "level": "Menengah",
+      "q": "The shop was closed, ___ we went home.",
+      "why": "Akibat memakai so.",
+      "opts": [
+        "because",
+        "but",
+        "so"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20270102-018",
+      "level": "Menengah",
+      "q": "I have not seen him ___ Friday.",
+      "why": "Since dipakai dengan titik waktu (Friday).",
+      "opts": [
+        "since",
+        "for",
+        "from"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20270102-019",
+      "level": "Menengah",
+      "q": "Could you please ___ the door?",
+      "why": "Could you please + bentuk dasar: close.",
+      "opts": [
+        "to close",
+        "close",
+        "closing"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20270102-020",
+      "level": "Menengah",
+      "q": "This exercise is ___ than I expected.",
+      "why": "Perbandingan kata panjang: more difficult than.",
+      "opts": [
+        "most difficult",
+        "difficult",
+        "more difficult"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20270102-021",
+      "level": "Menengah atas",
+      "q": "The project, ___ last year, is now complete.",
+      "why": "Reduced relative clause pasif: begun last year.",
+      "opts": [
+        "beginning",
+        "begun",
+        "to begin"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20270102-022",
+      "level": "Menengah atas",
+      "q": "He is unlikely to have ___ the deadline.",
+      "why": "To have + past participle: met.",
+      "opts": [
+        "meet",
+        "meeting",
+        "met"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20270102-023",
+      "level": "Menengah atas",
+      "q": "Only after the vote ___ the result clear.",
+      "why": "Inversi setelah only after: was the result clear.",
+      "opts": [
+        "was",
+        "were",
+        "did"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20270102-024",
+      "level": "Menengah atas",
+      "q": "She denied ___ the document.",
+      "why": "Deny diikuti verb-ing.",
+      "opts": [
+        "to sign",
+        "signing",
+        "sign"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20270102-025",
+      "level": "Menengah atas",
+      "q": "It was not until he left ___ we noticed.",
+      "why": "Pola not until ... that ...",
+      "opts": [
+        "that",
+        "when",
+        "which"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20270102-026",
+      "level": "Menengah atas",
+      "q": "The more he earns, ___ he saves.",
+      "why": "Pola the more ... the less ...",
+      "opts": [
+        "the least",
+        "the less",
+        "less"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20270102-027",
+      "level": "Menengah atas",
+      "q": "He behaves as if he ___ the owner.",
+      "why": "As if tentang keadaan tidak nyata: were.",
+      "opts": [
+        "will be",
+        "had been",
+        "were"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20270102-028",
+      "level": "Menengah atas",
+      "q": "There is no point in ___ him now.",
+      "why": "No point in diikuti verb-ing.",
+      "opts": [
+        "calling",
+        "to call",
+        "call"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20270102-029",
+      "level": "Menengah atas",
+      "q": "Such ___ his reputation that everyone trusted him.",
+      "why": "Inversi dengan such: was his reputation.",
+      "opts": [
+        "were",
+        "is",
+        "was"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20270102-030",
+      "level": "Menengah atas",
+      "q": "The staff were made ___ the new system.",
+      "why": "Pasif make: be made to + verb.",
+      "opts": [
+        "to learn",
+        "learn",
+        "learning"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20270102-031",
+      "level": "Menuju lancar",
+      "q": "After the long meeting, the staff let off ___ in the car park.",
+      "why": "Idiom let off steam = melampiaskan ketegangan.",
+      "opts": [
+        "smoke",
+        "steam",
+        "air"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20270102-032",
+      "level": "Menuju lancar",
+      "q": "Our new neighbour is a ___ of sunshine.",
+      "why": "Idiom a ray of sunshine = orang yang membawa keceriaan.",
+      "opts": [
+        "beam",
+        "light",
+        "ray"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20270102-033",
+      "level": "Menuju lancar",
+      "q": "He is head over ___ in love with her.",
+      "why": "Idiom head over heels in love = jatuh cinta berat.",
+      "opts": [
+        "feet",
+        "heels",
+        "ears"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20270102-034",
+      "level": "Menuju lancar",
+      "q": "The campaign fell flat on its ___ .",
+      "why": "Idiom fall flat on its face = gagal total.",
+      "opts": [
+        "back",
+        "nose",
+        "face"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20270102-035",
+      "level": "Menuju lancar",
+      "q": "It was a ___ -hearted apology, without any real regret.",
+      "why": "Idiom half-hearted = setengah hati.",
+      "opts": [
+        "half",
+        "soft",
+        "weak"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20270102-036",
+      "level": "Menuju lancar",
+      "q": "He is a ___ starter, but he finishes well.",
+      "why": "Idiom a slow starter = lambat memulai tapi bisa menyusul.",
+      "opts": [
+        "late",
+        "slow",
+        "last"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20270102-037",
+      "level": "Menuju lancar",
+      "q": "The old trader is as ___ as a fox.",
+      "why": "Idiom as cunning as a fox = sangat licik/pintar.",
+      "opts": [
+        "cunning",
+        "clever",
+        "sly"
+      ],
+      "a": 0
+    },
+    {
+      "id": "r20270102-038",
+      "level": "Menuju lancar",
+      "q": "The agreement is a win-___ situation for both sides.",
+      "why": "Idiom a win-win situation = menguntungkan kedua pihak.",
+      "opts": [
+        "lose",
+        "win",
+        "draw"
+      ],
+      "a": 1
+    },
+    {
+      "id": "r20270102-039",
+      "level": "Menuju lancar",
+      "q": "Our new director is a ___ of few words.",
+      "why": "Idiom a man of few words = pendiam.",
+      "opts": [
+        "person",
+        "guy",
+        "man"
+      ],
+      "a": 2
+    },
+    {
+      "id": "r20270102-040",
+      "level": "Menuju lancar",
+      "q": "She has a good ___ for music.",
+      "why": "Idiom have an ear for music = peka terhadap musik.",
+      "opts": [
+        "ear",
+        "eye",
+        "hand"
+      ],
+      "a": 0
+    }
+  ],
+  "articles": [
+    {
+      "id": "r20270102-a01",
+      "level": "Dasar",
+      "title": "Our Neighbour's New Puppy",
+      "body": [
+        "Last month our neighbour, Bu Ratna, brought home a small brown puppy. She named him Kopi because of his colour.",
+        "At first Kopi was afraid of everything. He hid under the chair when the gate opened. Now he runs to the gate and wags his tail. He follows the children to school every morning, but he always comes back before the sun is hot.",
+        "Bu Ratna says Kopi eats more than her two cats together. She also says he is the best alarm clock in the street, because he barks at six every morning."
+      ],
+      "gloss": {
+        "puppy": "anak anjing",
+        "hid": "bersembunyi",
+        "wags his tail": "mengibaskan ekornya",
+        "alarm clock": "jam weker",
+        "barks": "menggonggong"
+      },
+      "qs": [
+        {
+          "q": "Why did Bu Ratna name the puppy Kopi?",
+          "opts": [
+            "Because he likes coffee",
+            "Because he was bought at a café",
+            "Because of his colour"
+          ],
+          "a": 2
+        },
+        {
+          "q": "What did Kopi do at first?",
+          "opts": [
+            "He hid under the chair",
+            "He ran to the gate",
+            "He followed the children"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Why does Bu Ratna call Kopi a good alarm clock?",
+          "opts": [
+            "He sleeps all day",
+            "He barks at six every morning",
+            "He eats with the cats"
+          ],
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "r20270102-a02",
+      "level": "Menengah",
+      "title": "The Teacher Who Rides a Bicycle to School",
+      "body": [
+        "Every morning Pak Yusuf rides eleven kilometres to the school where he teaches mathematics. He has done this for six years, in rain and in heat.",
+        "His colleagues think it is strange. Most of them drive, and the road has a long hill in the middle. Pak Yusuf says the ride wakes him up better than coffee, and he saves about four hundred thousand rupiah a month on fuel.",
+        "Two students have started cycling with him on Fridays. He hopes the number will grow, not because of the money, but because they talk more on a bicycle than in a classroom."
+      ],
+      "gloss": {
+        "rides": "mengendarai (sepeda)",
+        "colleagues": "rekan kerja",
+        "hill": "tanjakan",
+        "fuel": "bahan bakar",
+        "hopes": "berharap"
+      },
+      "qs": [
+        {
+          "q": "How far does Pak Yusuf ride to school?",
+          "opts": [
+            "Four hundred metres",
+            "Six kilometres",
+            "Eleven kilometres"
+          ],
+          "a": 2
+        },
+        {
+          "q": "Why does Pak Yusuf prefer cycling?",
+          "opts": [
+            "The bus is always full",
+            "It wakes him up and saves money",
+            "His car is being repaired"
+          ],
+          "a": 1
+        },
+        {
+          "q": "Who cycles with him on Fridays?",
+          "opts": [
+            "All his colleagues",
+            "The school principal",
+            "Two students"
+          ],
+          "a": 2
+        }
+      ]
+    }
+  ]
+}
